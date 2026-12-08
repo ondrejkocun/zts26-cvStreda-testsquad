@@ -5,7 +5,7 @@
 - **Prostredie:** Windows 11, Node.js v26.14.0, Playwright; UI testy Google Chrome + Katalon Recorder
 - **Autor správy:** _(doplniť)_
 
-> ⚠️ **Priebežný stav.** Vykonaná je zatiaľ **HTTP vrstva automatizácie**.
+> **Priebežný stav.** Vykonaná je zatiaľ **HTTP vrstva automatizácie**.
 > UI testy `PC-NAV-*` a manuálne testy sú `NOT RUN` – ich výsledky sa doplnia
 > po vykonaní. Čísla v tejto správe zodpovedajú skutočným behom, nie plánu.
 
@@ -41,9 +41,9 @@ Dôkaz: [evidence/automation-runs/2026-12-08_playwright-http-run.md](../evidence
 | R2 Hlavné menu | TC-09 – TC-14, TC-18, TC-32 | čiastočne vykonané (TC-14) |
 | R3 Cookie lišta | TC-01 – TC-08 | navrhnuté, nevykonané |
 | R4 Zľavový kód | TC-23 – TC-27 | navrhnuté, nevykonané |
-| R5 Odkazy v pätičke | TC-16, TC-17 | ✅ vykonané, bez nálezu |
+| R5 Odkazy v pätičke | TC-16, TC-17 | vykonané, bez nálezu |
 | R6 Sezónne stránky | TC-12 | navrhnuté, nevykonané |
-| R8 Chybové stavy | TC-19, TC-28, TC-29 | ✅ TC-19, TC-28 vykonané, bez nálezu |
+| R8 Chybové stavy | TC-19, TC-28, TC-29 | TC-19, TC-28 vykonané, bez nálezu |
 
 ## 2 Nájdené problémy
 

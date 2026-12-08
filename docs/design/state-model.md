@@ -63,7 +63,7 @@ stateDiagram-v2
 | P10 | S0 | Priame otvorenie `/coffee-plans/signup/step-3` | S1 alebo použiteľný krok – sprievodca nesmie skončiť prázdnou stránkou ani chybou |
 | P11 | S1 | Kliknutie na logo Pact | S0 – návrat na domovskú stránku |
 
-> ⚠️ Počet a poradie krokov sprievodcu treba **overiť priamo v systéme** pred vykonaním
+> **Pozor:** počet a poradie krokov sprievodcu treba **overiť priamo v systéme** pred vykonaním
 > testov; model vychádza z nahratého toku PC-NAV-1-7 a z odkazov, ktoré web používa.
 
 ## Pokrytie prechodov testami

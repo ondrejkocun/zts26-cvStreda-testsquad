@@ -50,7 +50,7 @@ druhú testovaciu vrstvu namiesto umelo vytvoreného API testovania.
   overená proti skutočnej odpovedi servera.
 - **AI nie je testovacie orákulum.** Očakávané výsledky vychádzajú z toho, čo web
   deklaruje (texty cookie lišty, inzerovaná zľava 25 %, štruktúra menu a pätičky).
-  Testy označené ⚠️ v `test-cases.md` a `docs/design/equivalence-bva.md` sa
+  Testy označené poznámkou „Pred vykonaním overiť“ v `test-cases.md` a `docs/design/equivalence-bva.md` sa
   **nesmú vykonať skôr**, než tím overí, že popisované polia a hodnoty na webe
   reálne existujú.
 - Žiadny stav `PASS` / `FAIL` v dokumentácii nepochádza od AI – všetky zapísané

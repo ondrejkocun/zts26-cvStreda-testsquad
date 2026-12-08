@@ -6,7 +6,7 @@
 - **Prehliadač:** Google Chrome
 - **Stavy:** `PASS` / `FAIL` / `BLOCKED` / `NOT RUN`
 
-> ⚠️ **Stav vykonania.** Stavy sa zapisujú až po reálnom behu – žiadny stav nie je odhad.
+> **Stav vykonania.** Stavy sa zapisujú až po reálnom behu – žiadny stav nie je odhad.
 > Vykonaná je zatiaľ HTTP vrstva (8. 12. 2026). Výsledky testov `PC-NAV-*` sa prenesú
 > z hárkov v [test-cases.xlsm](test-cases.xlsm) po overovacom behu v Katalon Recorderi,
 > manuálne testy sa dopĺňajú priebežne podľa [evidence/manual-runs/](../evidence/manual-runs/).
@@ -152,7 +152,7 @@ krokové detaily v [test-cases.xlsm](test-cases.xlsm).
 #### TC-12 – Shop Christmas → Advent Calendar *(automatizovaný, `PC-NAV-1-5`)*
 - **Očakávaný výsledok:** H1 „Christmas at Pact", po prechode na adventné kalendáre
   H1 „The Pact Coffee Advent Calendar" a produkt „25 Day Coffee Advent Calendar - Ground".
-- **⚠️ Sezónny test (riziko T1):** po vianočnej sezóne stránka zanikne alebo zmení obsah –
+- **Sezónny test (riziko T1):** po vianočnej sezóne stránka zanikne alebo zmení obsah –
   vtedy sa test označí ako `BLOCKED` s odôvodnením, nie ako `FAIL`.
 - **Stav:** NOT RUN
 
@@ -234,13 +234,13 @@ krokové detaily v [test-cases.xlsm](test-cases.xlsm).
 - **Stav:** NOT RUN
 
 #### TC-30 – Najnižšia ponúkaná hodnota v sprievodcovi (dolná hranica)
-- **⚠️ Pred vykonaním doplniť:** zistiť, aké hodnoty (počet balení / frekvencia dodania)
+- **Pred vykonaním doplniť:** zistiť, aké hodnoty (počet balení / frekvencia dodania)
   sprievodca reálne ponúka, a hranicu zapísať do tohto testu.
 - **Očakávaný výsledok:** Najnižšiu ponúkanú hodnotu je možné vybrať a prenesie sa do ďalšieho kroku.
 - **Stav:** NOT RUN
 
 #### TC-31 – Najvyššia ponúkaná hodnota v sprievodcovi (horná hranica)
-- **⚠️ Pred vykonaním doplniť** rovnako ako TC-30.
+- **Pred vykonaním doplniť** rovnako ako TC-30.
 - **Očakávaný výsledok:** Najvyššiu ponúkanú hodnotu je možné vybrať a prenesie sa do ďalšieho kroku.
 - **Stav:** NOT RUN
 

@@ -27,12 +27,12 @@ zľavu uplatniť a nesmie skončiť chybovou stránkou.
 | BVA2 | `a` (1 znak) | tesne nad dolnou hranicou | zľava sa neuplatní, bez chyby |
 | BVA3 | reťazec 255 znakov | horná praktická hranica | zľava sa neuplatní, stránka sa načíta |
 
-> ⚠️ Dĺžkové hranice nemáme zo špecifikácie – sú to **praktické hranice** zvolené tímom.
+> **Pozor:** dĺžkové hranice nemáme zo špecifikácie – sú to **praktické hranice** zvolené tímom.
 > Pri vyhodnotení posudzujeme len to, či systém zostane funkčný, nie konkrétnu hlášku.
 
 ## 2 Vstup: voľby v sprievodcovi predplatným
 
-> ⚠️ **Pred vykonaním overiť v kroku 1 sprievodcu**, aké hodnoty sú reálne ponúkané
+> **Pred vykonaním overiť v kroku 1 sprievodcu**, aké hodnoty sú reálne ponúkané
 > (počet balení na dodávku, frekvencia dodania). Nižšie uvedené triedy sú návrh,
 > ktorý tím pred behom doplní podľa skutočnej ponuky systému – očakávaný výsledok
 > nesmie vychádzať z odhadu, ale z toho, čo sprievodca ponúka.

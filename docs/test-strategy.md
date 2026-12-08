@@ -71,14 +71,14 @@ P = pravdepodobnosť, D = dopad (nízky / stredný / vysoký). Úroveň = P × D
 
 | ID | Riziko | P | D | Úroveň | TOP |
 |---|---|---|---|---|---|
-| R1 | Sprievodca predplatným sa nespustí alebo sa zasekne medzi krokmi | stredná | vysoký | 🔴 kritické | ⭐ 1 |
-| R2 | Nefunkčná položka v hlavnom menu – zákazník sa nedostane ku kategórii | stredná | vysoký | 🟠 vysoké | ⭐ 2 |
-| R3 | Cookie lišta nerešpektuje voľbu používateľa (GDPR) | nízka | vysoký | 🟠 vysoké | ⭐ 3 |
-| R4 | Zľavový kód v URL sa neuplatní alebo sa uplatní nesprávne | stredná | stredný | 🟡 stredné | |
-| R5 | Nefunkčné odkazy v pätičke (napr. nesprávna veľkosť písmen v URL) | vysoká | nízky | 🟡 stredné | |
-| R6 | Sezónna stránka (Christmas / Advent) zmizne alebo zmení obsah | vysoká | stredný | 🟠 vysoké | |
-| R7 | Výpis produktov v kategórii sa nenačíta (JS) | nízka | vysoký | 🟡 stredné | |
-| R8 | Neexistujúca URL nevráti použiteľnú 404 stránku | stredná | nízky | 🟢 nízke | |
+| R1 | Sprievodca predplatným sa nespustí alebo sa zasekne medzi krokmi | stredná | vysoký | **kritické** | 1 |
+| R2 | Nefunkčná položka v hlavnom menu – zákazník sa nedostane ku kategórii | stredná | vysoký | **vysoké** | 2 |
+| R3 | Cookie lišta nerešpektuje voľbu používateľa (GDPR) | nízka | vysoký | **vysoké** | 3 |
+| R4 | Zľavový kód v URL sa neuplatní alebo sa uplatní nesprávne | stredná | stredný | stredné | |
+| R5 | Nefunkčné odkazy v pätičke (napr. nesprávna veľkosť písmen v URL) | vysoká | nízky | stredné | |
+| R6 | Sezónna stránka (Christmas / Advent) zmizne alebo zmení obsah | vysoká | stredný | **vysoké** | |
+| R7 | Výpis produktov v kategórii sa nenačíta (JS) | nízka | vysoký | stredné | |
+| R8 | Neexistujúca URL nevráti použiteľnú 404 stránku | stredná | nízky | nízke | |
 
 **Zdôvodnenie TOP 3**
 

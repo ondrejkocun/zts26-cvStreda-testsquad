@@ -14,7 +14,7 @@ priebežnej práce na cvičeniach:
 | `system-notes.md` | cv01 | poznámky k systému ParaBank |
 | `tests/` | cv02 | testovacie podmienky, šablóna záznamu, prvé záznamy |
 | `cv03/` | cv03 | ekvivalenčné triedy a hranice, rozhodovacia tabuľka, stavový model, exploratívne poznámky |
-| `04-management/` | cv04 | matica rizík, výber testov podľa rozpočtu, poznámka k vydaniu |
+| `04-management/` | cv04 | matica rizík, výber testov podľa rozpočtu, poznámka k vydaniu, zošit `testy.xlsm` s vykonanými testami ParaBank (TC-Login-02, TC-Transfer-01, TC-Transfer-02) |
 
 > Prihlasovacie údaje `john` / `demo` uvedené v týchto súboroch sú **verejné demo údaje**
 > ukážkovej aplikácie ParaBank, nejde o reálny účet.

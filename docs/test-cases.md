@@ -37,12 +37,12 @@
 | TC-11 | Logo Pact vracia na domovskú stránku | SP | poz. | P2 | R2 | A | Katalon `PC-NAV-1-3` | NOT RUN |
 | TC-12 | Shop Christmas → Advent Calendar | EC | poz. | P3 | R6 | A | Katalon `PC-NAV-1-5` | NOT RUN |
 | TC-13 | About us → Contact us | EC | poz. | P2 | R2 | A | Katalon `PC-NAV-1-6` | NOT RUN |
-| TC-14 | Všetky položky menu vedú na dostupnú stránku | EC | poz. | P1 | R2 | A | Playwright `nav-links` | **FAIL** |
+| TC-14 | Všetky položky menu vedú na dostupnú stránku | EC | poz. | P1 | R2 | A | Playwright `http.spec.js` | **FAIL** |
 | TC-15 | Subscribe & Save spustí sprievodcu | SP | poz. | P1 | R1 | A | Katalon `PC-NAV-1-7` | NOT RUN |
-| TC-16 | Všetky odkazy v pätičke sú dostupné (HTTP 200) | EC | poz. | P2 | R5 | A | Playwright `footer-links` | PASS |
-| TC-17 | Odkaz „Blog" v pätičke (`/Blog`) – veľkosť písmen v URL | EC, OCH | neg. | P3 | R5 | A | Playwright `footer-links` | PASS |
+| TC-16 | Všetky odkazy v pätičke sú dostupné (HTTP 200) | EC | poz. | P2 | R5 | A | Playwright `http.spec.js` | PASS |
+| TC-17 | Odkaz „Blog" v pätičke (`/Blog`) – veľkosť písmen v URL | EC, OCH | neg. | P3 | R5 | A | Playwright `http.spec.js` | PASS |
 | TC-18 | Relatívny odkaz „FIND YOUR COFFEE" z vnorenej stránky | OCH | neg. | P2 | R2 | M | – | NOT RUN |
-| TC-19 | Presmerovanie HTTP → HTTPS | EC | poz. | P2 | R8 | A | Playwright `http-redirect` | PASS |
+| TC-19 | Presmerovanie HTTP → HTTPS | EC | poz. | P2 | R8 | A | Playwright `http.spec.js` | PASS |
 | TC-20 | Sprievodca: krok 1 → ďalší krok po voľbe typu kávy | SP | poz. | P1 | R1 | M | – | NOT RUN |
 | TC-21 | Sprievodca: tlačidlo späť v prehliadači | SP | neg. | P1 | R1 | M | – | NOT RUN |
 | TC-22 | Sprievodca: priame otvorenie kroku 3 bez krokov 1–2 | SP, OCH | neg. | P2 | R1 | M | – | NOT RUN |
@@ -51,14 +51,14 @@
 | TC-25 | Zľavový kód – prázdna hodnota | EC, BVA | neg. | P3 | R4 | M | – | NOT RUN |
 | TC-26 | Zľavový kód so špeciálnymi znakmi `abc!#%` | EC | neg. | P2 | R4 | M | – | NOT RUN |
 | TC-27 | Zľavový kód dlhý 255 znakov | BVA | neg. | P3 | R4 | M | – | NOT RUN |
-| TC-28 | Neexistujúca URL vracia HTTP 404 | EC | neg. | P2 | R8 | A | Playwright `error-pages` | PASS |
+| TC-28 | Neexistujúca URL vracia HTTP 404 | EC | neg. | P2 | R8 | A | Playwright `http.spec.js` | PASS |
 | TC-29 | 404 stránka ponúka navigáciu späť na web | OCH | neg. | P3 | R8 | M | – | NOT RUN |
 | TC-30 | Sprievodca: najnižšia ponúkaná hodnota (dolná hranica) | BVA | poz. | P2 | R1 | M | – | NOT RUN |
 | TC-31 | Sprievodca: najvyššia ponúkaná hodnota (horná hranica) | BVA | poz. | P2 | R1 | M | – | NOT RUN |
 | TC-32 | Stránka FAQ je dostupná v prehliadači | OCH | neg. | P2 | R2 | M | – | NOT RUN |
 
 **Súhrn:** 32 testovacích prípadov · 12 automatizovaných / 20 manuálnych ·
-18 pozitívnych / 14 negatívnych · 5 techník návrhu (EC, BVA, RT, SP, OCH).
+17 pozitívnych / 15 negatívnych · 5 techník návrhu (EC, BVA, RT, SP, OCH).
 
 **Stav vykonania k 8. 12. 2026:** vykonaná HTTP vrstva – 5 testovacích prípadov / 45 kontrol,
 z toho 4 PASS a 1 FAIL (TC-14). UI testy `PC-NAV-*` a manuálne testy sú zatiaľ NOT RUN.

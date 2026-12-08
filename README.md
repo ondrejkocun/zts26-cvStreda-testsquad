@@ -77,11 +77,11 @@ produkčný web a nechceme ho zaťažovať.
 | `PC-NAV-1-5` | TC-12 |
 | `PC-NAV-1-6` | TC-13 |
 | `PC-NAV-1-7` | TC-15 |
-| Playwright `TC-14 *` | TC-14 |
-| Playwright `TC-16 *` | TC-16 |
-| Playwright `TC-17` | TC-17 |
-| Playwright `TC-19` | TC-19 |
-| Playwright `TC-28` | TC-28 |
+| `http.spec.js` → testy `TC-14 …` | TC-14 |
+| `http.spec.js` → testy `TC-16 …` | TC-16 |
+| `http.spec.js` → test `TC-17` | TC-17 |
+| `http.spec.js` → test `TC-19` | TC-19 |
+| `http.spec.js` → test `TC-28` | TC-28 |
 
 ## Tím
 

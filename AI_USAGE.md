@@ -62,7 +62,45 @@ druhú testovaciu vrstvu namiesto umelo vytvoreného API testovania.
   pri zmene webu ich treba aktualizovať.
 - Nahraté XPath lokátory v `PC-NAV.krecorder` sú krehké a budú si vyžadovať údržbu.
 
-## Záznam 2 – _(ďalšie použitie AI doplniť sem)_
+## Záznam 2 – Rozšírenie automatizácie a úprava nahratých testov
+
+**Dátum:** 8. 12. 2026 · **Nástroj:** Claude (Claude Code)
+
+### Úloha
+
+Spraviť všetko, čo sa dá dokončiť bez prehliadača: rozšíriť automatizáciu, pripraviť
+podklady na obhajobu a overiť reprodukovateľnosť.
+
+### Čo AI navrhla a spravila
+
+- **TC-33 – kontrola titulkov siedmich stránok** v HTTP vrstve. Vrátane
+  `/coffee-plans/signup`, čím vznikla prvá automatizovaná kontrola rizika R1.
+- **Vyčistenie `PC-NAV.krecorder`:** odstránených 5 krokov nahrávacieho šumu
+  (`open chrome://newtab/`, `open https://www.google.com/`) a zmena štartovacej URL
+  štyroch testov z vianočnej kampaňovej stránky `/christmas-a` na domovskú stránku.
+- `docs/defense-notes.md` – scenár obhajoby a odpovede na pravdepodobné otázky.
+- Vyplnený `docs/project/qa-canvas-v1.md`.
+
+### Ako bol výsledok overený
+
+- **Titulky neboli odhadnuté** – každý bol stiahnutý zo skutočnej odpovede servera
+  a až potom zapísaný do testu. Sada potom reálne prebehla: 52 kontrol, 51 PASS,
+  1 FAIL (`/faq`). Log je v `evidence/automation-runs/`.
+- Overené, že texty sprievodcu sa renderujú JavaScriptom a v HTML nie sú – preto
+  hlbšie kontroly sprievodcu zostávajú v UI a manuálnej vrstve. To je zistenie
+  z merania, nie predpoklad.
+- **Reprodukovateľnosť:** repozitár bol naklonovaný do čistého priečinka a postup
+  z README prešiel od nuly (`npm install`, `npm test`) bez ďalších krokov.
+- Repozitár bol preskenovaný na heslá, tokeny a osobné údaje – čistý.
+
+### Čo zostáva na tíme
+
+- **Zmeny v `PC-NAV.krecorder` nikto nespustil v Katalone** – AI nemá prehliadač.
+  Prvý beh musí potvrdiť, že úpravy nič nerozbili.
+- Tri kroky `open <URL>`, ktoré obchádzajú testované menu, zostali neopravené
+  zámerne: ich prepis na kliknutie treba overiť priamo v nástroji.
+
+## Záznam 3 – _(ďalšie použitie AI doplniť sem)_
 
 - **Úloha:**
 - **Poskytnutý kontext:**

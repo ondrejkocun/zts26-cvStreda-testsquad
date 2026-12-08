@@ -56,13 +56,14 @@
 | TC-30 | Sprievodca: najnižšia ponúkaná hodnota (dolná hranica) | BVA | poz. | P2 | R1 | M | – | NOT RUN |
 | TC-31 | Sprievodca: najvyššia ponúkaná hodnota (horná hranica) | BVA | poz. | P2 | R1 | M | – | NOT RUN |
 | TC-32 | Stránka FAQ je dostupná v prehliadači | OCH | neg. | P2 | R2 | M | – | NOT RUN |
+| TC-33 | Titulky kľúčových stránok | EC | poz. | P2 | R2, R1 | A | Playwright `http.spec.js` | PASS |
 
-**Súhrn:** 32 testovacích prípadov · 12 automatizovaných / 20 manuálnych ·
-17 pozitívnych / 15 negatívnych · 5 techník návrhu (EC, BVA, RT, SP, OCH).
+**Súhrn:** 33 testovacích prípadov · 13 automatizovaných / 20 manuálnych ·
+18 pozitívnych / 15 negatívnych · 5 techník návrhu (EC, BVA, RT, SP, OCH).
 
-**Stav vykonania k 8. 12. 2026:** vykonaná HTTP vrstva – 5 testovacích prípadov / 45 kontrol,
-z toho 4 PASS a 1 FAIL (TC-14). UI testy `PC-NAV-*` a manuálne testy sú zatiaľ NOT RUN.
-Dôkaz: [evidence/automation-runs/2026-12-08_playwright-http-run.md](../evidence/automation-runs/2026-12-08_playwright-http-run.md).
+**Stav vykonania k 8. 12. 2026:** vykonaná HTTP vrstva – 6 testovacích prípadov / 52 kontrol,
+z toho 5 PASS a 1 FAIL (TC-14). UI testy `PC-NAV-*` a manuálne testy sú zatiaľ NOT RUN.
+Dôkazy: [beh 1](../evidence/automation-runs/2026-12-08_playwright-http-run.md), [beh 2](../evidence/automation-runs/2026-12-08_playwright-http-run-2.md).
 
 ---
 
@@ -298,3 +299,19 @@ Testuje sa výhradne zobrazenie ceny v sprievodcovi – **žiadna objednávka sa
   sa preklasifikuje na obmedzenie testovateľnosti (závažnosť nízka, ale dôležité zistenie
   pre stratégiu automatizácie).
 - **Stav:** NOT RUN
+
+#### TC-33 – Titulky kľúčových stránok *(automatizovaný, Playwright)*
+- **Cieľ:** overiť, že sedem kľúčových stránok vracia správny `<title>`. Titulok je
+  súčasťou HTML odpovede (nedorenderúva ho JavaScript), takže sa dá overiť už na
+  HTTP vrstve. Pre `/coffee-plans/signup` je to **zatiaľ jediná automatizovaná
+  kontrola rizika R1**.
+- **Kroky:** HTTP GET na `/`, `/coffees`, `/coffees/espresso`, `/coffee-equipment`,
+  `/coffee-grinders`, `/contact`, `/coffee-plans/signup`; z odpovede vybrať `<title>`.
+- **Očakávaný výsledok:** Titulok sa presne zhoduje s hodnotou zapísanou v
+  `automation/http/tests/urls.js`. Tie hodnoty sú odpísané zo skutočných odpovedí
+  servera, nie odhadnuté.
+- **Výsledok behu 8. 12. 2026:** všetkých 7 titulkov sedí.
+- **Stav:** PASS
+- **Poznámka k nálezu:** `/contact` má titulok „Contact Us | Pact Coffee | Pact Coffee"
+  a `/blog` „… | Pact | Pact Coffee" – názov značky je v titulku zdvojený. Nie je to
+  funkčná chyba, ale patrí medzi návrhy na zlepšenie.

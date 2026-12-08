@@ -5,7 +5,7 @@ Dve odlišné vrstvy, obe automatizované:
 | Zložka | Vrstva | Nástroj | Testy | Pokrýva |
 |---|---|---|---|---|
 | [ui/](ui/) | UI / E2E | Katalon Recorder (Chrome) | 7 (`PC-NAV-1-1` … `PC-NAV-1-7`) | cookie lišta, navigácia v menu, vstup do sprievodcu predplatným |
-| [http/](http/) | HTTP / odpovede | Playwright (Node.js) | 5 skupín, ~45 kontrol | dostupnosť URL z menu a pätičky, veľkosť písmen v URL, presmerovanie HTTP→HTTPS, 404 |
+| [http/](http/) | HTTP / odpovede | Playwright (Node.js) | 6 skupín, 52 kontrol | dostupnosť URL z menu a pätičky, veľkosť písmen v URL, presmerovanie HTTP→HTTPS, 404, titulky stránok |
 
 Postup spustenia je v [README repozitára](../README.md#spustenie-automatizovaných-testov).
 
@@ -27,3 +27,22 @@ Postup spustenia je v [README repozitára](../README.md#spustenie-automatizovan�
   `BLOCKED`, nie `FAIL`.
 - Nahraté XPath lokátory typu `div/div/div[2]/...` sú krehké; pri zlyhaní treba najprv
   overiť manuálne, či ide o chybu webu alebo o zmenu štruktúry stránky.
+
+## Úpravy nahratých UI testov (8. 12. 2026)
+
+Súbor `ui/PC-NAV.krecorder` prešiel týmito zmenami oproti pôvodnej nahrávke.
+**Všetky treba overiť prvým behom v Katalon Recorderi.**
+
+| Zmena | Dôvod |
+|---|---|
+| Odstránených 5 krokov `open chrome://newtab/` a `open https://www.google.com/` | nahrávací šum, s testovaným systémom nesúvisia |
+| Štyri testy začínali na `https://www.pactcoffee.com/christmas-a`, teraz začínajú na domovskej stránke | `/christmas-a` je vianočná kampaňová stránka; po sezóne by spadli 4 zo 7 testov, hoci Vianoce netestujú (riziko T1) |
+
+### Čo ešte zostáva opraviť
+
+- V `PC-NAV-1-2`, `PC-NAV-1-6` a `PC-NAV-1-7` je po kliknutí v menu ešte krok
+  `open <URL>` priamo na cieľovú stránku. Test tým **obchádza presne tú navigáciu,
+  ktorú má overiť** – treba nahradiť reálnym kliknutím.
+- Lokátory typu `xpath=//div[@id='plp-card-0']/div/div/div/div[2]/…` sú viazané na
+  štruktúru stránky a rozpadnú sa pri zmene rozloženia.
+- `PC-NAV-1-5` overuje vianočný obsah zámerne – ten sezónny zostáva.

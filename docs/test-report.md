@@ -26,19 +26,19 @@
 | Vrstva | Nástroj | Testovacie prípady | Kontroly | PASS | FAIL | NOT RUN |
 |---|---|---|---|---|---|---|
 | UI / E2E | Katalon Recorder | 7 (TC-02, 09–13, 15) | 7 | – | – | 7 |
-| HTTP | Playwright | 5 (TC-14, 16, 17, 19, 28) | 45 | 44 | 1 | 0 |
+| HTTP | Playwright | 6 (TC-14, 16, 17, 19, 28, 33) | 52 | 51 | 1 | 0 |
 
-**Beh HTTP vrstvy 8. 12. 2026:** 45 kontrol, 44 PASS, 1 FAIL, trvanie 9–11 s.
-Beh bol zopakovaný dvakrát s **identickým výsledkom**, zlyhanie sa reprodukovalo
-aj pri automatickom opakovaní (celkovo 4× rovnaký výsledok) – testy sú stabilné.
-Dôkaz: [evidence/automation-runs/2026-12-08_playwright-http-run.md](../evidence/automation-runs/2026-12-08_playwright-http-run.md)
+**Beh HTTP vrstvy 8. 12. 2026:** 52 kontrol, 51 PASS, 1 FAIL, trvanie 9–14 s.
+Sada bola spustená trikrát s **identickým výsledkom**, zlyhanie sa reprodukovalo
+aj pri automatickom opakovaní (celkovo 6× rovnaký výsledok) – testy sú stabilné.
+Dôkazy: [beh 1](../evidence/automation-runs/2026-12-08_playwright-http-run.md), [beh 2 vrátane TC-33](../evidence/automation-runs/2026-12-08_playwright-http-run-2.md)
 
 ### 1.3 Pokrytie rizík
 
 | Riziko | Testy | Stav pokrytia |
 |---|---|---|
-| R1 Sprievodca predplatným | TC-15, TC-20, TC-21, TC-22, TC-30, TC-31 | navrhnuté, nevykonané |
-| R2 Hlavné menu | TC-09 – TC-14, TC-18, TC-32 | čiastočne vykonané (TC-14) |
+| R1 Sprievodca predplatným | TC-15, TC-20, TC-21, TC-22, TC-30, TC-31, TC-33 | len TC-33 (dostupnosť a titulok vstupnej stránky sprievodcu) |
+| R2 Hlavné menu | TC-09 – TC-14, TC-18, TC-32, TC-33 | čiastočne vykonané (TC-14, TC-33) |
 | R3 Cookie lišta | TC-01 – TC-08 | navrhnuté, nevykonané |
 | R4 Zľavový kód | TC-23 – TC-27 | navrhnuté, nevykonané |
 | R5 Odkazy v pätičke | TC-16, TC-17 | vykonané, bez nálezu |
@@ -120,6 +120,9 @@ Preto stanovisko nemôže byť čisté GO.
   z ktorej stránky sa menu otvorí.
 - Sprístupniť testovacie prostredie alebo sandbox, aby sa dala overiť aj pokladňa
   bez reálnej objednávky.
+- Odstrániť zdvojený názov značky v titulkoch: `/contact` má
+  „Contact Us | Pact Coffee | Pact Coffee" a `/blog` „… | Pact | Pact Coffee".
+  Nejde o funkčnú chybu, ale zhoršuje to vyhľadávanie a vyzerá to neudržiavane.
 
 ### 6.2 Kvalita a používateľský zážitok
 

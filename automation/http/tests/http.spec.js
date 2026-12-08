@@ -6,7 +6,7 @@
 // a odhalia nefunkcne odkazy, ktore UI test prehliadne.
 
 const { test, expect, request } = require('@playwright/test');
-const { NAV_URLS, FOOTER_URLS } = require('./urls');
+const { NAV_URLS, FOOTER_URLS, PAGE_TITLES } = require('./urls');
 
 const BASE = 'https://www.pactcoffee.com';
 
@@ -48,4 +48,20 @@ test('TC-19 - http:// presmeruje na https://', async ({ request: ctx }) => {
 test('TC-28 - neexistujuca URL vracia HTTP 404', async ({ request: ctx }) => {
   const res = await ctx.get(`${BASE}/neexistujuca-stranka-zts`, { maxRedirects: 5 });
   expect(res.status(), 'Neexistujuca stranka nevracia 404').toBe(404);
+});
+
+// TC-33 - titulok stranky je sucastou HTML odpovede (nie je dorenderovany JS),
+// takze sa da overit uz na HTTP vrstve. Pre /coffee-plans/signup je to zatial
+// jedina automatizovana kontrola rizika R1 (sprievodca predplatnym).
+test.describe('TC-33 - titulky klucovych stranok', () => {
+  for (const { path, title } of PAGE_TITLES) {
+    test(`TC-33 ${path} ma titulok "${title}"`, async ({ request: ctx }) => {
+      const res = await ctx.get(BASE + path, { maxRedirects: 5 });
+      expect(res.status()).toBe(200);
+      const html = await res.text();
+      const found = html.match(/<title[^>]*>([^<]*)<\/title>/i);
+      expect(found, `Stranka ${path} nema element <title>`).not.toBeNull();
+      expect(found[1].trim(), `Nespravny titulok na ${path}`).toBe(title);
+    });
+  }
 });

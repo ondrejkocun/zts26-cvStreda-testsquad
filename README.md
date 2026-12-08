@@ -9,9 +9,11 @@ Predmet: 6BI0055 Základy testovania softvéru · FRI UNIZA · zima 2026
 | Cesta | Obsah |
 |---|---|
 | [docs/test-strategy.md](docs/test-strategy.md) | rozsah (in/out of scope), analýza rizík, testovacia stratégia |
-| [docs/test-plan.md](docs/test-plan.md) | testovací plán: rozdelenie práce, harmonogram, príprava na obhajobu |
-| [docs/test-cases.md](docs/test-cases.md) | 31 testovacích prípadov a ich stavy |
+| [docs/test-plan.md](docs/test-plan.md) | testovací plán: rozdelenie práce, harmonogram |
+| [docs/defense-notes.md](docs/defense-notes.md) | scenár obhajoby a pripravené odpovede na otázky |
+| [docs/test-cases.md](docs/test-cases.md) | 33 testovacích prípadov a ich stavy |
 | [docs/test-cases.xlsm](docs/test-cases.xlsm) | vyplnená tímová šablóna + krokové detaily testov `PC-NAV-*` |
+| [docs/project/qa-canvas-v1.md](docs/project/qa-canvas-v1.md) | jednostranový prehľad: produkt, používatelia, rozsah, riziká, prístup |
 | [docs/design/](docs/design/) | techniky návrhu: ekvivalenčné triedy a hranice, rozhodovacia tabuľka, stavové modely, exploratívne charty |
 | [docs/test-report.md](docs/test-report.md) | metriky, nájdené problémy, QA stanovisko |
 | [automation/ui/](automation/ui/) | automatizované UI testy (Katalon Recorder) |
@@ -61,6 +63,7 @@ HTTP vrstva pracuje priamo s odpoveďami servera, takže **netreba sťahovať pr
 (`npx playwright install` nie je potrebné). Overené na Node.js v26.14.0.
 
 Výstup: zoznam `PASS` / `FAIL` v konzole a HTML report v `automation/http/playwright-report/`.
+Očakávaný stav k 8. 12. 2026: 52 kontrol, 51 PASS, 1 FAIL (`/faq`, pozri BUG-01).
 Report zobrazíte príkazom `npm run report`.
 
 Testy sú zámerne konfigurované na **jeden worker bez paralelizmu** – testujeme cudzí
@@ -82,6 +85,7 @@ produkčný web a nechceme ho zaťažovať.
 | `http.spec.js` → test `TC-17` | TC-17 |
 | `http.spec.js` → test `TC-19` | TC-19 |
 | `http.spec.js` → test `TC-28` | TC-28 |
+| `http.spec.js` → testy `TC-33 …` | TC-33 |
 
 ## Tím
 

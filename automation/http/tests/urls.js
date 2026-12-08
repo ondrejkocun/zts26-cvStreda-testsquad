@@ -51,4 +51,16 @@ const FOOTER_URLS = [
   '/cookies',
 ];
 
-module.exports = { NAV_URLS, FOOTER_URLS };
+// TC-33 - ocakavane titulky klucovych stranok.
+// Hodnoty su odpisane zo skutocnych odpovedi servera (8. 12. 2026), nie odhadnute.
+const PAGE_TITLES = [
+  { path: '/',                    title: "The UK's Best Coffee Delivery & Subscription Service | Pact Coffee" },
+  { path: '/coffees',             title: 'Browse Coffees | Pact Coffee' },
+  { path: '/coffees/espresso',    title: 'Espresso Coffees | Pact Coffee' },
+  { path: '/coffee-equipment',    title: 'Coffee Equipment | Pact Coffee' },
+  { path: '/coffee-grinders',     title: 'Coffee Grinders | Pact Coffee' },
+  { path: '/contact',             title: 'Contact Us | Pact Coffee | Pact Coffee' },
+  { path: '/coffee-plans/signup', title: 'Create your coffee plan | Pact Coffee' },
+];
+
+module.exports = { NAV_URLS, FOOTER_URLS, PAGE_TITLES };

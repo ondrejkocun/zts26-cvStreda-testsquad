@@ -1,0 +1,1851 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<meta content="text/html; charset=UTF-8" http-equiv="content-type" />
+<title>PC-NAV</title>
+</head>
+<body>
+<table cellpadding="1" cellspacing="1" border="1">
+<thead>
+<tr><td rowspan="1" colspan="3" data-tags="">PC-NAV-1-1</td></tr>
+</thead>
+<tbody>
+<tr><td>open</td><td>chrome://newtab/<datalist><option>chrome://newtab/</option></datalist></td><td></td></tr>
+<tr><td>open</td><td>https://www.pactcoffee.com/christmas-a<datalist><option>https://www.pactcoffee.com/christmas-a</option></datalist></td><td></td></tr>
+<tr><td>click</td><td>id=cookiescript_injected<datalist><option>id=cookiescript_injected</option><option>xpath=//div[@id='cookiescript_injected']</option><option>xpath=//div[@id='cookiescript_injected_wrapper']/div</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Stop'])[1]/following::div[3]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Katalon Recorder is recording ...'])[1]/following::div[3]</option><option>xpath=//div[5]/div</option><option>css=#cookiescript_injected</option></datalist></td><td></td></tr>
+<tr><td>verifyText</td><td>id=cookiescript_header<datalist><option>id=cookiescript_header</option><option>xpath=//div[@id='cookiescript_header']</option><option>xpath=//div[@id='cookiescript_injected']/div[2]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Stop'])[1]/following::div[5]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Katalon Recorder is recording ...'])[1]/following::div[5]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Read more'])[1]/preceding::div[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Save & Close'])[1]/preceding::div[2]</option><option>xpath=//*/text()[normalize-space(.)='This website uses cookies']/parent::*</option><option>xpath=//div[5]/div/div[2]</option><option>css=#cookiescript_header</option></datalist></td><td>This website uses cookies</td></tr>
+<tr><td>click</td><td>id=cookiescript_accept<datalist><option>id=cookiescript_accept</option><option>xpath=//div[@id='cookiescript_accept']</option><option>xpath=//div[@id='cookiescript_buttons']/div[2]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Save & Close'])[1]/following::div[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Read more'])[1]/following::div[3]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Manage Cookies'])[1]/preceding::div[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Hide details'])[1]/preceding::div[1]</option><option>xpath=//*/text()[normalize-space(.)='Accept all']/parent::*</option><option>xpath=//div[5]/div/div[4]/div[2]</option><option>css=#cookiescript_accept</option></datalist></td><td></td></tr>
+<tr><td>waitForTextNotPresent</td><td>id=cookiescript_injected<datalist><option>id=cookiescript_injected</option><option>xpath=//div[@id='cookiescript_injected']</option><option>xpath=//div[@id='cookiescript_injected_wrapper']/div</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Stop'])[1]/following::div[3]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Katalon Recorder is recording ...'])[1]/following::div[3]</option><option>xpath=//div[5]/div</option><option>css=#cookiescript_injected</option></datalist></td><td>This website uses cookies 
+ 
+	 
+ This website uses cookies to improve user experience. By using our website you consent to all cookies in accordance with our Cookie Policy. 
+
+ 
+ 
+ 
+ Read more 
+
+ 
+ 
+ 
+ Save & Close 
+ 
+ Accept all 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Manage Cookies 
+ 
+ Hide details 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Strictly necessary 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Performance 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Targeting 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Functionality 
+ 
+ 
+
+ 
+
+ 
+ 
+ Cookie declaration 
+ 
+ About cookies 
+ 
+ 
+ 
+ 
+ 
+ Strictly necessary 
+ 
+ Performance 
+ 
+ Targeting 
+ 
+ Functionality 
+ 
+ 
+ 
+ 
+ Strictly necessary cookies allow core website functionality such as user login and account management. The website cannot be used properly without strictly necessary cookies. 
+ 
+ 
+ Cookie report
+ 
+ 
+ 
+ Name 
+ 
+ Provider / Domain
+ 
+ 
+ Expiration 
+ 
+ Description 
+ 
+ 
+ 
+ 
+ _tt_enable_cookie
+ 
+ .pactcoffee.com 
+ 
+ 1 year 
+ 
+ 
+ This cookie is used to remember the user's preferences regarding the use of cookies on the website. 
+ 
+ 
+ 
+ signup-cache
+ 
+ www.pactcoffee.com 
+ 
+ 5 days 
+ 
+ 
+ 
+ 
+ 
+ 
+ _pinterest_ct_ua
+ 
+ 
+ Pinterest Inc. 
+ .ct.pinterest.com 
+ 
+ 1 year 
+ 
+ 
+ This cookie is being set in relation to Pinterest Marketing 
+ 
+ 
+ 
+ _vwo_uuid
+ 
+ 
+ Wingify Software Pvt. Ltd 
+ .pactcoffee.com 
+ 
+ 1 year 1 month 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. The tool helps site owners measure the performance of different versions of web pages. This cookie ensures a visitor always sees the same version of a page and is used to track behaviour to measure the performance of different page versions. 
+ 
+ 
+ 
+ voucher-cache
+ 
+ www.pactcoffee.com 
+ 
+ 5 days 
+ 
+ 
+ This cookie caches vouchers on our site. 
+ 
+ 
+ 
+ wmc
+ 
+ .workable.com 
+ 
+ 1 year 1 month 
+ 
+ 
+ This cookie is used to remember a user's choice about cookies on themodernmilkman.co.uk. It is used to identify whether the user has accepted the cookie consent box. 
+ 
+ 
+ 
+ __cfruid
+ 
+ 
+ Cloudflare Inc. 
+ .pactcoffee.zendesk.com 
+ 
+ Session 
+ 
+ 
+ Cookie associated with sites using CloudFlare, used to identify trusted web traffic. 
+ 
+ 
+ 
+ __cfruid
+ 
+ 
+ Cloudflare Inc. 
+ .support.pactcoffee.com 
+ 
+ Session 
+ 
+ 
+ Cookie associated with sites using CloudFlare, used to identify trusted web traffic. 
+ 
+ 
+ 
+ __stripe_sid
+ 
+ 
+ Stripe Inc. 
+ .business.pactcoffee.com 
+ 
+ 30 minutes 
+ 
+ 
+ This cookie is associated with Calendly, a Meeting Schedulers that some websites employ. This cookie allows the meeting scheduler to function within the website. 
+ 
+ 
+ 
+ _vis_opt_s
+ 
+ 
+ Wingify Software Pvt. Ltd 
+ .pactcoffee.com 
+ 
+ 3 months 10 days 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. The tool helps site owners measure the performance of different versions of web pages. This cookie distinguishes between new and returning visitors. 
+ 
+ 
+ 
+ _vwo_uuid_v2
+ 
+ 
+ Wingify Software Pvt. Ltd 
+ .pactcoffee.com 
+ 
+ 1 year 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. The tool helps site owners measure the performance of different versions of web pages. This cookie ensures a visitor always sees the same version of a page and is used to track behaviour to measure the performance of different page versions. 
+ 
+ 
+ 
+ FPGSID
+ 
+ .pactcoffee.com 
+ 
+ 30 minutes 
+ 
+ 
+ This cookie is used to preserve user session state across page requests. 
+ 
+ 
+ 
+ VISITOR_PRIVACY_METADATA
+ 
+ 
+ YouTube 
+ .youtube.com 
+ 
+ 6 months 
+ 
+ 
+ This cookie is used to store the user's consent and privacy choices for their interaction with the site. It records data on the visitor's consent regarding various privacy policies and settings, ensuring that their preferences are honored in future sessions. 
+ 
+ 
+ 
+ sitewide-banner
+ 
+ www.pactcoffee.com 
+ 
+ 15 days 
+ 
+ 
+ 
+ 
+ 
+ 
+ __attentive_cco
+ 
+ www.pactcoffee.com 
+ 
+ 1 year 1 month 
+ 
+ 
+ This cookie is used to store the customer consent opt-out choice. 
+ 
+ 
+ 
+ _vwo_sn
+ 
+ 
+ Wingify 
+ .pactcoffee.com 
+ 
+ 30 minutes 
+ 
+ 
+ This cookie is used to track the performance and effectiveness of different versions of web pages presented to users. It helps in conducting A/B testing to ensure that users are provided with the most optimal web page experience based on their interactions. 
+ 
+ 
+ 
+ li_gc
+ 
+ 
+ LinkedIn Corporation 
+ .linkedin.com 
+ 
+ 6 months 
+ 
+ 
+ Used to store guest consent to the use of cookies for non-essential purposes 
+ 
+ 
+ 
+ __stripe_mid
+ 
+ 
+ Stripe Inc. 
+ .business.pactcoffee.com 
+ 
+ 1 year 
+ 
+ 
+ This cookie is associated with Calendly, a Meeting Schedulers that some websites employ. This cookie allows the meeting scheduler to function within the website. 
+ 
+ 
+ 
+ _vis_opt_test_cookie
+ 
+ 
+ Wingify Software Pvt. Ltd 
+ .pactcoffee.com 
+ 
+ Session 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. The tool helps site owners measure the performance of different versions of web pages. This cookie tests if the browser is set to allow cookies. 
+ 
+ 
+ 
+ _vwo_ds
+ 
+ 
+ Wingify 
+ .pactcoffee.com 
+ 
+ 3 months 
+ 
+ 
+ This cookie is used by Visual Website Optimizer to record the sequence of pages visited by a user including any variations as part of A/B split testing to help improve the website's layout, design, or content. 
+ 
+ 
+ 
+ cf_clearance
+ 
+ 
+ Cloudflare, Inc. 
+ .support.pactcoffee.com 
+ 
+ 1 year 
+ 
+ 
+ This cookie is used by the CloudFlare service to identify trusted web traffic and override any security restrictions based on the visitor's IP address. It is essential for supporting a website's security features and in providing protection against malicious visitors. 
+ 
+ 
+ 
+ hmt_id
+ 
+ 
+ Intuition Machines, Inc. (hCaptcha) 
+ api.hcaptcha.com 
+ 
+ 1 month 
+ 
+ 
+ This cookie is used for security purposes and to help distinguish between humans and bots on website forms. 
+ 
+ 
+ 
+ __cf_bm
+ 
+ 
+ Cloudflare Inc. 
+ .workable.com 
+ 
+ 30 minutes 
+ 
+ 
+ This cookie is used to distinguish between humans and bots. This is beneficial for the website, in order to make valid reports on the use of their website. 
+ 
+ 
+ 
+ _help_center_session
+ 
+ support.pactcoffee.com 
+ 
+ Session 
+ 
+ 
+ This cookie is used to maintain a user session by the server for the Help Center provided by Tillhub, allowing users to navigate and use the help center features without interruption. 
+ 
+ 
+ 
+ confirmation-cache
+ 
+ .pactcoffee.com 
+ 
+ 1 hour 
+ 
+ 
+ 
+ 
+ 
+ 
+ gift-discount
+ 
+ .pactcoffee.com 
+ 
+ 5 days 
+ 
+ 
+ 
+ 
+ 
+ 
+ signup-b-cache
+ 
+ .pactcoffee.com 
+ 
+ 5 days 
+ 
+ 
+ 
+ 
+ 
+ 
+ account-banner
+ 
+ .pactcoffee.com 
+ 
+ 15 days 
+ 
+ 
+ 
+ 
+ 
+ 
+ token
+ 
+ 
+ Adform A/S 
+ .pactcoffee.com 
+ 
+ 1 day 
+ 
+ 
+ Security token for opt out functionality 
+ 
+ 
+ 
+ /^_vis_opt_exp_([^_]+)_split$/i
+ 
+ .pactcoffee.com 
+ 
+ 3 months 10 days 
+ 
+ 
+ This cookie is created when one of the variations is chosen for the visitor, but the visitor is not yet redirected to the variation page. It exists so that VWO can verify that the variation page corresponds to the chosen variation after landing on the page. The value is >=2 (as 1 corresponds to Control and it’s not created in case the Control is chosen)
+NOTE: This cookie is created only for Split URL campaigns. 
+ 
+ 
+ 
+ _vis_opt_out
+ 
+ .pactcoffee.com 
+ 
+ 10 years 
+ 
+ 
+ This cookie indicates that the visitor should not be made part of any campaign. Its value is 1 
+ 
+ 
+ 
+ /^_vwo_uuid_([^_]+)$/i
+ 
+ .pactcoffee.com 
+ 
+ 10 years 
+ 
+ 
+ This cookie is created for each cross-domain campaign. It generates a unique id for every visitor and is used for the report segmentation feature in VWO, and it also allows you to view data in a more refined manner 
+ 
+ 
+ 
+ debug_vwo_sn
+ 
+ .pactcoffee.com 
+ 
+ 30 minutes 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie stores session-level information 
+ 
+ 
+ 
+ _vwo_referrer
+ 
+ .pactcoffee.com 
+ 
+ 15 seconds 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie stores referral info allowing VWO to identify the original Traffic source in case of the Split URL campaign
+NOTE: This cookie is created only for Split URL campaigns but can be read by all campaign types. 
+ 
+ 
+ 
+ _vwo
+ 
+ .pactcoffee.com 
+ 
+ 68 years 1 month 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is a jar of all the cookies. It is currently created only for the Safari browser. In the future, it would replace all the cookies. The actual expiry of a cookie doesn’t matter as it stores the expiry of cookies set in it and keeps on expiring them 
+ 
+ 
+ 
+ wingify_push_db_status
+ 
+ .pactcoffee.com 
+ 
+ 27 years 4 months 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie stores the subscription sync status of the subscriber with VWO Engage’s Server 
+ 
+ 
+ 
+ debug_vwo_uuid
+ 
+ .pactcoffee.com 
+ 
+ 10 years 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie generates a unique id for every visitor and is used for the report segmentation feature in VWO, and it also allows you to view data in a more refined manner 
+ 
+ 
+ 
+ /^debug_vis_opt_exp_([^_]+)_split$/i
+ 
+ .pactcoffee.com 
+ 
+ 3 months 10 days 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is created when one of the variations is chosen for the visitor, but the visitor is not yet redirected to the variation page. It exists so that VWO can verify that the variation page corresponds to the chosen variation after landing on the page. The value is >=2. As 1 corresponds to control and it’s not created if control is chosen 
+ 
+ 
+ 
+ wingify_push_subscription_id
+ 
+ .pactcoffee.com 
+ 
+ 27 years 4 months 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie stores the subscription ID to uniquely identify the subscriber generated by the browser 
+ 
+ 
+ 
+ /^debug_vis_opt_exp_([^_]+)_exclude$/i
+ 
+ .pactcoffee.com 
+ 
+ 3 months 10 days 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is created when a visitor has been excluded from a Test Campaign due to the traffic percentage specifications. The value is always 1 
+ 
+ 
+ 
+ wingify_push_subscription_endpoint
+ 
+ .pactcoffee.com 
+ 
+ 27 years 4 months 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie stores the subscription endpoint of the subscription object specific to the browser(Chrome/Firefox) 
+ 
+ 
+ 
+ pushcrew_opt_out
+ 
+ .pactcoffee.com 
+ 
+ 27 years 4 months 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is used for opting-out 
+ 
+ 
+ 
+ wingify_push_do_not_show_notification_popup
+ 
+ .pactcoffee.com 
+ 
+ 14 days 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie stores the information if the first-step opt-in should show up or not. Valid only for 2 Step Opt-in 
+ 
+ 
+ 
+ pshcrw_update_subId
+ 
+ .pactcoffee.com 
+ 
+ 27 years 4 months 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is used for retrying the storage of subscriptions with VWO Engage’s Server. Used only in cases when the server is not reachable due to network issues 
+ 
+ 
+ 
+ /^debug_vis_opt_exp_([^_]+)_combi$/i
+ 
+ .pactcoffee.com 
+ 
+ 3 months 10 days 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is created when a visitor is chosen for a particular variation for a test. This cookie ensures that visitors see the same variation when they revisit the page in the future. Here the Control always has the value of 1, Variation #1 always has the value of 2, and Variation #2 has a value of 3, and so on 
+ 
+ 
+ 
+ wingify_push_subscriber_lang
+ 
+ .pactcoffee.com 
+ 
+ 27 years 4 months 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie stores the subscriber's browser language 
+ 
+ 
+ 
+ wingify_do_not_show_chicklet
+ 
+ .pactcoffee.com 
+ 
+ 27 years 4 months 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is used to decide if the chicklet for opting to notifications should be shown or not 
+ 
+ 
+ 
+ _wingify_pc_uuid
+ 
+ .pactcoffee.com 
+ 
+ 27 years 4 months 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie stores the subscriber ID to uniquely identify the subscriber. VWO generates this randomly 
+ 
+ 
+ 
+ wingifyEcomData-*
+ 
+ .pactcoffee.com 
+ 
+ 27 years 4 months 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is persisted when the subscriber becomes part of Shopify segments created through VWO Engage App 
+ 
+ 
+ 
+ wingify_push_gcm_id
+ 
+ .pactcoffee.com 
+ 
+ 2 hours 46 minutes 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie stores the FCM ID of the customer to identify which FCM key was used for subscribing 
+ 
+ 
+ 
+ wingifyRetrySegment-*
+ 
+ .pactcoffee.com 
+ 
+ 27 years 4 months 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is persisted when wingifySegment-* cookie cannot be synced with VWO Engage Server 
+ 
+ 
+ 
+ /^debug_vis_preview_([^_]+)$/i
+ 
+ .pactcoffee.com 
+ 
+ Session 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is generated when you switch variations in preview mode 
+ 
+ 
+ 
+ wingifySegment-*
+ 
+ .pactcoffee.com 
+ 
+ 27 years 4 months 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is persisted only when the subscriber is part of a segment that the visitor creates from the VWO Engage App 
+ 
+ 
+ 
+ debug_vis_opt_test_cookie
+ 
+ .pactcoffee.com 
+ 
+ Session 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is created to detect if the cookies are enabled on the visitor's browser or not. It also helps in tracking the number of browser sessions a visitor has gone through. The value of this cookie is always 1 
+ 
+ 
+ 
+ pshcrw_v_k
+ 
+ .pactcoffee.com 
+ 
+ 27 years 4 months 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie stores the public VAPID Key of the customer to identify which VAPID key was used for subscribing 
+ 
+ 
+ 
+ /^debug_vis_opt_exp_([^_]+)_goal_([^_]+)$/i
+ 
+ .pactcoffee.com 
+ 
+ 3 months 10 days 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is created when a Test Campaign goal is triggered. This cookie, when created, will always have a value of 1 
+ 
+ 
+ 
+ wingify_push_subscriber_id
+ 
+ .pactcoffee.com 
+ 
+ 27 years 4 months 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie stores the subscriber ID to uniquely identify the subscriber. VWO generates this randomly 
+ 
+ 
+ 
+ _vwo_global_opt_out
+ 
+ .pactcoffee.com 
+ 
+ 3 months 10 days 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is persisted when a visitor opts out of vwo on all websites in a given browser. 
+ 
+ 
+ 
+ /^_vis_opt_exp_([^_]+)_combi_choose_([^_]+)$/i
+ 
+ .pactcoffee.com 
+ 
+ 1 year 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie stores the chosen combination. It’s a temporary cookie that gets deleted when the campaign changes are applied 
+ 
+ 
+ 
+ _vwo_global_opt_out
+ 
+ .pactcoffee.com 
+ 
+ 3 months 10 days 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is persisted when a visitor opts out of vwo on all websites in a given browser. 
+ 
+ 
+ 
+ /^_vwo_uuid_([^_]+)_([^_]+)$/i
+ 
+ .pactcoffee.com 
+ 
+ 10 years 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is created for each cross-domain campaign. It generates a unique id for every visitor and is used for the report segmentation feature in VWO. It also allows you to view data in a refined manner 
+ 
+ 
+ 
+ /^_vis_opt_exp_([^_]+)_split_([^_]+)$/i
+ 
+ .pactcoffee.com 
+ 
+ 3 months 10 days 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is created when one of the variations is chosen for the visitor, but the visitor is not yet redirected to the variation page. Using this, VWO verifies that the variation page corresponds to the chosen variation after landing on the page. The value will always be >=2 as it won’t be created in case the control is chosen 
+ 
+ 
+ 
+ _vwo_ssm
+ 
+ 
+ Wingify 
+ .pactcoffee.com 
+ 
+ 10 years 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is used for testing and is created only on sites that use the HTTP protocol. This is used to check if VWO can create cookies on them, post which this cookie is deleted. 
+ 
+ 
+ 
+ /^_vis_opt_exp_([^_]+)_exclude_([^_]+)$/i
+ 
+ .pactcoffee.com 
+ 
+ 3 months 10 days 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is created when a visitor has been excluded from a campaign due to the traffic percentage specifications. The value of this cookie is always 1 
+ 
+ 
+ 
+ /^_vis_opt_exp_([^_]+)_combi_([^_]+)$/i
+ 
+ .pactcoffee.com 
+ 
+ 3 months 10 days 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is created when a visitor is chosen for a particular variation of a test. It ensures that visitors see the same variation when they revisit the page. Here the Control always has the value of 1, Variation #1 always has the value of 2, Variation #2 has the value of 3, and so on 
+ 
+ 
+ 
+ /^_vis_opt_exp_([^_]+)_goal_([^_]+)_([^_]+)$/i
+ 
+ .pactcoffee.com 
+ 
+ 3 months 10 days 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is created when a campaign goal is triggered. When created, this cookie always has a value of 1 
+ 
+ 
+ 
+ debug_vwo_ds
+ 
+ .pactcoffee.com 
+ 
+ 1 year 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie stores persistent visitor-level data for VWO Insights 
+ 
+ 
+ 
+ /^_vis_opt_exp_([^_]+)_combi_choose_([^_]+)$/i
+ 
+ .pactcoffee.com 
+ 
+ 1 year 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie stores the chosen combination. It’s a temporary cookie that gets deleted when the campaign changes are applied 
+ 
+ 
+ 
+ /^_vis_opt_exp_([^_]+)_combi_choose$/i
+ 
+ .pactcoffee.com 
+ 
+ 1 year 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie stores the chosen combination. It’s a temporary cookie that gets deleted when the campaign changes are applied 
+ 
+ 
+ 
+ /^_vis_opt_exp_([^_]+)_goal_([^_]+)$/i
+ 
+ .pactcoffee.com 
+ 
+ 3 months 10 days 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify.This cookie is created when a campaign goal is triggered. This cookie, when created, will always have a value of 1 
+ 
+ 
+ 
+ /^_vis_opt_exp_([^_]+)_combi$/i
+ 
+ .pactcoffee.com 
+ 
+ 3 months 10 days 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is created when a visitor is chosen for a particular variation for a test. This cookie makes sure that visitors see the same variation when they revisit the page in the future. Here the Control has a value of 1, Variation #1 has a value of 2, Variation #2 has a value of 3, and so on 
+ 
+ 
+ 
+ /^_vis_opt_exp_([^_]+)_exclude$/i
+ 
+ .pactcoffee.com 
+ 
+ 3 months 10 days 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie is created when a visitor has been excluded from a Test Campaign due to the traffic percentage specifications. The value is always 1 
+ 
+ 
+ 
+ wingify_push_subscription_status
+ 
+ .pactcoffee.com 
+ 
+ 27 years 4 months 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie stores the information if the visitor is subscribed or unsubscribed to VWO Engage 
+ 
+ 
+ 
+ wingify_donot_track_actions
+ 
+ .pactcoffee.com 
+ 
+ 27 years 4 months 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie persists the information that subscriber actions should be tracked 
+ 
+ 
+ 
+ debug_vwo_referrer
+ 
+ .pactcoffee.com 
+ 
+ 15 seconds 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie stores referral info allowing VWO to identify the original Traffic source in case of the Split URL campaign 
+ 
+ 
+ 
+ debug_vis_opt_variation_page
+ 
+ .pactcoffee.com 
+ 
+ Session 
+ 
+ 
+ This cookie name is associated with the product Visual Website Optimiser, by USA based Wingify. This cookie persists the selection by the person using previews 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Performance cookies are used to see how visitors use the website, eg. analytics cookies. Those cookies cannot be used to directly identify a certain visitor. 
+ 
+ 
+ Cookie report
+ 
+ 
+ 
+ Name 
+ 
+ Provider / Domain
+ 
+ 
+ Expiration 
+ 
+ Description 
+ 
+ 
+ 
+ 
+ _attn_
+ 
+ www.pactcoffee.com 
+ 
+ 1 year 1 month 
+ 
+ 
+ This cookie is used for tracking user interactions and engagement with the website to improve user experience and website functionality. 
+ 
+ 
+ 
+ _gid
+ 
+ 
+ Google LLC 
+ .pactcoffee.com 
+ 
+ 1 day 
+ 
+ 
+ This cookie is set by Google Analytics. It stores and update a unique value for each page visited and is used to count and track pageviews.
+ 
+ 
+ 
+ 
+ ometria
+ 
+ .pactcoffee.com 
+ 
+ 1 year 
+ 
+ 
+ 
+ 
+ 
+ 
+ _gat_UA-129712557-3
+ 
+ .pactcoffee.com 
+ 
+ 52 seconds 
+ 
+ 
+ This is a pattern type cookie set by Google Analytics, where the pattern element on the name contains the unique identity number of the account or website it relates to. It is a variation of the _gat cookie which is used to limit the amount of data recorded by Google on high traffic volume websites. 
+ 
+ 
+ 
+ _ga
+ 
+ 
+ Google LLC 
+ .pactcoffee.com 
+ 
+ 1 year 1 month 
+ 
+ 
+ This cookie name is associated with Google Universal Analytics - which is a significant update to Google's more commonly used analytics service. This cookie is used to distinguish unique users by assigning a randomly generated number as a client identifier. It is included in each page request in a site and used to calculate visitor, session and campaign data for the sites analytics reports. 
+ 
+ 
+ 
+ lantern
+ 
+ .pactcoffee.com 
+ 
+ 1 month 
+ 
+ 
+ This cookie is used to track website performance and user navigation preferences to enhance the overall user experience. 
+ 
+ 
+ 
+ _ga_VDLY26R9VK
+ 
+ .pactcoffee.com 
+ 
+ 1 year 1 month 
+ 
+ 
+ This cookie is used by Google Analytics to persist session state. 
+ 
+ 
+ 
+ ar_debug
+ 
+ .pinterest.com 
+ 
+ 1 year 
+ 
+ 
+ This cookie is used for troubleshooting and analytical purposes, intended to track errors and improve services by providing insights into how the website is functioning. 
+ 
+ 
+ 
+ __attentive_dv
+ 
+ www.pactcoffee.com 
+ 
+ 1 day 
+ 
+ 
+ 
+ 
+ 
+ 
+ _hjSession_1173596
+ 
+ .pactcoffee.com 
+ 
+ 30 minutes 
+ 
+ 
+ This cookie tracks HotJar user sessions. 
+ 
+ 
+ 
+ _pk_id.4106.a7c0
+ 
+ www.pactcoffee.com 
+ 
+ 1 year 
+ 
+ 
+ This cookie name is associated with the Piwik open source web analytics platform. It is used to help website owners track visitor behaviour and measure site performance. It is a pattern type cookie, where the prefix _pk_id is followed by a short series of numbers and letters, which is believed to be a reference code for the domain setting the cookie. 
+ 
+ 
+ 
+ _IJCID
+ 
+ .pactcoffee.com 
+ 
+ 1 year 1 month 
+ 
+ 
+ This cookie is used to track user behavior and interaction on the site to improve user experience and website performance. 
+ 
+ 
+ 
+ _ga_XJW2V5450D
+ 
+ .pactcoffee.com 
+ 
+ 1 year 1 month 
+ 
+ 
+ This cookie is used by Google Analytics to persist session state. 
+ 
+ 
+ 
+ AwinChannelCookie
+ 
+ .pactcoffee.com 
+ 
+ 1 month 
+ 
+ 
+ 
+ 
+ 
+ 
+ __attentive_pv
+ 
+ www.pactcoffee.com 
+ 
+ 30 minutes 
+ 
+ 
+ This cookie is used to track page views to improve the user experience and website performance. 
+ 
+ 
+ 
+ _ga_71GGFB95XG
+ 
+ .pactcoffee.com 
+ 
+ 1 year 1 month 
+ 
+ 
+ This cookie is used by Google Analytics to persist session state. 
+ 
+ 
+ 
+ _gat_UA-129712557-1
+ 
+ .pactcoffee.com 
+ 
+ 52 seconds 
+ 
+ 
+ This is a pattern type cookie set by Google Analytics, where the pattern element on the name contains the unique identity number of the account or website it relates to. It is a variation of the _gat cookie which is used to limit the amount of data recorded by Google on high traffic volume websites. 
+ 
+ 
+ 
+ _gat
+ 
+ 
+ Google LLC 
+ .pactcoffee.com 
+ 
+ 59 seconds 
+ 
+ 
+ This cookie name is associated with Google Universal Analytics, according to documentation it is used to throttle the request rate - limiting the collection of data on high traffic sites. 
+ 
+ 
+ 
+ m
+ 
+ 
+ Stripe 
+ m.stripe.com 
+ 
+ 1 year 1 month 
+ 
+ 
+ This cookie is generally used for performance and optimization of payment processing services, facilitating caching of content on the browser to make pages load faster. 
+ 
+ 
+ 
+ _hjSessionUser_1173596
+ 
+ .pactcoffee.com 
+ 
+ 1 year 
+ 
+ 
+ This cookie tracks HotJar user sessions. 
+ 
+ 
+ 
+ _pk_ses.4106.a7c0
+ 
+ www.pactcoffee.com 
+ 
+ 30 minutes 
+ 
+ 
+ This cookie name is associated with the Piwik open source web analytics platform. It is used to help website owners track visitor behaviour and measure site performance. It is a pattern type cookie, where the prefix _pk_ses is followed by a short series of numbers and letters, which is believed to be a reference code for the domain setting the cookie. 
+ 
+ 
+ 
+ _ttp
+ 
+ .pactcoffee.com 
+ 
+ 1 year 
+ 
+ 
+ This cookie is used to track user interaction and behavior on the website for site performance and usage analysis. This information is used to improve the user experience and optimize the website's functionality. 
+ 
+ 
+ 
+ _ttp
+ 
+ .tiktok.com 
+ 
+ 1 year 
+ 
+ 
+ This cookie is used to track user interaction and behavior on the website for site performance and usage analysis. This information is used to improve the user experience and optimize the website's functionality. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Targeting cookies are used to identify visitors between different websites, eg. content partners, banner networks. Those cookies may be used by companies to build a profile of visitor interests or show relevant ads on other websites. 
+ 
+ 
+ Cookie report
+ 
+ 
+ 
+ Name 
+ 
+ Provider / Domain
+ 
+ 
+ Expiration 
+ 
+ Description 
+ 
+ 
+ 
+ 
+ VISITOR_INFO1_LIVE
+ 
+ 
+ Google LLC 
+ .youtube.com 
+ 
+ 6 months 
+ 
+ 
+ This cookie is set by Youtube to keep track of user preferences for Youtube videos embedded in sites;it can also determine whether the website visitor is using the new or old version of the Youtube interface. 
+ 
+ 
+ 
+ _pin_unauth
+ 
+ 
+ Pinterest Inc. 
+ .pactcoffee.com 
+ 
+ 1 year 
+ 
+ 
+ Registers a unique ID that identifies and recognizes the user. Is used for targeted advertising. 
+ 
+ 
+ 
+ _gcl_au
+ 
+ 
+ Google LLC 
+ .pactcoffee.com 
+ 
+ 3 months 
+ 
+ 
+ Used by Google AdSense for experimenting with advertisement efficiency across websites using their services 
+ 
+ 
+ 
+ personalization_id
+ 
+ 
+ Twitter Inc. 
+ .twitter.com 
+ 
+ 1 year 1 month 
+ 
+ 
+ This cookie carries out information about how the end user uses the website and any advertising that the end user may have seen before visiting the said website. 
+ 
+ 
+ 
+ FPID
+ 
+ .pactcoffee.com 
+ 
+ 1 year 1 month 
+ 
+ 
+ This cookie is used to track user behavior and preferences to provide a more personalized experience. 
+ 
+ 
+ 
+ test_cookie
+ 
+ 
+ Google LLC 
+ .doubleclick.net 
+ 
+ 15 minutes 
+ 
+ 
+ This cookie is set by DoubleClick (which is owned by Google) to determine if the website visitor's browser supports cookies. 
+ 
+ 
+ 
+ _uetvid
+ 
+ 
+ Microsoft Corporation 
+ .pactcoffee.com 
+ 
+ 1 year 
+ 
+ 
+ This is a cookie utilised by Microsoft Bing Ads and is a tracking cookie. It allows us to engage with a user that has previously visited our website. 
+ 
+ 
+ 
+ recordID
+ 
+ 
+ dotdigital Inc. 
+ .pactcoffee.com 
+ 
+ 1 year 
+ 
+ 
+ This cookie name is associated with services from UK email marketing company DotMailer. Their software placed on a website enables the owners to track when email campaign recipients land on the target website, which enables monitoring of the effectiveness of a campaign. This cookie is a unique user identifier, enabling persistent linking of behaviour on the site to a particular user and email campaign response. 
+ 
+ 
+ 
+ NID
+ 
+ 
+ Google LLC 
+ .google.com 
+ 
+ 6 months 3 days 
+ 
+ 
+ This cookie is set by DoubleClick (which is owned by Google) to help build a profile of your interests and show you relevant ads on other sites. 
+ 
+ 
+ 
+ _fbp
+ 
+ 
+ Meta Platform Inc. 
+ .pactcoffee.com 
+ 
+ 3 months 
+ 
+ 
+ Used by Meta to deliver a series of advertisement products such as real time bidding from third party advertisers 
+ 
+ 
+ 
+ dmSessionID
+ 
+ .pactcoffee.com 
+ 
+ 20 minutes 
+ 
+ 
+ This cookie name is associated with services from UK email marketing company DotMailer. Their software placed on a website enables the owners to track when email campaign recipients land on the target website, which enables monitoring of the effectiveness of a campaign. This cookie is a short lived session identifier. 
+ 
+ 
+ 
+ lidc
+ 
+ 
+ Microsoft Corporation 
+ .linkedin.com 
+ 
+ 1 day 
+ 
+ 
+ This is a Microsoft MSN 1st party cookie that ensures the proper functioning of this website. 
+ 
+ 
+ 
+ _rdt_uuid
+ 
+ .pactcoffee.com 
+ 
+ 3 months 
+ 
+ 
+ This cookie is used to identify a browser over time to show relevant advertisements to users by collecting data on their preferences and behavior across multiple sites. 
+ 
+ 
+ 
+ bcookie
+ 
+ 
+ Microsoft Corporation 
+ .linkedin.com 
+ 
+ 1 year 
+ 
+ 
+ This is a Microsoft MSN 1st party cookie for sharing the content of the website via social media. 
+ 
+ 
+ 
+ IDE
+ 
+ 
+ Google LLC 
+ .doubleclick.net 
+ 
+ 1 year 
+ 
+ 
+ This cookie is set by Doubleclick and carries out information about how the end user uses the website and any advertising that the end user may have seen before visiting the said website. 
+ 
+ 
+ 
+ __attentive_id
+ 
+ www.pactcoffee.com 
+ 
+ 1 year 1 month 
+ 
+ 
+ This cookie is used to track and personalize the user experience, tailoring the content or advertisements based on the user's interactions and preferences. 
+ 
+ 
+ 
+ _uetsid
+ 
+ 
+ Microsoft Corporation 
+ .pactcoffee.com 
+ 
+ 1 day 
+ 
+ 
+ This cookie is used by Bing to determine what ads should be shown that may be relevant to the end user perusing the site. 
+ 
+ 
+ 
+ muc_ads
+ 
+ 
+ Twitter 
+ .t.co 
+ 
+ 1 year 1 month 
+ 
+ 
+ This cookie is used for targeting and advertising purposes. It helps track and personalize advertising content to enhance user experience. 
+ 
+ 
+ 
+ MUID
+ 
+ 
+ Microsoft Corporation 
+ .bing.com 
+ 
+ 1 year 
+ 
+ 
+ This cookie is widely used my Microsoft as a unique user identifier. It can be set by embedded microsoft scripts. Widely believed to sync across many different Microsoft domains, allowing user tracking. 
+ 
+ 
+ 
+ YSC
+ 
+ 
+ Google LLC 
+ .youtube.com 
+ 
+ Session 
+ 
+ 
+ This cookie is set by YouTube to track views of embedded videos. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Functionality cookies are used to remember visitor information on the website, eg. language, timezone, enhanced content. 
+ 
+ 
+ Cookie report
+ 
+ 
+ 
+ Name 
+ 
+ Provider / Domain
+ 
+ 
+ Expiration 
+ 
+ Description 
+ 
+ 
+ 
+ 
+ _lr_tabs_-cl1xyk%2Fpact-coffee-production
+ 
+ www.pactcoffee.com 
+ 
+ 1 day 
+ 
+ 
+ This cookie is to track user sessions with LogRocket 
+ 
+ 
+ 
+ __attentive_ss_referrer
+ 
+ www.pactcoffee.com 
+ 
+ 30 minutes 
+ 
+ 
+ This cookie is used to track the user's referral URL, helping to understand the user's navigation path to the website before arrival, for improving user experience and site analytics. 
+ 
+ 
+ 
+ MSPTC
+ 
+ 
+ Microsoft 
+ .bing.com 
+ 
+ 1 year 
+ 
+ 
+ This cookie is used to track user engagement and interaction with the website to enhance customer experience and website functionality. It may collect information about how users navigate and use the site, helping to identify preferences and improve service delivery. 
+ 
+ 
+ 
+ IR_gbd
+ 
+ .pactcoffee.com 
+ 
+ Session 
+ 
+ 
+ This cookie is likely used to support referral tracking and affiliate program optimizations, helping in identifying and rewarding websites that redirect visitors to appsumo.com. 
+ 
+ 
+ 
+ __stripe_mid
+ 
+ 
+ Stripe Inc. 
+ .www.pactcoffee.com 
+ 
+ 1 year 
+ 
+ 
+ This cookie is associated with Calendly, a Meeting Schedulers that some websites employ. This cookie allows the meeting scheduler to function within the website. 
+ 
+ 
+ 
+ FPLC
+ 
+ .pactcoffee.com 
+ 
+ 20 hours 
+ 
+ 
+ This cookie is used to store and track the performance and functionality preferences of the website users to enhance their browsing experience. It may also be involved in collecting analytics data to measure how users interact with the site's features. 
+ 
+ 
+ 
+ __stripe_sid
+ 
+ 
+ Stripe Inc. 
+ .www.pactcoffee.com 
+ 
+ 30 minutes 
+ 
+ 
+ This cookie is associated with Calendly, a Meeting Schedulers that some websites employ. This cookie allows the meeting scheduler to function within the website. 
+ 
+ 
+ 
+ _lr_uf_-cl1xyk
+ 
+ www.pactcoffee.com 
+ 
+ Session 
+ 
+ 
+ This cookie is to track user sessions with LogRocket 
+ 
+ 
+ 
+ IR_16916
+ 
+ .pactcoffee.com 
+ 
+ Session 
+ 
+ 
+ 
+ 
+ 
+ 
+ _lr_hb_-cl1xyk%2Fpact-coffee-production
+ 
+ www.pactcoffee.com 
+ 
+ 1 day 
+ 
+ 
+ This cookie is to track user sessions with LogRocket 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Cookies are small text files that are placed on your computer by websites that you visit. Websites use cookies to help users navigate efficiently and perform certain functions. Cookies that are required for the website to operate properly are allowed to be set without your permission. All other cookies need to be approved before they can be set in the browser. 
+
+You can change your consent to cookie usage at any time on our Privacy Policy page. 
+		 
+ 
+ We also use cookies to collect data for the purpose of personalizing and measuring the effectiveness of our advertising. For more details, visit the Google Privacy Policy. 
+ 
+		 
+ 
+ Cookies consent ID :
+ 
+ 
+ 
+ 
+	Cookie report created by CookieScript</td></tr>
+</tbody></table>
+<table cellpadding="1" cellspacing="1" border="1">
+<thead>
+<tr><td rowspan="1" colspan="3" data-tags="">PC-NAV-1-2</td></tr>
+</thead>
+<tbody>
+<tr><td>open</td><td>https://www.google.com/<datalist><option>https://www.google.com/</option></datalist></td><td></td></tr>
+<tr><td>open</td><td>https://www.pactcoffee.com/christmas-a<datalist><option>https://www.pactcoffee.com/christmas-a</option></datalist></td><td></td></tr>
+<tr><td>click</td><td>xpath=//a[@id='dp-d1-2']/span<datalist><option>xpath=//a[@id='dp-d1-2']/span</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Subscribe & Save'])[1]/following::span[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='ALL COFFEES'])[1]/preceding::span[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='BEST SELLERS'])[1]/preceding::span[2]</option><option>xpath=//*/text()[normalize-space(.)='Browse Coffees']/parent::*</option><option>xpath=//li[2]/a/span</option><option>css=#dp-d1-2 > span</option></datalist></td><td></td></tr>
+<tr><td>open</td><td>https://www.pactcoffee.com/coffees<datalist><option>https://www.pactcoffee.com/coffees</option></datalist></td><td></td></tr>
+<tr><td>click</td><td>xpath=//img[@alt='Espresso Coffees Category tile']<datalist><option>xpath=//img[@alt='Espresso Coffees Category tile']</option><option>xpath=//div[@id='plp-hubs-banner-categories-tiles-coffee']/div/div/div[4]/a/div/div/div/img</option><option>xpath=//div[4]/a/div/div/div/img</option></datalist></td><td></td></tr>
+<tr><td>verifyText</td><td>xpath=//div[@id='coffee-shop']/div/div/h1<datalist><option>xpath=//div[@id='coffee-shop']/div/div/h1</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='CHOOSE BREW METHOD'])[3]/following::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Honduras'])[2]/following::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Home'])[1]/preceding::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Coffees'])[1]/preceding::h1[1]</option><option>xpath=//h1</option><option>css=h1.col-12.px-0.title.mb-2.mb-lg-1.t-secondary.title-and-bcrumbs-mobile</option></datalist></td><td>Espresso Coffees</td></tr>
+<tr><td>verifyTitle</td><td>Espresso Coffees | Pact Coffee<datalist><option>Espresso Coffees | Pact Coffee</option></datalist></td><td></td></tr>
+<tr><td>verifyText</td><td>xpath=//div[@id='plp-card-0']/div/div/div/div[2]/div/div/div[2]/div/span<datalist><option>xpath=//div[@id='plp-card-0']/div/div/div/div[2]/div/div/div[2]/div/span</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Featured'])[5]/following::span[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Price: High to Low'])[2]/following::span[2]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='From'])[1]/preceding::span[1]</option><option>xpath=//*/text()[normalize-space(.)='House Espresso']/parent::*</option><option>xpath=//div[2]/div/div/div[2]/div/span</option><option>css=span.two-line-clamp</option></datalist></td><td>House Espresso</td></tr>
+</tbody></table>
+<table cellpadding="1" cellspacing="1" border="1">
+<thead>
+<tr><td rowspan="1" colspan="3" data-tags="">PC-NAV-1-3</td></tr>
+</thead>
+<tbody>
+<tr><td>open</td><td>https://www.google.com/<datalist><option>https://www.google.com/</option></datalist></td><td></td></tr>
+<tr><td>open</td><td>https://www.pactcoffee.com/<datalist><option>https://www.pactcoffee.com/</option></datalist></td><td></td></tr>
+<tr><td>click</td><td>xpath=//a[@id='dp-d1-2']/span<datalist><option>xpath=//a[@id='dp-d1-2']/span</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Subscribe & Save'])[1]/following::span[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='ALL COFFEES'])[1]/preceding::span[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='BEST SELLERS'])[1]/preceding::span[2]</option><option>xpath=//*/text()[normalize-space(.)='Browse Coffees']/parent::*</option><option>xpath=//li[2]/a/span</option><option>css=#dp-d1-2 > span</option></datalist></td><td></td></tr>
+<tr><td>verifyText</td><td>xpath=//div[@id='page-wrapper']/div/h1<datalist><option>xpath=//div[@id='page-wrapper']/div/h1</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='CHOOSE BREW METHOD'])[3]/following::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Honduras'])[2]/following::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Home'])[1]/preceding::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Browse Coffees'])[6]/preceding::h1[1]</option><option>xpath=//h1</option><option>css=h1.col-12.px-0.title.t-secondary.title-and-bcrumbs-mobile</option></datalist></td><td>Browse Coffees</td></tr>
+<tr><td>click</td><td>xpath=//nav[@id='navbar']/div/a/div<datalist><option>xpath=//nav[@id='navbar']/div/a/div</option><option>xpath=//a/div</option><option>css=div.hover</option></datalist></td><td></td></tr>
+<tr><td>verifyTitle</td><td>The UK's Best Coffee Delivery & Subscription Service | Pact Coffee<datalist><option>The UK's Best Coffee Delivery & Subscription Service | Pact Coffee</option></datalist></td><td></td></tr>
+</tbody></table>
+<table cellpadding="1" cellspacing="1" border="1">
+<thead>
+<tr><td rowspan="1" colspan="3" data-tags="">PC-NAV-1-4</td></tr>
+</thead>
+<tbody>
+<tr><td>open</td><td>https://www.pactcoffee.com/<datalist><option>https://www.pactcoffee.com/</option></datalist></td><td></td></tr>
+<tr><td>click</td><td>xpath=//a[@id='dp-d1-4']/span<datalist><option>xpath=//a[@id='dp-d1-4']/span</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Gift Subscriptions'])[1]/following::span[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Brewing Gifts'])[1]/following::span[2]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='All Equipment'])[1]/preceding::span[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Brewing Equipment'])[1]/preceding::span[2]</option><option>xpath=//*/text()[normalize-space(.)='Equipment']/parent::*</option><option>xpath=//li[4]/a/span</option><option>css=#dp-d1-4 > span</option></datalist></td><td></td></tr>
+<tr><td>verifyText</td><td>xpath=//div[@id='page-wrapper']/div/h1<datalist><option>xpath=//div[@id='page-wrapper']/div/h1</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='CHOOSE BREW METHOD'])[3]/following::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Honduras'])[2]/following::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Home'])[1]/preceding::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Equipment'])[5]/preceding::h1[1]</option><option>xpath=//*/text()[normalize-space(.)='Coffee Equipment']/parent::*</option><option>xpath=//h1</option><option>css=h1.col-12.px-0.title.t-secondary.title-and-bcrumbs-mobile</option></datalist></td><td>Coffee Equipment</td></tr>
+<tr><td>verifyTitle</td><td>Coffee Equipment | Pact Coffee<datalist><option>Coffee Equipement | Pact Coffee</option><option>Coffee Equipment | Pact Coffee</option></datalist></td><td></td></tr>
+<tr><td>click</td><td>xpath=//img[@alt='Coffee Grinders Category tile']<datalist><option>xpath=//img[@alt='Coffee Grinders Category tile']</option><option>xpath=//div[@id='plp-hubs-banner-categories-tiles-equipment']/div/div/div[3]/a/div/div/div/img</option><option>xpath=//div[3]/a/div/div/div/img</option></datalist></td><td></td></tr>
+<tr><td>verifyText</td><td>xpath=//div[@id='equipment-shop']/div/div/h1<datalist><option>xpath=//div[@id='equipment-shop']/div/div/h1</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='CHOOSE BREW METHOD'])[3]/following::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Honduras'])[2]/following::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Home'])[1]/preceding::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Equipment'])[5]/preceding::h1[1]</option><option>xpath=//h1</option><option>css=h1.col-12.px-0.title.mb-2.mb-lg-1.t-secondary.title-and-bcrumbs-mobile</option></datalist></td><td>Coffee Grinders</td></tr>
+<tr><td>verifyTitle</td><td>Coffee Grinders | Pact Coffee<datalist><option>Coffee Grinders | Pact Coffee</option></datalist></td><td></td></tr>
+<tr><td>verifyText</td><td>xpath=//div[@id='plp-card-0']/div/div/div/div[2]/div/div/div[2]/div/span<datalist><option>xpath=//div[@id='plp-card-0']/div/div/div/div[2]/div/div/div[2]/div/span</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Featured'])[5]/following::span[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Price: High to Low'])[2]/following::span[2]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='£209.95'])[1]/preceding::span[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Perfect grinding for everything from espresso to cold brew.'])[1]/preceding::span[2]</option><option>xpath=//*/text()[normalize-space(.)='Sage Smart Grinder Pro & Coffee']/parent::*</option><option>xpath=//div[2]/div/div/div[2]/div/span</option><option>css=span.two-line-clamp</option></datalist></td><td>Sage Smart Grinder Pro & Coffee</td></tr>
+</tbody></table>
+<table cellpadding="1" cellspacing="1" border="1">
+<thead>
+<tr><td rowspan="1" colspan="3" data-tags="">PC-NAV-1-5</td></tr>
+</thead>
+<tbody>
+<tr><td>open</td><td>https://www.pactcoffee.com/<datalist><option>https://www.pactcoffee.com/</option></datalist></td><td></td></tr>
+<tr><td>click</td><td>xpath=//a[@id='dp-d1-3']/span<datalist><option>xpath=//a[@id='dp-d1-3']/span</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='FIND YOUR COFFEE'])[1]/following::span[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Christmas Coffees'])[1]/following::span[2]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='All Christmas'])[1]/preceding::span[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Christmas Coffees'])[2]/preceding::span[2]</option><option>xpath=//*/text()[normalize-space(.)='SHOP CHRISTMAS']/parent::*</option><option>xpath=//li[3]/a/span</option><option>css=#dp-d1-3 > span</option></datalist></td><td></td></tr>
+<tr><td>click</td><td>xpath=//section[@id='hero-banner']/div/div/div/div<datalist><option>xpath=//section[@id='hero-banner']/div/div/div/div</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='CHOOSE BREW METHOD'])[3]/following::div[16]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Honduras'])[2]/following::div[17]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='All Christmas'])[4]/preceding::div[3]</option><option>xpath=//section/div/div/div/div</option><option>css=div.col-10.col-xl-8.col-xxl-6.px-4.px-md-0.d-flex.align-items-center.mx-auto.justify-content-center.t-center</option></datalist></td><td></td></tr>
+<tr><td>verifyText</td><td>xpath=//section[@id='hero-banner']/div/div/div/div/h1<datalist><option>xpath=//section[@id='hero-banner']/div/div/div/div/h1</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='CHOOSE BREW METHOD'])[3]/following::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Honduras'])[2]/following::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='All Christmas'])[4]/preceding::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Advent Calendars'])[1]/preceding::h1[1]</option><option>xpath=//*/text()[normalize-space(.)='Christmas at Pact']/parent::*</option><option>xpath=//h1</option><option>css=h1.mb-0</option></datalist></td><td>Christmas at Pact</td></tr>
+<tr><td>verifyTitle</td><td>Shop Christmas | Pact Coffee<datalist><option>Shop Christmas | Pact Coffee</option></datalist></td><td></td></tr>
+<tr><td>click</td><td>xpath=//div[@id='plp-hubs-banner-categories-tiles-dt']/div/div/div[2]/a/div/div/div[2]<datalist><option>xpath=//div[@id='plp-hubs-banner-categories-tiles-dt']/div/div/div[2]/a/div/div/div[2]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='All Christmas'])[4]/following::div[5]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Christmas at Pact'])[1]/following::div[15]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Christmas Coffees'])[7]/preceding::div[2]</option><option>xpath=//div[2]/a/div/div/div[2]</option></datalist></td><td></td></tr>
+<tr><td>click</td><td>xpath=//section[@id='hero-banner']/div/div/div/div/h1<datalist><option>xpath=//section[@id='hero-banner']/div/div/div/div/h1</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='CHOOSE BREW METHOD'])[3]/following::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Honduras'])[2]/following::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='All Christmas'])[4]/preceding::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Advent Calendars'])[1]/preceding::h1[1]</option><option>xpath=//*/text()[normalize-space(.)='The Pact Coffee Advent Calendar']/parent::*</option><option>xpath=//h1</option><option>css=h1.mb-0</option></datalist></td><td></td></tr>
+<tr><td>verifyText</td><td>xpath=//section[@id='hero-banner']/div/div/div/div/h1<datalist><option>xpath=//section[@id='hero-banner']/div/div/div/div/h1</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='CHOOSE BREW METHOD'])[3]/following::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Honduras'])[2]/following::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='All Christmas'])[4]/preceding::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Advent Calendars'])[1]/preceding::h1[1]</option><option>xpath=//*/text()[normalize-space(.)='The Pact Coffee Advent Calendar']/parent::*</option><option>xpath=//h1</option><option>css=h1.mb-0</option></datalist></td><td>The Pact Coffee Advent Calendar</td></tr>
+<tr><td>verifyText</td><td>//*[@id="plp-card-0"]/div/div/div/div[2]/div/div[1]<datalist><option>//*[@id="plp-card-0"]/div/div/div/div[2]</option><option>/html/body/main/div[6]/div/div/div[2]/div/div[2]/div/div/div[1]/a/div/div/div/div/div/div[2]/div/div[1]</option><option>//*[@id="plp-card-0"]/div/div/div/div[2]/div/div[1]</option></datalist></td><td>25 Day Coffee Advent Calendar - Ground</td></tr>
+<tr><td>verifyTitle</td><td>Pact Coffee Advent Calendar | Best Advent Calendar 2026 | Pact Coffee<datalist><option>Pact Coffee Advent Calendar | Best Advent Calendar 2026 | Pact Coffee</option></datalist></td><td></td></tr>
+</tbody></table>
+<table cellpadding="1" cellspacing="1" border="1">
+<thead>
+<tr><td rowspan="1" colspan="3" data-tags="">PC-NAV-1-6</td></tr>
+</thead>
+<tbody>
+<tr><td>open</td><td>https://www.google.com/<datalist><option>https://www.google.com/</option></datalist></td><td></td></tr>
+<tr><td>open</td><td>https://www.pactcoffee.com/christmas-a<datalist><option>https://www.pactcoffee.com/christmas-a</option></datalist></td><td></td></tr>
+<tr><td>click</td><td>link=Contact us<datalist><option>link=Contact us</option><option>xpath=//div[@id='tile-6-4']/a</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='FAQs'])[1]/following::a[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Brew Guides'])[1]/following::a[2]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Blog'])[1]/preceding::a[1]</option><option>xpath=//a[contains(@href, '/contact')]</option><option>xpath=//li[6]/div/div/div/div[4]/a</option><option>css=#tile-6-4 > a.nav-item-img.mb-0</option></datalist></td><td></td></tr>
+<tr><td>open</td><td>https://www.pactcoffee.com/contact<datalist><option>https://www.pactcoffee.com/contact</option></datalist></td><td></td></tr>
+<tr><td>verifyText</td><td>xpath=//section[@id='new-hero-banner']/div/div/div/div/h1[2]<datalist><option>xpath=//section[@id='new-hero-banner']/div/div/div/div/h1[2]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Contact us'])[4]/following::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='CHOOSE BREW METHOD'])[3]/following::h1[2]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='FAQs'])[4]/preceding::h1[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='browse our FAQs'])[1]/preceding::h1[1]</option><option>xpath=//h1[2]</option><option>css=h1.desktop-xs.h2.secondary-display.t-center.my-2.t-secondary</option></datalist></td><td>Contact us</td></tr>
+<tr><td>verifyTitle</td><td>Contact Us | Pact Coffee | Pact Coffee<datalist><option>Contact Us | Pact Coffee | Pact Coffee</option></datalist></td><td></td></tr>
+</tbody></table>
+<table cellpadding="1" cellspacing="1" border="1">
+<thead>
+<tr><td rowspan="1" colspan="3" data-tags="">PC-NAV-1-7</td></tr>
+</thead>
+<tbody>
+<tr><td>open</td><td>https://www.google.com/<datalist><option>https://www.google.com/</option></datalist></td><td></td></tr>
+<tr><td>open</td><td>https://www.pactcoffee.com/christmas-a<datalist><option>https://www.pactcoffee.com/christmas-a</option></datalist></td><td></td></tr>
+<tr><td>click</td><td>xpath=//div[@id='navbar-left']/ul/li/a/span<datalist><option>xpath=//div[@id='navbar-left']/ul/li/a/span</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Browse Coffees'])[1]/preceding::span[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='ALL COFFEES'])[1]/preceding::span[2]</option><option>xpath=//*/text()[normalize-space(.)='Subscribe & Save']/parent::*</option><option>xpath=//a/span</option><option>css=a > span</option></datalist></td><td></td></tr>
+<tr><td>open</td><td>https://www.pactcoffee.com/coffee-plans/signup<datalist><option>https://www.pactcoffee.com/coffee-plans/signup</option></datalist></td><td></td></tr>
+<tr><td>click</td><td>xpath=//div[@id='signupB']/div[2]/div/div/div[3]/h5<datalist><option>xpath=//div[@id='signupB']/div[2]/div/div/div[3]/h5</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Wholebean'])[1]/preceding::h5[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Ground'])[1]/preceding::h5[1]</option><option>xpath=//*/text()[normalize-space(.)='How would you like your coffee?']/parent::*</option><option>xpath=//h5</option><option>css=h5.sf-store-title.with-promo</option></datalist></td><td></td></tr>
+<tr><td>verifyText</td><td>xpath=//div[@id='signupB']/div[2]/div/div/div[3]/h5<datalist><option>xpath=//div[@id='signupB']/div[2]/div/div/div[3]/h5</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Wholebean'])[1]/preceding::h5[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Ground'])[1]/preceding::h5[1]</option><option>xpath=//*/text()[normalize-space(.)='How would you like your coffee?']/parent::*</option><option>xpath=//h5</option><option>css=h5.sf-store-title.with-promo</option></datalist></td><td>How would you like your coffee?</td></tr>
+<tr><td>verifyText</td><td>xpath=//div[@id='signupB']/div[2]/div[2]/div/div/div/div/div/div[2]<datalist><option>xpath=//div[@id='signupB']/div[2]/div[2]/div/div/div/div/div/div[2]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Pods'])[2]/following::div[9]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Ground'])[2]/following::div[12]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='next'])[1]/preceding::div[4]</option><option>xpath=//*/text()[normalize-space(.)='I want']/parent::*</option><option>xpath=//div[2]/div[2]/div/div/div/div/div/div[2]</option><option>css=div.col-12.px-0.d-flex.align-items-center.justify-content-center.sf2-text</option></datalist></td><td>I want whole beans</td></tr>
+<tr><td>verifyText</td><td>xpath=//div[@id='signupB']/div[2]/div[2]/div/div/div/div/div[2]/div[2]<datalist><option>xpath=//div[@id='signupB']/div[2]/div[2]/div/div/div/div/div[2]/div[2]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Pods'])[2]/following::div[12]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='next'])[1]/preceding::div[1]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Terms of Use'])[1]/preceding::div[6]</option><option>xpath=//div[2]/div/div/div/div/div[2]/div[2]</option></datalist></td><td>I want ground coffee</td></tr>
+<tr><td>verifyTitle</td><td>Create your coffee plan | Pact Coffee<datalist><option>Create your coffee plan | Pact Coffee</option></datalist></td><td></td></tr>
+</tbody></table>
+</body>
+</html>

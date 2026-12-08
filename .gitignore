@@ -1,0 +1,22 @@
+# Lokálna pracovná zložka (nekomituje sa)
+ZTS_Pact_Coffee/
+
+# Dočasné súbory Excelu / Office
+~$*
+*.tmp
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editory
+.vscode/
+.idea/
+
+# Výstupy automatizácie (reporty sa generujú lokálne)
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+.env

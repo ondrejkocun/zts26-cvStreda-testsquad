@@ -1,0 +1,300 @@
+# Testovacie prípady – Pact Coffee
+
+- **Testovaný systém:** `https://www.pactcoffee.com/`
+- **Šablóna:** vychádza zo šablóny vytvorenej na cvičeniach (hárok *Šablóna* v [test-cases.xlsm](test-cases.xlsm))
+- **Krokové detaily automatizovaných testov:** hárky `PC-NAV-1-1` až `PC-NAV-1-7` v [test-cases.xlsm](test-cases.xlsm)
+- **Prehliadač:** Google Chrome
+- **Stavy:** `PASS` / `FAIL` / `BLOCKED` / `NOT RUN`
+
+> ⚠️ **Stav vykonania.** Stavy sa zapisujú až po reálnom behu – žiadny stav nie je odhad.
+> Vykonaná je zatiaľ HTTP vrstva (8. 12. 2026). Výsledky testov `PC-NAV-*` sa prenesú
+> z hárkov v [test-cases.xlsm](test-cases.xlsm) po overovacom behu v Katalon Recorderi,
+> manuálne testy sa dopĺňajú priebežne podľa [evidence/manual-runs/](../evidence/manual-runs/).
+
+## Legenda
+
+| Skratka | Význam |
+|---|---|
+| **EC** | ekvivalenčné triedy · **BVA** – hraničné hodnoty · **RT** – rozhodovacia tabuľka · **SP** – stavové prechody · **OCH** – odhadovanie chýb |
+| **P1/P2/P3** | priorita (P1 = najvyššia) |
+| **R1–R8** | riziko podľa [test-strategy.md](test-strategy.md#31-produktové-riziká) |
+| **A/M** | A = automatizovaný, M = manuálny |
+
+## Prehľad testovacích prípadov
+
+| ID | Názov | Technika | Typ | Prio | Riziko | A/M | Nástroj | Stav |
+|---|---|---|---|---|---|---|---|---|
+| TC-01 | Cookie lišta sa zobrazí novému návštevníkovi | SP | poz. | P1 | R3 | M | – | NOT RUN |
+| TC-02 | „Accept all" skryje cookie lištu | RT, SP | poz. | P1 | R3 | A | Katalon `PC-NAV-1-1` | NOT RUN |
+| TC-03 | Súhlas pretrvá pri prechode na inú stránku | SP | poz. | P2 | R3 | M | – | NOT RUN |
+| TC-04 | Vlastný výber cookies – všetko zapnuté | RT | poz. | P2 | R3 | M | – | NOT RUN |
+| TC-05 | Vlastný výber cookies – len nevyhnutné | RT | neg. | P1 | R3 | M | – | NOT RUN |
+| TC-06 | Vlastný výber cookies – len reklamné | RT | neg. | P2 | R3 | M | – | NOT RUN |
+| TC-07 | Obnovenie stránky bez voľby – lišta sa zobrazí znova | RT, SP | neg. | P2 | R3 | M | – | NOT RUN |
+| TC-08 | Vymazanie cookies – lišta sa zobrazí znova | SP | neg. | P3 | R3 | M | – | NOT RUN |
+| TC-09 | Browse Coffees → Espresso Coffees | EC | poz. | P1 | R2 | A | Katalon `PC-NAV-1-2` | NOT RUN |
+| TC-10 | Equipment → Coffee Grinders | EC | poz. | P2 | R2 | A | Katalon `PC-NAV-1-4` | NOT RUN |
+| TC-11 | Logo Pact vracia na domovskú stránku | SP | poz. | P2 | R2 | A | Katalon `PC-NAV-1-3` | NOT RUN |
+| TC-12 | Shop Christmas → Advent Calendar | EC | poz. | P3 | R6 | A | Katalon `PC-NAV-1-5` | NOT RUN |
+| TC-13 | About us → Contact us | EC | poz. | P2 | R2 | A | Katalon `PC-NAV-1-6` | NOT RUN |
+| TC-14 | Všetky položky menu vedú na dostupnú stránku | EC | poz. | P1 | R2 | A | Playwright `nav-links` | **FAIL** |
+| TC-15 | Subscribe & Save spustí sprievodcu | SP | poz. | P1 | R1 | A | Katalon `PC-NAV-1-7` | NOT RUN |
+| TC-16 | Všetky odkazy v pätičke sú dostupné (HTTP 200) | EC | poz. | P2 | R5 | A | Playwright `footer-links` | PASS |
+| TC-17 | Odkaz „Blog" v pätičke (`/Blog`) – veľkosť písmen v URL | EC, OCH | neg. | P3 | R5 | A | Playwright `footer-links` | PASS |
+| TC-18 | Relatívny odkaz „FIND YOUR COFFEE" z vnorenej stránky | OCH | neg. | P2 | R2 | M | – | NOT RUN |
+| TC-19 | Presmerovanie HTTP → HTTPS | EC | poz. | P2 | R8 | A | Playwright `http-redirect` | PASS |
+| TC-20 | Sprievodca: krok 1 → ďalší krok po voľbe typu kávy | SP | poz. | P1 | R1 | M | – | NOT RUN |
+| TC-21 | Sprievodca: tlačidlo späť v prehliadači | SP | neg. | P1 | R1 | M | – | NOT RUN |
+| TC-22 | Sprievodca: priame otvorenie kroku 3 bez krokov 1–2 | SP, OCH | neg. | P2 | R1 | M | – | NOT RUN |
+| TC-23 | Zľavový kód `subscribe25` (platný) | EC | poz. | P1 | R4 | M | – | NOT RUN |
+| TC-24 | Zľavový kód `neexistujuci123` (neplatný) | EC | neg. | P2 | R4 | M | – | NOT RUN |
+| TC-25 | Zľavový kód – prázdna hodnota | EC, BVA | neg. | P3 | R4 | M | – | NOT RUN |
+| TC-26 | Zľavový kód so špeciálnymi znakmi `abc!#%` | EC | neg. | P2 | R4 | M | – | NOT RUN |
+| TC-27 | Zľavový kód dlhý 255 znakov | BVA | neg. | P3 | R4 | M | – | NOT RUN |
+| TC-28 | Neexistujúca URL vracia HTTP 404 | EC | neg. | P2 | R8 | A | Playwright `error-pages` | PASS |
+| TC-29 | 404 stránka ponúka navigáciu späť na web | OCH | neg. | P3 | R8 | M | – | NOT RUN |
+| TC-30 | Sprievodca: najnižšia ponúkaná hodnota (dolná hranica) | BVA | poz. | P2 | R1 | M | – | NOT RUN |
+| TC-31 | Sprievodca: najvyššia ponúkaná hodnota (horná hranica) | BVA | poz. | P2 | R1 | M | – | NOT RUN |
+| TC-32 | Stránka FAQ je dostupná v prehliadači | OCH | neg. | P2 | R2 | M | – | NOT RUN |
+
+**Súhrn:** 32 testovacích prípadov · 12 automatizovaných / 20 manuálnych ·
+18 pozitívnych / 14 negatívnych · 5 techník návrhu (EC, BVA, RT, SP, OCH).
+
+**Stav vykonania k 8. 12. 2026:** vykonaná HTTP vrstva – 5 testovacích prípadov / 45 kontrol,
+z toho 4 PASS a 1 FAIL (TC-14). UI testy `PC-NAV-*` a manuálne testy sú zatiaľ NOT RUN.
+Dôkaz: [evidence/automation-runs/2026-12-08_playwright-http-run.md](../evidence/automation-runs/2026-12-08_playwright-http-run.md).
+
+---
+
+## Detaily testovacích prípadov
+
+Spoločná prerekvizita pre všetky testy: web `https://www.pactcoffee.com/` je dostupný,
+použitý prehliadač je Google Chrome bez blokovača reklám.
+
+### Súhlas s cookies (TC-01 – TC-08)
+
+Spoločná prerekvizita: pred testom vymazať cookies pre doménu `.pactcoffee.com`
+(Chrome DevTools → Application → Cookies → Clear). Bez toho sa lišta nezobrazí.
+Návrh vychádza z [rozhodovacej tabuľky](design/decision-table.md) a
+[stavového modelu C0–C3](design/state-model.md#1-súhlas-s-cookies).
+
+#### TC-01 – Cookie lišta sa zobrazí novému návštevníkovi
+- **Cieľ:** overiť, že systém si vyžiada súhlas pred nastavením nepovinných cookies (stav C0).
+- **Kroky:** 1. Vymazať cookies domény. 2. Otvoriť `https://www.pactcoffee.com/`.
+- **Očakávaný výsledok:** Zobrazí sa cookie lišta s nadpisom „This website uses cookies"
+  a tlačidlami *Accept all* a *Manage Cookies*. V DevTools nie sú nastavené analytické
+  ani reklamné cookies.
+- **Stav:** NOT RUN
+
+#### TC-02 – „Accept all" skryje cookie lištu *(automatizovaný)*
+- **Cieľ:** overiť prechod C0 → C1.
+- **Kroky:** podľa `PC-NAV-1-1` – otvoriť web, overiť text lišty, kliknúť *Accept all*,
+  počkať, kým text lišty zmizne.
+- **Očakávaný výsledok:** Lišta zmizne a znovu sa nezobrazí; nastavia sa cookies všetkých kategórií.
+- **Stav:** NOT RUN
+
+#### TC-03 – Súhlas pretrvá pri prechode na inú stránku
+- **Cieľ:** overiť prechod C1 → C1 (P4).
+- **Kroky:** 1. Prijať cookies na domovskej stránke. 2. Prejsť na `/coffees`. 3. Prejsť na `/contact`.
+- **Očakávaný výsledok:** Cookie lišta sa na ďalších stránkach už nezobrazí.
+- **Stav:** NOT RUN
+
+#### TC-04 – Vlastný výber cookies – všetko zapnuté (pravidlo R2)
+- **Kroky:** 1. Otvoriť web. 2. *Manage Cookies*. 3. Zapnúť Performance, Targeting aj Functionality. 4. *Save & Close*.
+- **Očakávaný výsledok:** Lišta zmizne, v DevTools sú nastavené analytické aj reklamné cookies.
+- **Stav:** NOT RUN
+
+#### TC-05 – Vlastný výber cookies – len nevyhnutné (pravidlo R3)
+- **Cieľ:** kľúčový GDPR test – odmietnutie nepovinných cookies musí byť rešpektované.
+- **Kroky:** 1. Otvoriť web. 2. *Manage Cookies*. 3. Vypnúť Performance, Targeting aj Functionality. 4. *Save & Close*. 5. Skontrolovať cookies v DevTools. 6. Obnoviť stránku a skontrolovať znova.
+- **Očakávaný výsledok:** Nastavené sú **len** nevyhnutné cookies. Analytické (`_vwo_uuid`,
+  `_vis_opt_s`) ani reklamné (`_tt_enable_cookie`, `_pinterest_ct_ua`) cookies sa nenastavia
+  ani po obnovení stránky.
+- **Stav:** NOT RUN
+
+#### TC-06 – Vlastný výber cookies – len reklamné (pravidlo R4)
+- **Kroky:** 1. *Manage Cookies*. 2. Zapnúť len Targeting. 3. *Save & Close*. 4. Skontrolovať cookies.
+- **Očakávaný výsledok:** Nastavia sa nevyhnutné a reklamné cookies, analytické nie.
+- **Stav:** NOT RUN
+
+#### TC-07 – Obnovenie stránky bez voľby (pravidlo R5)
+- **Kroky:** 1. Otvoriť web. 2. Nekliknúť na nič v lište. 3. Obnoviť stránku (F5).
+- **Očakávaný výsledok:** Lišta sa zobrazí znova, nepovinné cookies nie sú nastavené.
+- **Stav:** NOT RUN
+
+#### TC-08 – Vymazanie cookies vráti stav na začiatok (prechod P6)
+- **Kroky:** 1. Prijať cookies. 2. Vymazať cookies domény v DevTools. 3. Otvoriť web znova.
+- **Očakávaný výsledok:** Cookie lišta sa zobrazí znova (stav C0).
+- **Stav:** NOT RUN
+
+### Navigácia (TC-09 – TC-15)
+
+Automatizované testy `PC-NAV-*` sú v [automation/ui/PC-NAV.krecorder](../automation/ui/PC-NAV.krecorder),
+krokové detaily v [test-cases.xlsm](test-cases.xlsm).
+
+#### TC-09 – Browse Coffees → Espresso Coffees *(automatizovaný, `PC-NAV-1-2`)*
+- **Cieľ:** overiť cestu zákazníka z menu do kategórie espresso káv.
+- **Očakávaný výsledok:** Zobrazí sa stránka `/coffees/espresso`, nadpis H1 „Espresso Coffees",
+  titulok „Espresso Coffees | Pact Coffee" a prvý produkt v zozname „House Espresso".
+- **Stav:** NOT RUN
+
+#### TC-10 – Equipment → Coffee Grinders *(automatizovaný, `PC-NAV-1-4`)*
+- **Očakávaný výsledok:** H1 „Coffee Equipment", po kliknutí na dlaždicu H1 „Coffee Grinders",
+  titulok „Coffee Grinders | Pact Coffee" a prvý produkt „Sage Smart Grinder Pro & Coffee".
+- **Stav:** NOT RUN
+
+#### TC-11 – Logo Pact vracia na domovskú stránku *(automatizovaný, `PC-NAV-1-3`)*
+- **Cieľ:** overiť prechod P11 (návrat do východiskového stavu).
+- **Očakávaný výsledok:** Po kliknutí na logo v hlavičke je titulok stránky
+  „The UK's Best Coffee Delivery & Subscription Service | Pact Coffee".
+- **Stav:** NOT RUN
+
+#### TC-12 – Shop Christmas → Advent Calendar *(automatizovaný, `PC-NAV-1-5`)*
+- **Očakávaný výsledok:** H1 „Christmas at Pact", po prechode na adventné kalendáre
+  H1 „The Pact Coffee Advent Calendar" a produkt „25 Day Coffee Advent Calendar - Ground".
+- **⚠️ Sezónny test (riziko T1):** po vianočnej sezóne stránka zanikne alebo zmení obsah –
+  vtedy sa test označí ako `BLOCKED` s odôvodnením, nie ako `FAIL`.
+- **Stav:** NOT RUN
+
+#### TC-13 – About us → Contact us *(automatizovaný, `PC-NAV-1-6`)*
+- **Očakávaný výsledok:** Zobrazí sa `/contact`, H1 „Contact us", titulok „Contact Us | Pact Coffee | Pact Coffee".
+- **Stav:** NOT RUN
+
+#### TC-14 – Všetky položky menu vedú na dostupnú stránku *(automatizovaný, Playwright)*
+- **Cieľ:** trieda platných kategórií (EC10) – jeden test pokryje všetky položky menu.
+- **Kroky:** HTTP GET na každú URL z rozbaľovacích menu (`/coffees/all`, `/coffees/best-sellers`,
+  `/coffees/espresso`, `/coffees/filter`, `/christmas/coffees`, `/christmas/all`,
+  `/christmas/brewing-gifts`, `/gifts/coffees/step-1`, `/coffee-equipment`, `/brewing-equipment`,
+  `/coffee-machines`, `/coffee-grinders`, `/coffee-filters`, `/why-pact-coffee`, `/brew-guides`,
+  `/faq`, `/contact`, `/blog`).
+- **Očakávaný výsledok:** Každá URL vráti HTTP 200 (prípadne 301/302 na stránku s 200).
+- **Výsledok behu 8. 12. 2026:** 19 z 20 URL vrátilo HTTP 200. Adresa `/faq`
+  (menu ABOUT US → FAQs) vrátila **HTTP 403**. Zopakované 4× (2 behy × 2 pokusy) s rovnakým výsledkom.
+- **Stav:** **FAIL** → [BUG-01](test-report.md#2-nájdené-problémy)
+
+#### TC-15 – Subscribe & Save spustí sprievodcu *(automatizovaný, `PC-NAV-1-7`)*
+- **Cieľ:** vstup do hlavného konverzného toku (prechod P7, riziko R1).
+- **Očakávaný výsledok:** Zobrazí sa `/coffee-plans/signup` s otázkou
+  „How would you like your coffee?" a voľbami „I want whole beans" a „I want ground coffee";
+  titulok „Create your coffee plan | Pact Coffee".
+- **Stav:** NOT RUN
+
+### Odkazy a HTTP vrstva (TC-16 – TC-19)
+
+#### TC-16 – Všetky odkazy v pätičke sú dostupné *(automatizovaný, Playwright)*
+- **Kroky:** HTTP GET na každý odkaz pätičky (sekcie Shop, About Us, Help, Work with us, Legal).
+- **Očakávaný výsledok:** Každý odkaz vráti HTTP 200 alebo presmerovanie na stránku s HTTP 200.
+- **Výsledok behu 8. 12. 2026:** všetkých 22 odkazov pätičky vrátilo HTTP 200.
+- **Stav:** PASS
+
+#### TC-17 – Odkaz „Blog" v pätičke používa `/Blog` s veľkým písmenom *(automatizovaný)*
+- **Cieľ:** odhad chyby – pätička odkazuje na `/Blog`, zatiaľ čo menu používa `/blog`.
+- **Očakávaný výsledok:** `/Blog` vráti HTTP 200 alebo presmeruje na `/blog`.
+  Ak vráti 404, ide o chybu – zákazník sa z pätičky nedostane na blog.
+- **Predbežná kontrola 8. 12. 2026:** `/Blog` presmeruje na `https://www.pactcoffee.com/blog/` s HTTP 200 – test slúži ako regresná poistka.
+- **Výsledok behu 8. 12. 2026:** `/Blog` presmeruje na `/blog/`, HTTP 200.
+- **Stav:** PASS
+
+#### TC-18 – Relatívny odkaz „FIND YOUR COFFEE" z vnorenej stránky
+- **Cieľ:** odhad chyby – položka menu „FIND YOUR COFFEE" má relatívnu adresu
+  `quiz/flavour/get-started` bez úvodnej lomky, takže z vnorenej stránky sa môže
+  rozvinúť na nesprávnu URL.
+- **Kroky:** 1. Otvoriť `https://www.pactcoffee.com/coffees`. 2. Rozbaliť menu *Browse Coffees*.
+  3. Kliknúť na *FIND YOUR COFFEE*. 4. Zapísať výslednú URL.
+- **Očakávaný výsledok:** Otvorí sa kvíz na výber kávy (rovnaká stránka ako z domovskej stránky),
+  nie 404 ani URL typu `/coffees/quiz/flavour/get-started`.
+- **Predbežná kontrola 8. 12. 2026:** URL `/coffees/quiz/flavour/get-started` vracia HTTP 200, nie 404.
+  Overiť treba **obsah** – či ide o kvíz, alebo server len vráti náhradnú stránku.
+- **Stav:** NOT RUN
+
+#### TC-19 – Presmerovanie HTTP → HTTPS *(automatizovaný, Playwright)*
+- **Kroky:** HTTP GET na `http://www.pactcoffee.com/`.
+- **Očakávaný výsledok:** Presmerovanie (301/308) na `https://www.pactcoffee.com/`.
+- **Výsledok behu 8. 12. 2026:** `http://` presmerované na `https://`, HTTP 200.
+- **Stav:** PASS
+
+### Sprievodca predplatným (TC-20 – TC-22, TC-30 – TC-31)
+
+#### TC-20 – Krok 1 → ďalší krok po voľbe typu kávy (prechod P8)
+- **Kroky:** 1. Otvoriť `/coffee-plans/signup`. 2. Zvoliť „I want ground coffee". 3. Sledovať ďalší krok.
+- **Očakávaný výsledok:** Sprievodca prejde na ďalší krok, voľba zostáva zapamätaná
+  (po návrate je stále označená).
+- **Stav:** NOT RUN
+
+#### TC-21 – Tlačidlo späť v prehliadači (prechod P9)
+- **Kroky:** 1. Prejsť z kroku 1 na krok 2. 2. Stlačiť tlačidlo *späť* v prehliadači.
+- **Očakávaný výsledok:** Zobrazí sa predchádzajúci krok sprievodcu s pôvodnou voľbou;
+  nie prázdna stránka, chyba ani návrat na domovskú stránku.
+- **Stav:** NOT RUN
+
+#### TC-22 – Priame otvorenie kroku 3 bez krokov 1–2 (prechod P10)
+- **Kroky:** Otvoriť `https://www.pactcoffee.com/coffee-plans/signup/step-3` v novom okne bez histórie.
+- **Očakávaný výsledok:** Sprievodca používateľa presmeruje na prvý krok alebo zobrazí
+  použiteľný krok; nesmie sa zobraziť prázdna stránka ani technická chyba.
+- **Stav:** NOT RUN
+
+#### TC-30 – Najnižšia ponúkaná hodnota v sprievodcovi (dolná hranica)
+- **⚠️ Pred vykonaním doplniť:** zistiť, aké hodnoty (počet balení / frekvencia dodania)
+  sprievodca reálne ponúka, a hranicu zapísať do tohto testu.
+- **Očakávaný výsledok:** Najnižšiu ponúkanú hodnotu je možné vybrať a prenesie sa do ďalšieho kroku.
+- **Stav:** NOT RUN
+
+#### TC-31 – Najvyššia ponúkaná hodnota v sprievodcovi (horná hranica)
+- **⚠️ Pred vykonaním doplniť** rovnako ako TC-30.
+- **Očakávaný výsledok:** Najvyššiu ponúkanú hodnotu je možné vybrať a prenesie sa do ďalšieho kroku.
+- **Stav:** NOT RUN
+
+### Zľavový kód v URL (TC-23 – TC-27)
+
+Návrh podľa [ekvivalenčných tried EC1–EC4 a BVA](design/equivalence-bva.md).
+Testuje sa výhradne zobrazenie ceny v sprievodcovi – **žiadna objednávka sa nedokončí.**
+
+#### TC-23 – Platný kód `subscribe25`
+- **Kroky:** Otvoriť `/coffee-plans/signup/step-1?voucher=subscribe25`.
+- **Očakávaný výsledok:** Sprievodca sa načíta a zobrazí zľavu 25 % (web ju takto inzeruje
+  na domovskej stránke tlačidlom „Get 25% off").
+- **Stav:** NOT RUN
+
+#### TC-24 – Neexistujúci kód `neexistujuci123`
+- **Očakávaný výsledok:** Sprievodca sa načíta v štandardnej cene, zľava sa neuplatní;
+  prípadná hláška je zrozumiteľná. Nesmie nastať technická chyba.
+- **Stav:** NOT RUN
+
+#### TC-25 – Prázdna hodnota `?voucher=`
+- **Očakávaný výsledok:** Sprievodca sa správa ako bez parametra (porovnanie s EC5), bez chybovej hlášky.
+- **Stav:** NOT RUN
+
+#### TC-26 – Kód so špeciálnymi znakmi `abc!#%`
+- **Očakávaný výsledok:** Zľava sa neuplatní, stránka sa načíta normálne (žiadna chyba 5xx).
+- **Stav:** NOT RUN
+
+#### TC-27 – Kód dĺžky 255 znakov (horná praktická hranica)
+- **Očakávaný výsledok:** Zľava sa neuplatní, stránka zostáva funkčná.
+- **Stav:** NOT RUN
+
+### Chybové stavy (TC-28 – TC-29)
+
+#### TC-28 – Neexistujúca URL vracia HTTP 404 *(automatizovaný, Playwright)*
+- **Kroky:** HTTP GET na `https://www.pactcoffee.com/neexistujuca-stranka-zts`.
+- **Očakávaný výsledok:** Odpoveď HTTP 404 (nie 200 s prázdnym obsahom a nie 500).
+- **Výsledok behu 8. 12. 2026:** vrátené HTTP 404, ako sa očakávalo.
+- **Stav:** PASS
+
+#### TC-29 – 404 stránka ponúka návrat na web
+- **Kroky:** Otvoriť neexistujúcu URL v prehliadači.
+- **Očakávaný výsledok:** Zobrazí sa chybová stránka v dizajne webu s funkčnou navigáciou
+  alebo odkazom na domovskú stránku – zákazník neskončí v slepej uličke.
+- **Stav:** NOT RUN
+
+#### TC-32 – Stránka FAQ je dostupná v bežnom prehliadači
+- **Cieľ:** rozlíšiť, či HTTP 403 na `/faq` (zlyhanie TC-14) je chyba webu, alebo len
+  ochrana proti automatizovaným nástrojom. Bez tohto overenia sa nedá určiť závažnosť BUG-01.
+- **Kroky:** 1. OtvoriÅ¥ `https://www.pactcoffee.com/` v Chrome. 2. RozbaliÅ¥ menu *ABOUT US*.
+  3. Kliknúť na *FAQs*. 4. Zaznamenať, čo sa zobrazí, a uložiť snímku obrazovky.
+  5. Skúsiť to isté v režime inkognito.
+- **Očakávaný výsledok:** Zobrazí sa stránka s často kladenými otázkami.
+- **Ak sa zobrazí chyba 403:** ide o reálnu chybu dostupnosti pre zákazníka (závažnosť vysoká).
+  **Ak sa stránka zobrazí normálne:** 403 dostávame len ako automatizovaný nástroj a BUG-01
+  sa preklasifikuje na obmedzenie testovateľnosti (závažnosť nízka, ale dôležité zistenie
+  pre stratégiu automatizácie).
+- **Stav:** NOT RUN

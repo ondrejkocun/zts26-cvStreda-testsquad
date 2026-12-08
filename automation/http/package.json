@@ -1,0 +1,13 @@
+{
+  "name": "pactcoffee-http-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HTTP vrstva automatizovanych testov pre pactcoffee.com (ZTS 2026)",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}

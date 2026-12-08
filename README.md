@@ -1,1 +1,88 @@
-# zts26-cvStreda-testsquad
+# ZTS 2026 – Semestrálna práca · tím cvStreda / testsquad
+
+Testovanie verejnej časti e-shopu **Pact Coffee** (`https://www.pactcoffee.com/`).
+
+Predmet: 6BI0055 Základy testovania softvéru · FRI UNIZA · zima 2026
+
+## Čo tu nájdete
+
+| Cesta | Obsah |
+|---|---|
+| [docs/test-strategy.md](docs/test-strategy.md) | rozsah (in/out of scope), analýza rizík, testovacia stratégia |
+| [docs/test-plan.md](docs/test-plan.md) | testovací plán: rozdelenie práce, harmonogram, príprava na obhajobu |
+| [docs/test-cases.md](docs/test-cases.md) | 31 testovacích prípadov a ich stavy |
+| [docs/test-cases.xlsm](docs/test-cases.xlsm) | vyplnená tímová šablóna + krokové detaily testov `PC-NAV-*` |
+| [docs/design/](docs/design/) | techniky návrhu: ekvivalenčné triedy a hranice, rozhodovacia tabuľka, stavové modely, exploratívne charty |
+| [docs/test-report.md](docs/test-report.md) | metriky, nájdené problémy, QA stanovisko |
+| [automation/ui/](automation/ui/) | automatizované UI testy (Katalon Recorder) |
+| [automation/http/](automation/http/) | automatizované HTTP testy (Playwright) |
+| [evidence/](evidence/) | dôkazy k behom testov |
+| [docs/archive/parabank/](docs/archive/parabank/) | výstupy cvičení cv01–cv04 na pôvodnom systéme ParaBank |
+| [AI_USAGE.md](AI_USAGE.md) | ako bola pri práci použitá AI |
+
+## Testovaný systém
+
+Pact Coffee je verejný e-shop; **netestuje sa lokálne, pristupuje sa naň cez internet.**
+Netreba žiadne prihlasovacie údaje ani testovací účet – celý testovaný rozsah je
+dostupný bez prihlásenia.
+
+> **Pravidlá práce so systémom:** ide o produkčný web tretej strany. Pri testovaní
+> nevytvárame objednávky, neregistrujeme účty, neodosielame formuláre a nespúšťame
+> testy paralelne ani v slučke. Podrobnosti v [test-strategy.md, kap. 2.3](docs/test-strategy.md#23-etické-obmedzenia-a-pravidlá-práce-so-systémom).
+
+## Spustenie automatizovaných testov
+
+### 1 UI testy – Katalon Recorder (7 testov)
+
+Predpoklady: Google Chrome a doplnok
+[Katalon Recorder](https://chromewebstore.google.com/detail/katalon-recorder-selenium/ljdobmomdgdljniojadhoplhkpialdid).
+
+1. Otvoriť Katalon Recorder v Chrome.
+2. **Open** → vybrať súbor [automation/ui/PC-NAV.krecorder](automation/ui/PC-NAV.krecorder).
+3. Načíta sa test suite `PC-NAV` so siedmimi testovacími prípadmi `PC-NAV-1-1` až `PC-NAV-1-7`.
+4. Spustiť **Play Suite**.
+5. Výsledok každého kroku je v záložke *Log*; export výsledkov cez **Export → HTML**
+   uložiť do `evidence/`.
+
+Pred prvým behom vymažte cookies pre doménu `pactcoffee.com`, inak zlyhá `PC-NAV-1-1`
+(cookie lišta sa už nezobrazí).
+
+### 2 HTTP testy – Playwright (~45 kontrol)
+
+Predpoklady: Node.js 18 alebo novší.
+
+```bash
+cd automation/http
+npm install
+npm test
+```
+
+HTTP vrstva pracuje priamo s odpoveďami servera, takže **netreba sťahovať prehliadač**
+(`npx playwright install` nie je potrebné). Overené na Node.js v26.14.0.
+
+Výstup: zoznam `PASS` / `FAIL` v konzole a HTML report v `automation/http/playwright-report/`.
+Report zobrazíte príkazom `npm run report`.
+
+Testy sú zámerne konfigurované na **jeden worker bez paralelizmu** – testujeme cudzí
+produkčný web a nechceme ho zaťažovať.
+
+## Mapovanie testov na dokumentáciu
+
+| Automatizovaný test | Testovací prípad |
+|---|---|
+| `PC-NAV-1-1` | TC-02 |
+| `PC-NAV-1-2` | TC-09 |
+| `PC-NAV-1-3` | TC-11 |
+| `PC-NAV-1-4` | TC-10 |
+| `PC-NAV-1-5` | TC-12 |
+| `PC-NAV-1-6` | TC-13 |
+| `PC-NAV-1-7` | TC-15 |
+| Playwright `TC-14 *` | TC-14 |
+| Playwright `TC-16 *` | TC-16 |
+| Playwright `TC-17` | TC-17 |
+| Playwright `TC-19` | TC-19 |
+| Playwright `TC-28` | TC-28 |
+
+## Tím
+
+Zloženie tímu a rozdelenie práce: [docs/team.md](docs/team.md).

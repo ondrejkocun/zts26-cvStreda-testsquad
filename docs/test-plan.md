@@ -12,11 +12,11 @@
 
 | | |
 |---|---|
-| Navrhnutých testovacích prípadov | 33 |
-| Vykonaných | 6 (HTTP vrstva, 8. 12. 2026) |
-| Zostáva vykonať | 27 (7 UI automatizovaných + 20 manuálnych) |
-| Nájdené problémy | 1 (BUG-01, závažnosť zatiaľ neurčená) |
-| Najslabšie pokryté riziko | **R1 – sprievodca predplatným** (len TC-33) |
+| Navrhnutých testovacích prípadov | 41 |
+| Vykonaných | 21 (obe automatizované vrstvy, 5.–8. 12. 2026) |
+| Zostáva vykonať | 20 (manuálne) |
+| Nájdené problémy | 2 (BUG-01, BUG-02 – závažnosť ani jedného zatiaľ neurčená) |
+| Nepokryté riziko | **R3 – cookie lišta a GDPR** (0 vykonaných testov) |
 
 Cieľ do obhajoby: mať vykonané **všetky** testovacie prípady alebo pri nevykonaných
 uvedený jasný dôvod, a vydané podložené QA stanovisko.
@@ -39,8 +39,10 @@ Je autorom nahratých testov `PC-NAV-1-1` až `PC-NAV-1-7`.
 
 | Úloha | Výstup | Termín |
 |---|---|---|
-| Spustiť celú sadu `PC-NAV` a zaznamenať výsledky | stavy pre TC-02, 09, 10, 11, 12, 13, 15 | do 12. 12. |
-| Export výsledkov (**Export → HTML**) | `evidence/automation-runs/` | do 12. 12. |
+| ~~Spustiť sadu `PC-NAV`~~ – hotové 5. 12., všetkých 7 PASS | stavy pre TC-02, 09–13, 15 | hotové |
+| ~~Vytvoriť a spustiť sadu `PC-FILTER`~~ – hotové 8. 12., 7 PASS a 1 FAIL | TC-34 – TC-41 | hotové |
+| **Dopočítať BUG-02** – ručne spočítať decaf produkty v `/coffees/all` a v kategórii Decaf, zapísať obe čísla | určená závažnosť BUG-02 | do 12. 12. |
+| Export výsledkov oboch sád (**Export → HTML**) do repozitára | `evidence/automation-runs/` | do 12. 12. |
 | ~~Vyčistiť nahrávací šum~~ – hotové 8. 12., treba len overiť behom | upravený `.krecorder` | hotové |
 | **Nahradiť `open <URL>` reálnymi kliknutiami** v `PC-NAV-1-2`, `1-6`, `1-7` – teraz test miestami obíde menu, ktoré má overiť | upravený `.krecorder` | do 15. 12. |
 | Nahradiť najkrehkejšie XPath lokátory (`div/div/div[2]/…`) lokátormi podľa textu alebo ID | upravený `.krecorder` | do 17. 12. |

@@ -55,7 +55,7 @@ reálne objednávky, tikety ani záťaž.
 
 | Prístup | Nástroj | Čo pokrýva |
 |---|---|---|
-| UI / E2E, automatizovane | Katalon Recorder | navigácia cez menu, cookie lišta, vstup do sprievodcu |
+| UI / E2E, automatizovane | Katalon Recorder | navigácia cez menu, cookie lišta, vstup do sprievodcu, filtre a výpis produktov |
 | HTTP odpovede, automatizovane | Playwright | dostupnosť URL, presmerovania, 404, titulky stránok |
 | Manuálne a exploratívne | Chrome + DevTools | cookies, kroky sprievodcu, zľavové kódy, neznáme chyby |
 
@@ -64,7 +64,7 @@ endpointov cudzieho systému by bolo bez povolenia.
 
 ## Ako meriame, že sme hotoví
 
-- všetkých 33 testovacích prípadov má zaznamenaný stav, alebo zdôvodnené NOT RUN,
+- všetkých 41 testovacích prípadov má zaznamenaný stav, alebo zdôvodnené NOT RUN,
 - automatizované testy dávajú opakovane rovnaký výsledok,
 - každé zlyhanie má dôkaz v [evidence/](../../evidence/),
 - je vydané QA stanovisko v [test-report.md](../test-report.md).

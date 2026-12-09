@@ -11,7 +11,7 @@ Predmet: 6BI0055 Základy testovania softvéru · FRI UNIZA · zima 2026
 | [docs/test-strategy.md](docs/test-strategy.md) | rozsah (in/out of scope), analýza rizík, testovacia stratégia |
 | [docs/test-plan.md](docs/test-plan.md) | testovací plán: rozdelenie práce, harmonogram |
 | [docs/defense-notes.md](docs/defense-notes.md) | scenár obhajoby a pripravené odpovede na otázky |
-| [docs/test-cases.md](docs/test-cases.md) | 33 testovacích prípadov a ich stavy |
+| [docs/test-cases.md](docs/test-cases.md) | 41 testovacích prípadov a ich stavy |
 | [docs/test-cases.xlsm](docs/test-cases.xlsm) | vyplnená tímová šablóna + krokové detaily testov `PC-NAV-*` |
 | [docs/project/qa-canvas-v1.md](docs/project/qa-canvas-v1.md) | jednostranový prehľad: produkt, používatelia, rozsah, riziká, prístup |
 | [docs/design/](docs/design/) | techniky návrhu: ekvivalenčné triedy a hranice, rozhodovacia tabuľka, stavové modely, exploratívne charty |
@@ -34,14 +34,15 @@ dostupný bez prihlásenia.
 
 ## Spustenie automatizovaných testov
 
-### 1 UI testy – Katalon Recorder (7 testov)
+### 1 UI testy – Katalon Recorder (15 testov v dvoch sadách)
 
 Predpoklady: Google Chrome a doplnok
 [Katalon Recorder](https://chromewebstore.google.com/detail/katalon-recorder-selenium/ljdobmomdgdljniojadhoplhkpialdid).
 
 1. Otvoriť Katalon Recorder v Chrome.
 2. **Open** → vybrať súbor [automation/ui/PC-NAV.krecorder](automation/ui/PC-NAV.krecorder).
-3. Načíta sa test suite `PC-NAV` so siedmimi testovacími prípadmi `PC-NAV-1-1` až `PC-NAV-1-7`.
+3. Načíta sa sada `PC-NAV` so siedmimi prípadmi `PC-NAV-1-1` až `PC-NAV-1-7`.
+4. To isté zopakovať pre [automation/ui/PC-FILTER.krecorder](automation/ui/PC-FILTER.krecorder) – sada `PC-FILTER` s ôsmimi prípadmi `PC-FIL-2-1` až `PC-FIL-2-8` (filtrovanie produktov).
 4. Spustiť **Play Suite**.
 5. Výsledok každého kroku je v záložke *Log*; export výsledkov cez **Export → HTML**
    uložiť do `evidence/`.
@@ -80,6 +81,7 @@ produkčný web a nechceme ho zaťažovať.
 | `PC-NAV-1-5` | TC-12 |
 | `PC-NAV-1-6` | TC-13 |
 | `PC-NAV-1-7` | TC-15 |
+| `PC-FIL-2-1` … `PC-FIL-2-8` | TC-34 … TC-41 |
 | `http.spec.js` → testy `TC-14 …` | TC-14 |
 | `http.spec.js` → testy `TC-16 …` | TC-16 |
 | `http.spec.js` → test `TC-17` | TC-17 |

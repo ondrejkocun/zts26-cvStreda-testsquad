@@ -5,6 +5,7 @@ Dve odlišné vrstvy, obe automatizované:
 | Zložka | Vrstva | Nástroj | Testy | Pokrýva |
 |---|---|---|---|---|
 | [ui/](ui/) | UI / E2E | Katalon Recorder (Chrome) | 7 (`PC-NAV-1-1` … `PC-NAV-1-7`) | cookie lišta, navigácia v menu, vstup do sprievodcu predplatným |
+| [ui/](ui/) | UI / E2E | Katalon Recorder (Chrome) | 8 (`PC-FIL-2-1` … `PC-FIL-2-8`) | filtre produktov, dlaždice kategórií, detail produktu |
 | [http/](http/) | HTTP / odpovede | Playwright (Node.js) | 6 skupín, 52 kontrol | dostupnosť URL z menu a pätičky, veľkosť písmen v URL, presmerovanie HTTP→HTTPS, 404, titulky stránok |
 
 Postup spustenia je v [README repozitára](../README.md#spustenie-automatizovaných-testov).
@@ -46,3 +47,13 @@ Súbor `ui/PC-NAV.krecorder` prešiel týmito zmenami oproti pôvodnej nahrávke
 - Lokátory typu `xpath=//div[@id='plp-card-0']/div/div/div/div[2]/…` sú viazané na
   štruktúru stránky a rozpadnú sa pri zmene rozloženia.
 - `PC-NAV-1-5` overuje vianočný obsah zámerne – ten sezónny zostáva.
+
+## Sada PC-FILTER
+
+Testy filtrovania sú silnejšie než navigačné: cez `storeXpathCount` počítajú
+produkty vo výpise a cez `assertEval` overujú, že filter vrátil **len** to, čo mal
+(napr. `pocetPo > 0 && decaf == pocetPo`). Orákulum je odvodené od významu filtra,
+nie od konkrétneho obsahu stránky, takže test nezostarne pri zmene sortimentu.
+
+Sady `PC-FIL-2-1` až `2-5` otvárajú `/coffee/all`, sady `2-6` až `2-8` `/coffees/all`.
+Obe adresy fungujú a vracajú rovnakú stránku, ale malo by sa používať jedno.

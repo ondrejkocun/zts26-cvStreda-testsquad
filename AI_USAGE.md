@@ -100,7 +100,42 @@ podklady na obhajobu a overiť reprodukovateľnosť.
 - Tri kroky `open <URL>`, ktoré obchádzajú testované menu, zostali neopravené
   zámerne: ich prepis na kliknutie treba overiť priamo v nástroji.
 
-## Záznam 3 – _(ďalšie použitie AI doplniť sem)_
+## Záznam 3 – Zapracovanie sady PC-FILTER a reálnych výsledkov
+
+**Dátum:** 9. 12. 2026 · **Nástroj:** Claude (Claude Code)
+
+### Úloha
+
+Adam pridal novú automatizovanú sadu `PC-FILTER` a aktualizovaný zošit s vykonanými
+testami. Zapracovať to do stavu projektu.
+
+### Čo AI spravila
+
+- Z hárkov zošita vytiahla **skutočné stavy** všetkých 15 automatizovaných testov
+  (7× `PC-NAV` PASS z 5. 12.; `PC-FILTER` 7× PASS a 1× FAIL z 8. 12.) a zapísala ich
+  do `docs/test-cases.md` – stavy pochádzajú od tímu, nie od AI.
+- Doplnila testovacie prípady TC-34 až TC-41 podľa toho, čo sada `PC-FILTER` naozaj
+  robí (prečítané z `.krecorder`), vrátane orákula z `assertEval`.
+- Zaviedla **BUG-02** (zlyhanie TC-40) a napísala analýzu s troma možnými príčinami.
+- Prepočítala metriky v správe, pláne, README a poznámkach na obhajobu.
+
+### Ako bol výsledok overený
+
+- Overené, že titulok `/coffees/decaf` je „Decaf Coffee | Pact Coffee", teda že krok
+  `assertTitle` v zlyhanom teste **nie je** príčinou – zlyhalo porovnanie počtov.
+  Tým sa analýza BUG-02 zúžila na jednu konkrétnu možnosť.
+- Overené, že `/coffee/all` aj `/coffees/all` vracajú HTTP 200 a rovnakú stránku –
+  nejednotnosť v testoch teda nie je chyba, len nekonzistencia.
+- **Závažnosť BUG-02 AI neurčila.** Test porovnáva dve čísla a bez ručného
+  prepočítania sa nedá povedať, či ide o chybu webu alebo o chybu testu.
+
+### Čo zostáva na tíme
+
+- Ručne spočítať decaf produkty v oboch výpisoch a uzavrieť BUG-02.
+- Vyexportovať výsledky oboch Katalon sád do `evidence/automation-runs/`.
+
+## Záznam 4 – _(ďalšie použitie AI doplniť sem)_
+
 
 - **Úloha:**
 - **Poskytnutý kontext:**

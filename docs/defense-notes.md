@@ -9,10 +9,10 @@ na **ktoréhokoľvek** člena tímu, nielen na toho, kto práve hovorí.
 |---|---|---|---|
 | 0–2 min | Systém a rozsah | Ondrej | Pact Coffee je verejný e-shop s kávou a predplatným. Testujeme verejnú časť pred objednávkou: cookies, navigáciu, kategórie, pätičku a vstup do sprievodcu predplatným. |
 | 2–4 min | Riziká | Ondrej | TOP 3: sprievodca predplatným (hlavný konverzný tok), hlavné menu (brána ku všetkým kategóriám), cookie lišta (GDPR). |
-| 4–6 min | Štruktúra testov a techniky | Karolína | 33 testovacích prípadov, 5 techník: ekvivalenčné triedy, hraničné hodnoty, rozhodovacia tabuľka, stavové prechody, odhadovanie chýb. Ukázať `docs/test-cases.md` a jeden dokument z `docs/design/`. |
+| 4–6 min | Štruktúra testov a techniky | Karolína | 41 testovacích prípadov, 5 techník: ekvivalenčné triedy, hraničné hodnoty, rozhodovacia tabuľka, stavové prechody, odhadovanie chýb. Ukázať `docs/test-cases.md` a jeden dokument z `docs/design/`. |
 | 6–9 min | Automatizácia naživo | Tomáš | `cd automation/http && npm test` – beží ~14 s, 52 kontrol. Vysvetliť, prečo HTTP vrstva a nie API. |
 | 9–11 min | Jeden PASS a jeden problém | Varvara | PASS: všetkých 22 odkazov v pätičke. Problém: BUG-01 (`/faq` vracia 403) a ako sme ho analyzovali. |
-| 11–13 min | UI vrstva | Adam | Katalon Recorder, 7 testov. Povedať, čo sme na nahratých testoch museli opraviť a prečo. |
+| 11–13 min | UI vrstva | Adam | Katalon Recorder, dve sady: `PC-NAV` (7 navigačných) a `PC-FILTER` (8 testov filtrovania s počítaním produktov). Ukázať rozdiel medzi overením textu a overením logiky filtra. |
 | 13–15 min | Čo sme netestovali a QA stanovisko | Ondrej | Mimo rozsahu a dôvody, potom GO / GO WITH RISK / NO-GO a najväčšie zostávajúce riziko. |
 
 ## 2 Pripravené odpovede na pravdepodobné otázky
@@ -69,11 +69,21 @@ Cvičenia sme robili na ParaBank a tieto výstupy sú zachované v
 `docs/archive/parabank/`. Pre semestrálnu prácu sme chceli reálny systém s reálnym
 obchodným tokom. Znamenalo to prerobiť analýzu rizík a techniky návrhu pre nový systém.
 
+### „Prečo ste do filtrov išli cez počítanie produktov?"
+
+Navigačná sada `PC-NAV` overuje len to, že sa zobrazí správny text a titulok. To
+nepovie nič o tom, či filter naozaj funguje. V sade `PC-FILTER` preto počítame
+produkty vo výpise a overujeme, že po zapnutí filtra **všetky** zodpovedajú
+kritériu a že výsledok nie je prázdny. Takto napísaný test nezostarne, keď
+Pact Coffee zmení sortiment.
+
 ### „Čo je najväčšie zostávajúce riziko?"
 
-**R1 – sprievodca predplatným.** Je to hlavný konverzný tok a máme naň len kontrolu
-dostupnosti a titulku vstupnej stránky (TC-33). Samotné kroky sprievodcu sa renderujú
-JavaScriptom, takže sa nedajú overiť na HTTP vrstve – musia ísť cez UI a manuálne testy.
+**R3 – cookie lišta a súhlas s cookies.** Je to jediná oblasť, kde zlyhanie znamená
+právny problém (GDPR), a nemáme na ňu ani jeden vykonaný test. Hneď za ňou je
+dokončenie sprievodcu predplatným (R1): vieme, že sa otvorí (TC-15, TC-33), ale nie,
+že sa ním dá prejsť – kroky sprievodcu sa renderujú JavaScriptom, takže ich HTTP
+vrstva neuvidí.
 
 ### „Prečo je toľko testov NOT RUN?"
 

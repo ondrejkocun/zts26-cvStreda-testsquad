@@ -25,20 +25,20 @@
 | ID | Názov | Technika | Typ | Prio | Riziko | A/M | Nástroj | Stav |
 |---|---|---|---|---|---|---|---|---|
 | TC-01 | Cookie lišta sa zobrazí novému návštevníkovi | SP | poz. | P1 | R3 | M | – | NOT RUN |
-| TC-02 | „Accept all" skryje cookie lištu | RT, SP | poz. | P1 | R3 | A | Katalon `PC-NAV-1-1` | NOT RUN |
+| TC-02 | „Accept all" skryje cookie lištu | RT, SP | poz. | P1 | R3 | A | Katalon `PC-NAV-1-1` | PASS |
 | TC-03 | Súhlas pretrvá pri prechode na inú stránku | SP | poz. | P2 | R3 | M | – | NOT RUN |
 | TC-04 | Vlastný výber cookies – všetko zapnuté | RT | poz. | P2 | R3 | M | – | NOT RUN |
 | TC-05 | Vlastný výber cookies – len nevyhnutné | RT | neg. | P1 | R3 | M | – | NOT RUN |
 | TC-06 | Vlastný výber cookies – len reklamné | RT | neg. | P2 | R3 | M | – | NOT RUN |
 | TC-07 | Obnovenie stránky bez voľby – lišta sa zobrazí znova | RT, SP | neg. | P2 | R3 | M | – | NOT RUN |
 | TC-08 | Vymazanie cookies – lišta sa zobrazí znova | SP | neg. | P3 | R3 | M | – | NOT RUN |
-| TC-09 | Browse Coffees → Espresso Coffees | EC | poz. | P1 | R2 | A | Katalon `PC-NAV-1-2` | NOT RUN |
-| TC-10 | Equipment → Coffee Grinders | EC | poz. | P2 | R2 | A | Katalon `PC-NAV-1-4` | NOT RUN |
-| TC-11 | Logo Pact vracia na domovskú stránku | SP | poz. | P2 | R2 | A | Katalon `PC-NAV-1-3` | NOT RUN |
-| TC-12 | Shop Christmas → Advent Calendar | EC | poz. | P3 | R6 | A | Katalon `PC-NAV-1-5` | NOT RUN |
-| TC-13 | About us → Contact us | EC | poz. | P2 | R2 | A | Katalon `PC-NAV-1-6` | NOT RUN |
+| TC-09 | Browse Coffees → Espresso Coffees | EC | poz. | P1 | R2 | A | Katalon `PC-NAV-1-2` | PASS |
+| TC-10 | Equipment → Coffee Grinders | EC | poz. | P2 | R2 | A | Katalon `PC-NAV-1-4` | PASS |
+| TC-11 | Logo Pact vracia na domovskú stránku | SP | poz. | P2 | R2 | A | Katalon `PC-NAV-1-3` | PASS |
+| TC-12 | Shop Christmas → Advent Calendar | EC | poz. | P3 | R6 | A | Katalon `PC-NAV-1-5` | PASS |
+| TC-13 | About us → Contact us | EC | poz. | P2 | R2 | A | Katalon `PC-NAV-1-6` | PASS |
 | TC-14 | Všetky položky menu vedú na dostupnú stránku | EC | poz. | P1 | R2 | A | Playwright `http.spec.js` | **FAIL** |
-| TC-15 | Subscribe & Save spustí sprievodcu | SP | poz. | P1 | R1 | A | Katalon `PC-NAV-1-7` | NOT RUN |
+| TC-15 | Subscribe & Save spustí sprievodcu | SP | poz. | P1 | R1 | A | Katalon `PC-NAV-1-7` | PASS |
 | TC-16 | Všetky odkazy v pätičke sú dostupné (HTTP 200) | EC | poz. | P2 | R5 | A | Playwright `http.spec.js` | PASS |
 | TC-17 | Odkaz „Blog" v pätičke (`/Blog`) – veľkosť písmen v URL | EC, OCH | neg. | P3 | R5 | A | Playwright `http.spec.js` | PASS |
 | TC-18 | Relatívny odkaz „FIND YOUR COFFEE" z vnorenej stránky | OCH | neg. | P2 | R2 | M | – | NOT RUN |
@@ -57,12 +57,20 @@
 | TC-31 | Sprievodca: najvyššia ponúkaná hodnota (horná hranica) | BVA | poz. | P2 | R1 | M | – | NOT RUN |
 | TC-32 | Stránka FAQ je dostupná v prehliadači | OCH | neg. | P2 | R2 | M | – | NOT RUN |
 | TC-33 | Titulky kľúčových stránok | EC | poz. | P2 | R2, R1 | A | Playwright `http.spec.js` | PASS |
+| TC-34 | Filter Decaf zobrazí len bezkofeínové kávy | EC | poz. | P2 | R7 | A | Katalon `PC-FIL-2-1` | PASS |
+| TC-35 | Filter Espresso zobrazí len espresso kávy | EC | poz. | P2 | R7 | A | Katalon `PC-FIL-2-2` | PASS |
+| TC-36 | Filter Coffee Pods zobrazí len kapsule | EC | poz. | P2 | R7 | A | Katalon `PC-FIL-2-3` | PASS |
+| TC-37 | Filter pôvodu Honduras zobrazí len Honduras | EC | poz. | P2 | R7 | A | Katalon `PC-FIL-2-4` | PASS |
+| TC-38 | Kombinácia filtrov Decaf + Dark | RT, EC | poz. | P1 | R7 | A | Katalon `PC-FIL-2-5` | PASS |
+| TC-39 | Dlaždica kategórie Best Sellers | EC | poz. | P3 | R2 | A | Katalon `PC-FIL-2-6` | PASS |
+| TC-40 | Dlaždica Decaf – zhoda počtu produktov s výpisom | OCH | neg. | P2 | R7 | A | Katalon `PC-FIL-2-7` | **FAIL** |
+| TC-41 | Otvorenie detailu produktu zo zoznamu | SP | poz. | P2 | R7 | A | Katalon `PC-FIL-2-8` | PASS |
 
-**Súhrn:** 33 testovacích prípadov · 13 automatizovaných / 20 manuálnych ·
-18 pozitívnych / 15 negatívnych · 5 techník návrhu (EC, BVA, RT, SP, OCH).
+**Súhrn:** 41 testovacích prípadov · 21 automatizovaných / 20 manuálnych ·
+25 pozitívnych / 16 negatívnych · 5 techník návrhu (EC, BVA, RT, SP, OCH).
 
-**Stav vykonania k 8. 12. 2026:** vykonaná HTTP vrstva – 6 testovacích prípadov / 52 kontrol,
-z toho 5 PASS a 1 FAIL (TC-14). UI testy `PC-NAV-*` a manuálne testy sú zatiaľ NOT RUN.
+**Stav vykonania k 9. 12. 2026:** vykonané sú obe automatizované vrstvy – 21 testovacích
+prípadov, z toho 19 PASS a 2 FAIL (TC-14, TC-40). Manuálnych 20 je zatiaľ NOT RUN.
 Dôkazy: [beh 1](../evidence/automation-runs/2026-12-08_playwright-http-run.md), [beh 2](../evidence/automation-runs/2026-12-08_playwright-http-run-2.md).
 
 ---
@@ -92,7 +100,8 @@ Návrh vychádza z [rozhodovacej tabuľky](design/decision-table.md) a
 - **Kroky:** podľa `PC-NAV-1-1` – otvoriť web, overiť text lišty, kliknúť *Accept all*,
   počkať, kým text lišty zmizne.
 - **Očakávaný výsledok:** Lišta zmizne a znovu sa nezobrazí; nastavia sa cookies všetkých kategórií.
-- **Stav:** NOT RUN
+- **Výsledok behu 5. 12. 2026 (Adam Beňačka, Katalon Recorder):** test prešiel.
+- **Stav:** PASS
 
 #### TC-03 – Súhlas pretrvá pri prechode na inú stránku
 - **Cieľ:** overiť prechod C1 → C1 (P4).
@@ -137,29 +146,34 @@ krokové detaily v [test-cases.xlsm](test-cases.xlsm).
 - **Cieľ:** overiť cestu zákazníka z menu do kategórie espresso káv.
 - **Očakávaný výsledok:** Zobrazí sa stránka `/coffees/espresso`, nadpis H1 „Espresso Coffees",
   titulok „Espresso Coffees | Pact Coffee" a prvý produkt v zozname „House Espresso".
-- **Stav:** NOT RUN
+- **Výsledok behu 5. 12. 2026 (Adam Beňačka, Katalon Recorder):** test prešiel.
+- **Stav:** PASS
 
 #### TC-10 – Equipment → Coffee Grinders *(automatizovaný, `PC-NAV-1-4`)*
 - **Očakávaný výsledok:** H1 „Coffee Equipment", po kliknutí na dlaždicu H1 „Coffee Grinders",
   titulok „Coffee Grinders | Pact Coffee" a prvý produkt „Sage Smart Grinder Pro & Coffee".
-- **Stav:** NOT RUN
+- **Výsledok behu 5. 12. 2026 (Adam Beňačka, Katalon Recorder):** test prešiel.
+- **Stav:** PASS
 
 #### TC-11 – Logo Pact vracia na domovskú stránku *(automatizovaný, `PC-NAV-1-3`)*
 - **Cieľ:** overiť prechod P11 (návrat do východiskového stavu).
 - **Očakávaný výsledok:** Po kliknutí na logo v hlavičke je titulok stránky
   „The UK's Best Coffee Delivery & Subscription Service | Pact Coffee".
-- **Stav:** NOT RUN
+- **Výsledok behu 5. 12. 2026 (Adam Beňačka, Katalon Recorder):** test prešiel.
+- **Stav:** PASS
 
 #### TC-12 – Shop Christmas → Advent Calendar *(automatizovaný, `PC-NAV-1-5`)*
 - **Očakávaný výsledok:** H1 „Christmas at Pact", po prechode na adventné kalendáre
   H1 „The Pact Coffee Advent Calendar" a produkt „25 Day Coffee Advent Calendar - Ground".
 - **Sezónny test (riziko T1):** po vianočnej sezóne stránka zanikne alebo zmení obsah –
   vtedy sa test označí ako `BLOCKED` s odôvodnením, nie ako `FAIL`.
-- **Stav:** NOT RUN
+- **Výsledok behu 5. 12. 2026 (Adam Beňačka, Katalon Recorder):** test prešiel.
+- **Stav:** PASS
 
 #### TC-13 – About us → Contact us *(automatizovaný, `PC-NAV-1-6`)*
 - **Očakávaný výsledok:** Zobrazí sa `/contact`, H1 „Contact us", titulok „Contact Us | Pact Coffee | Pact Coffee".
-- **Stav:** NOT RUN
+- **Výsledok behu 5. 12. 2026 (Adam Beňačka, Katalon Recorder):** test prešiel.
+- **Stav:** PASS
 
 #### TC-14 – Všetky položky menu vedú na dostupnú stránku *(automatizovaný, Playwright)*
 - **Cieľ:** trieda platných kategórií (EC10) – jeden test pokryje všetky položky menu.
@@ -178,7 +192,8 @@ krokové detaily v [test-cases.xlsm](test-cases.xlsm).
 - **Očakávaný výsledok:** Zobrazí sa `/coffee-plans/signup` s otázkou
   „How would you like your coffee?" a voľbami „I want whole beans" a „I want ground coffee";
   titulok „Create your coffee plan | Pact Coffee".
-- **Stav:** NOT RUN
+- **Výsledok behu 5. 12. 2026 (Adam Beňačka, Katalon Recorder):** test prešiel.
+- **Stav:** PASS
 
 ### Odkazy a HTTP vrstva (TC-16 – TC-19)
 
@@ -315,3 +330,70 @@ Testuje sa výhradne zobrazenie ceny v sprievodcovi – **žiadna objednávka sa
 - **Poznámka k nálezu:** `/contact` má titulok „Contact Us | Pact Coffee | Pact Coffee"
   a `/blog` „… | Pact | Pact Coffee" – názov značky je v titulku zdvojený. Nie je to
   funkčná chyba, ale patrí medzi návrhy na zlepšenie.
+
+### Filtrovanie a výpis produktov (TC-34 – TC-41)
+
+Automatizovaná sada `PC-FILTER` v [automation/ui/PC-FILTER.krecorder](../automation/ui/PC-FILTER.krecorder),
+krokové detaily v hárkoch `PC-FIL-2-1` až `PC-FIL-2-8` v [test-cases.xlsm](test-cases.xlsm).
+Autor testov: Adam Beňačka, vykonané 5. a 8. 12. 2026.
+
+Na rozdiel od sady `PC-NAV` tieto testy neoverujú len texty a titulky – pomocou
+`storeXpathCount` počítajú produkty vo výpise a cez `assertEval` porovnávajú, či
+filter naozaj vrátil len to, čo mal. Orákulum je teda odvodené od významu filtra,
+nie od konkrétneho obsahu stránky.
+
+> Poznámka: testy `PC-FIL-2-1` až `2-5` otvárajú `/coffee/all`, testy `2-6` až `2-8`
+> `/coffees/all`. Obe adresy fungujú a vracajú rovnakú stránku (overené 9. 12. 2026),
+> ale pre čitateľnosť by sa mala používať jedna.
+
+#### TC-34 – Filter Decaf zobrazí len bezkofeínové kávy *(automatizovaný, `PC-FIL-2-1`)*
+- **Cieľ:** filter Decaf nesmie vo výsledku nechať kávu s kofeínom.
+- **Očakávaný výsledok:** Počet zobrazených produktov je väčší než nula a **všetky**
+  obsahujú označenie decaf (`pocetPo > 0 && decaf == pocetPo`).
+- **Stav:** PASS (5. 12. 2026)
+
+#### TC-35 – Filter Espresso zobrazí len espresso kávy *(automatizovaný, `PC-FIL-2-2`)*
+- **Cieľ:** overiť filter typu prípravy vrátane toho, že výpis sa oproti nefiltrovanému
+  stavu naozaj zúžil.
+- **Očakávaný výsledok:** Počet po filtrovaní je väčší než nula a menší než počet pred
+  filtrovaním; všetky zobrazené produkty sú espresso.
+- **Stav:** PASS (8. 12. 2026)
+
+#### TC-36 – Filter Coffee Pods zobrazí len kapsule *(automatizovaný, `PC-FIL-2-3`)*
+- **Očakávaný výsledok:** Všetky produkty sú kapsule a vo výpise nie je ani jedno
+  balenie `250g` (`pods == pocetPo && vrecka == 0`).
+- **Stav:** PASS (8. 12. 2026)
+
+#### TC-37 – Filter pôvodu Honduras *(automatizovaný, `PC-FIL-2-4`)*
+- **Očakávaný výsledok:** Všetky produkty obsahujú „Honduras" a ani jeden nie je
+  Blend, Brazil či Colombia (`honduras == pocetPo && ine == 0`).
+- **Stav:** PASS (8. 12. 2026)
+
+#### TC-38 – Kombinácia filtrov Decaf + Dark *(automatizovaný, `PC-FIL-2-5`)*
+- **Cieľ:** overiť, že dva filtre naraz sa kombinujú logickým **a zároveň**, nie
+  nahrádzajú. Pokrýva kombináciu, ktorú jednotlivé filtre neodhalia.
+- **Očakávaný výsledok:** Po prvom filtri sú všetky produkty decaf; po pridaní filtra
+  Dark je výsledok neprázdny, užší než predtým a spĺňa obe podmienky naraz.
+- **Stav:** PASS (8. 12. 2026)
+
+#### TC-39 – Dlaždica kategórie Best Sellers *(automatizovaný, `PC-FIL-2-6`)*
+- **Očakávaný výsledok:** Otvorí sa `/coffees/best-sellers`, titulok
+  „Bestselling Coffees | Pact Coffee" a vo výpise je aspoň jeden produkt.
+- **Stav:** PASS (8. 12. 2026)
+
+#### TC-40 – Dlaždica Decaf a zhoda počtu produktov s výpisom *(automatizovaný, `PC-FIL-2-7`)*
+- **Cieľ:** krížová kontrola konzistencie – počet káv označených ako decaf na stránke
+  `/coffees/all` sa má rovnať počtu produktov v kategórii Decaf.
+- **Očakávaný výsledok:** `pocet > 0 && decaf == pocet && pocet == ocakavane`,
+  teda kategória obsahuje len decaf kávy a je ich rovnako veľa ako vo výpise všetkých káv.
+- **Výsledok behu 8. 12. 2026:** **FAIL**
+- **Zistené k 9. 12. 2026:** titulok `/coffees/decaf` je „Decaf Coffee | Pact Coffee",
+  teda presne ten, ktorý test očakáva – krok `assertTitle` nie je príčinou zlyhania.
+  Zlyhalo až záverečné `assertEval`, teda porovnanie počtov.
+- **Stav:** **FAIL** → [BUG-02](test-report.md#2-nájdené-problémy)
+
+#### TC-41 – Otvorenie detailu produktu zo zoznamu *(automatizovaný, `PC-FIL-2-8`)*
+- **Cieľ:** prechod zo zoznamu produktov na detail (stavový prechod zoznam → detail).
+- **Očakávaný výsledok:** Prvý produkt vo výpise je „House Coffee"; po kliknutí sa
+  otvorí `/coffees/house-coffee` s nadpisom a titulkom „House Coffee | Pact Coffee".
+- **Stav:** PASS (8. 12. 2026)

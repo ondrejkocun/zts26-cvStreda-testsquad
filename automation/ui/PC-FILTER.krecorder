@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<meta content="text/html; charset=UTF-8" http-equiv="content-type" />
+<title>PC-FILTER</title>
+</head>
+<body>
+<table cellpadding="1" cellspacing="1" border="1">
+<thead>
+<tr><td rowspan="1" colspan="3" data-tags="">PC-FIL-2-1</td></tr>
+</thead>
+<tbody>
+<tr><td>open</td><td>https://www.pactcoffee.com/coffee/all<datalist></datalist></td><td></td></tr>
+<tr><td>click</td><td>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Bean or Ground'])[2]/following::div[2]<datalist><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Bean or Ground'])[2]/following::div[2]</option></datalist></td><td></td></tr>
+<tr><td>click</td><td>id=true<datalist><option>id=true</option></datalist></td><td></td></tr>
+<tr><td>storeXpathCount</td><td>//div[contains(@class,'product-card-plp')]<datalist><option>//div[contains(@class,'product-card-plp')]</option></datalist></td><td>pocetPo</td></tr>
+<tr><td>storeXpathCount</td><td>//div[contains(@class,'product-card-plp')][contains(translate(., 'DECAF', 'decaf'), 'decaf')]<datalist><option>//div[contains(@class,'product-card-plp')]</option><option>//div[contains(@class,'product-card-plp')]//*[contains(@class,'plp-title')][not(contains(translate(., 'ESPRO', 'espro'), 'espresso'))]</option><option>//div[contains(@class,'product-card-plp')]//*[contains(@class,'plp-title')][not(contains(translate(., 'DECAF', 'decaf'), 'decaf'))]</option><option>//div[contains(@class,'product-card-plp')][contains(translate(., 'DECAF', 'decaf'), 'decaf')]</option></datalist></td><td>decaf</td></tr>
+<tr><td>assertEval</td><td>${pocetPo} > 0 && ${decaf} == ${pocetPo}<datalist><option>pocetPred > pocetPo</option><option>${pocetPo} > 0 && ${pocetPo} < ${pocetPred}</option><option>${pocetPo} > 0 && ${pocetPo} < ${pocetPred}</option><option>${zleNazvy} == 0 && ${pocetPo} > 0</option><option>${pocetPo} > 0 && ${decaf} == ${pocetPo}</option></datalist></td><td>true</td></tr>
+</tbody></table>
+<table cellpadding="1" cellspacing="1" border="1">
+<thead>
+<tr><td rowspan="1" colspan="3" data-tags="">PC-FIL-2-2</td></tr>
+</thead>
+<tbody>
+<tr><td>open</td><td>https://www.pactcoffee.com/coffee/all<datalist></datalist></td><td></td></tr>
+<tr><td>storeXpathCount</td><td>//div[contains(@class,'product-card-plp')]<datalist><option>//div[contains(@class,'product-card-plp')]</option></datalist></td><td>pocetPred</td></tr>
+<tr><td>click</td><td>xpath=//div[3]/div[4]/div/div/img<datalist><option>xpath=//div[3]/div[4]/div/div/img</option></datalist></td><td></td></tr>
+<tr><td>click</td><td>id=espresso<datalist><option>id=espresso</option><option>name=espresso</option><option>xpath=//input[@id='espresso']</option><option>xpath=//div[@id='expandable-button-default']/div[2]/div[2]/label/input</option><option>xpath=//div[2]/label/input</option><option>css=#espresso</option></datalist></td><td></td></tr>
+<tr><td>storeXpathCount</td><td>//div[starts-with(@id,'product-')]//span[contains(@class,'two-line-clamp')][contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'espresso')]<datalist><option>//div[contains(@class,'product-card-plp')]</option><option>//div[starts-with(@id,'product-')]//span[contains(@class,'two-line-clamp')][contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'espresso')]</option></datalist></td><td>pocetPo</td></tr>
+<tr><td>if</td><td>${pocetPo} > 0 && ${pocetPred} == ${pocetPo}<datalist><option>pocetPred > pocetPo</option><option>${pocetPo} > 0 && ${pocetPo} < ${pocetPred}</option><option>${pocetPo} > 0 && ${decaf} == ${pocetPo}</option><option>${pocetPo} > 0 && ${pocetPred} == ${pocetPo}</option></datalist></td><td></td></tr>
+</tbody></table>
+<table cellpadding="1" cellspacing="1" border="1">
+<thead>
+<tr><td rowspan="1" colspan="3" data-tags="">PC-FIL-2-3</td></tr>
+</thead>
+<tbody>
+<tr><td>open</td><td>https://www.pactcoffee.com/coffee/all<datalist></datalist></td><td></td></tr>
+<tr><td>click</td><td>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Clear All'])[1]/following::div[3]<datalist></datalist></td><td></td></tr>
+<tr><td>click</td><td>id=Coffee Pods<datalist></datalist></td><td></td></tr>
+<tr><td>storeXpathCount</td><td>//div[contains(@class,'product-card-plp')]<datalist></datalist></td><td>pocetPo</td></tr>
+<tr><td>storeXpathCount</td><td>//div[contains(@class,'product-card-plp')][(contains(., 'pods'))]<datalist><option>//div[contains(@class,'product-card-plp')][not(contains(., 'pods'))]</option><option>//div[contains(@class,'product-card-plp')][(contains(., 'pods'))]</option></datalist></td><td>pods</td></tr>
+<tr><td>storeXpathCount</td><td>//div[contains(@class,'product-card-plp')][contains(., '250g')]<datalist><option>//div[contains(@class,'product-card-plp')][contains(., '250g')]</option></datalist></td><td>vrecka</td></tr>
+<tr><td>assertEval</td><td>${pocetPo} > 0 && ${pods} == ${pocetPo} && ${vrecka} == 0<datalist><option>${kapsule}</option><option>${pocetPo} > 0 && ${bezPods} == 0 && ${vrecka} == 0</option><option>${pocetPo} > 0 && ${pods) > 0 && ${vrecka} == 0</option><option>${pocetPo} > 0 && ${pods} == ${pocetPo} && ${vrecka} == 0</option></datalist></td><td>true</td></tr>
+</tbody></table>
+<table cellpadding="1" cellspacing="1" border="1">
+<thead>
+<tr><td rowspan="1" colspan="3" data-tags="">PC-FIL-2-4</td></tr>
+</thead>
+<tbody>
+<tr><td>open</td><td>https://www.pactcoffee.com/coffee/all<datalist><option>https://www.pactcoffee.com/coffee/all</option></datalist></td><td></td></tr>
+<tr><td>click</td><td>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Flavour Profiles'])[2]/following::div[3]<datalist><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Flavour Profiles'])[2]/following::div[3]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Roast Type'])[2]/following::div[6]</option><option>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Brazil'])[1]/preceding::div[1]</option><option>xpath=//div[3]/div[7]/div/div</option></datalist></td><td></td></tr>
+<tr><td>click</td><td>id=Honduras<datalist><option>id=Honduras</option><option>name=Honduras</option><option>xpath=//input[@id='Honduras']</option><option>xpath=//div[@id='expandable-button-default']/div[2]/div[4]/label/input</option><option>xpath=//div[4]/label/input</option><option>css=#Honduras</option></datalist></td><td></td></tr>
+<tr><td>storeXpathCount</td><td>//div[contains(@class,'product-card-plp')]<datalist><option>//div[contains(@class,'product-card-plp')]</option></datalist></td><td>pocetPo</td></tr>
+<tr><td>storeXpathCount</td><td>//div[contains(@class,'product-card-plp')][contains(., 'Honduras')]<datalist><option>//div[contains(@class,'product-card-plp')][contains(., 'Honduras')]</option></datalist></td><td>honduras</td></tr>
+<tr><td>storeXpathCount</td><td>//div[contains(@class,'product-card-plp')][contains(., 'Blend') or contains(., 'Brazil') or contains(., 'Colombia')]<datalist><option>//div[contains(@class,'product-card-plp')][contains(., 'Blend') or contains(., 'Brazil') or contains(., 'Colombia')]</option></datalist></td><td>ine</td></tr>
+<tr><td>assertEval</td><td>${pocetPo} > 0 && ${honduras} == ${pocetPo} && ${ine} == 0<datalist><option>${pocetPo} > 0 && ${honduras} == ${pocetPo} && ${ine} == 0</option></datalist></td><td>true</td></tr>
+</tbody></table>
+<table cellpadding="1" cellspacing="1" border="1">
+<thead>
+<tr><td rowspan="1" colspan="3" data-tags="">PC-FIL-2-5</td></tr>
+</thead>
+<tbody>
+<tr><td>open</td><td>https://www.pactcoffee.com/coffee/all<datalist></datalist></td><td></td></tr>
+<tr><td>click</td><td>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Bean or Ground'])[2]/following::div[3]<datalist></datalist></td><td></td></tr>
+<tr><td>click</td><td>id=true<datalist></datalist></td><td></td></tr>
+<tr><td>storeXpathCount</td><td>//div[contains(@class,'product-card-plp')]<datalist></datalist></td><td>pocet1</td></tr>
+<tr><td>storeXpathCount</td><td>//div[contains(@class,'product-card-plp')][contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'decaf')]<datalist></datalist></td><td>decaf1</td></tr>
+<tr><td>assertEval</td><td>${pocet1} > 0 && ${decaf1} == ${pocet1}<datalist></datalist></td><td>true</td></tr>
+<tr><td>click</td><td>xpath=(.//*[normalize-space(text()) and normalize-space(.)='Filter, Espresso or Pods'])[2]/following::div[3]<datalist></datalist></td><td></td></tr>
+<tr><td>click</td><td>id=Dark<datalist></datalist></td><td></td></tr>
+<tr><td>storeXpathCount</td><td>//div[contains(@class,'product-card-plp')]<datalist></datalist></td><td>pocet2</td></tr>
+<tr><td>storeXpathCount</td><td>//div[contains(@class,'product-card-plp')][contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'decaf')]<datalist><option>//div[contains(@class,'product-card-plp')][contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'decaf')]</option></datalist></td><td>decaf2</td></tr>
+<tr><td>storeXpathCount</td><td>//div[contains(@class,'product-card-plp')][contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'dark roast')]<datalist><option>//div[contains(@class,'product-card-plp')][contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'dark roast')]</option></datalist></td><td>dark2</td></tr>
+<tr><td>storeXpathCount</td><td>//div[contains(@class,'product-card-plp')][contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'medium dark')]<datalist><option>//div[contains(@class,'product-card-plp')][contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'medium dark')]</option></datalist></td><td>mediumDark2</td></tr>
+<tr><td>assertEval</td><td>${pocet2} > 0 && ${pocet2} <= ${pocet1} && ${decaf2} == ${pocet2} && ${dark2} == ${pocet2} && ${mediumDark2} == 0<datalist><option>${pocet2} > 0 && ${pocet2} <= ${pocet1} && ${decaf2} == ${pocet2} && ${dark2} == ${pocet2} && ${mediumDark2} == 0</option></datalist></td><td>true</td></tr>
+</tbody></table>
+<table cellpadding="1" cellspacing="1" border="1">
+<thead>
+<tr><td rowspan="1" colspan="3" data-tags="">PC-FIL-2-6</td></tr>
+</thead>
+<tbody>
+<tr><td>open</td><td>https://www.pactcoffee.com/coffees/all<datalist><option>https://www.pactcoffee.com/coffees/all</option></datalist></td><td></td></tr>
+<tr><td>click</td><td>xpath=//img[@alt='Best Sellers Category tile']<datalist><option>xpath=//img[@alt='Best Sellers Category tile']</option><option>xpath=//div[@id='coffee-shop']/div/div/div[2]/div/div/div[2]/a/div/div/div/img</option><option>xpath=//div[2]/a/div/div/div/img</option></datalist></td><td></td></tr>
+<tr><td>waitForElementPresent</td><td>//h1[contains(., 'Bestselling')]<datalist><option>//h1[contains(., 'Bestselling')]</option></datalist></td><td></td></tr>
+<tr><td>open</td><td>https://www.pactcoffee.com/coffees/best-sellers<datalist><option>https://www.pactcoffee.com/coffees/best-sellers</option></datalist></td><td></td></tr>
+<tr><td>assertTitle</td><td>Bestselling Coffees | Pact Coffee<datalist><option>Bestselling Coffees | Pact Coffee</option></datalist></td><td></td></tr>
+<tr><td>storeXpathCount</td><td>//div[contains(@class,'product-card-plp')]<datalist><option>//div[contains(@class,'product-card-plp')]</option></datalist></td><td>pocet</td></tr>
+<tr><td>assertEval</td><td>${pocet} >= 1<datalist><option>${pocet} >= 1</option></datalist></td><td>true</td></tr>
+</tbody></table>
+<table cellpadding="1" cellspacing="1" border="1">
+<thead>
+<tr><td rowspan="1" colspan="3" data-tags="">PC-FIL-2-7</td></tr>
+</thead>
+<tbody>
+<tr><td>open</td><td>https://www.pactcoffee.com/coffees/all<datalist></datalist></td><td></td></tr>
+<tr><td>waitForElementPresent</td><td>//div[starts-with(@id,'product-')]<datalist><option>//div[contains(@class,'product-card-plp')]</option><option>//div[starts-with(@id,'product-')]</option></datalist></td><td></td></tr>
+<tr><td>storeXpathCount</td><td>	//div[starts-with(@id,'product-')][contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'decaf')]<datalist><option>//div[contains(@class,'product-card-plp')][contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'decaf')]</option><option>//div[starts-with(@id,'product-')][contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'decaf')]</option><option>	//div[starts-with(@id,'product-')][contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'decaf')]</option></datalist></td><td>ocakavane</td></tr>
+<tr><td>click</td><td>xpath=//img[@alt='Decaf Coffees Category tile']<datalist></datalist></td><td></td></tr>
+<tr><td>waitForElementPresent</td><td>//h1[contains(., 'Decaf')]<datalist></datalist></td><td></td></tr>
+<tr><td>assertTitle</td><td>Decaf Coffee | Pact Coffee<datalist></datalist></td><td></td></tr>
+<tr><td>storeXpathCount</td><td>//div[starts-with(@id,'product-')]<datalist><option>//div[contains(@class,'product-card-plp')]</option><option>//div[starts-with(@id,'product-')]</option></datalist></td><td>pocet</td></tr>
+<tr><td>storeXpathCount</td><td>	//div[starts-with(@id,'product-')][contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'decaf')]<datalist><option>//div[contains(@class,'product-card-plp')][contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'decaf')]</option><option>	//div[starts-with(@id,'product-')][contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'decaf')]</option></datalist></td><td>decaf</td></tr>
+<tr><td>assertEval</td><td>${pocet} > 0 && ${decaf} == ${pocet} && ${pocet} == ${ocakavane}<datalist><option>${pocet} > 0 && ${pocet} == 4</option><option>${pocet} > 0 && ${pocet} == 4</option><option>${pocet} > 0 && ${decaf} == ${pocet} && ${pocet} == ${ocakavane}</option></datalist></td><td>true</td></tr>
+</tbody></table>
+<table cellpadding="1" cellspacing="1" border="1">
+<thead>
+<tr><td rowspan="1" colspan="3" data-tags="">PC-FIL-2-8</td></tr>
+</thead>
+<tbody>
+<tr><td>open</td><td>https://www.pactcoffee.com/coffees/all<datalist></datalist></td><td></td></tr>
+<tr><td>assertText</td><td>xpath=//div[@id='product-0']//span[contains(@class,'two-line-clamp')]<datalist></datalist></td><td>House Coffee</td></tr>
+<tr><td>click</td><td>xpath=//img[@alt='House Coffee']<datalist><option>xpath=//img[@alt='House Coffee']</option><option>xpath=//div[@id='plp-card-0']/div/div/div/div/div/div/img</option><option>xpath=//a/div/div/div/div/div/div/div/div/img</option><option>css=img[alt="House Coffee"]</option></datalist></td><td></td></tr>
+<tr><td>waitForElementPresent</td><td>xpath=//h1[contains(@class,'pdp-title')]<datalist></datalist></td><td></td></tr>
+<tr><td>assertText</td><td>xpath=(//h1[contains(@class,'pdp-title')])[1]<datalist></datalist></td><td>House Coffee</td></tr>
+<tr><td>assertTitle</td><td>House Coffee | Pact Coffee<datalist><option>House Coffee | Pact Coffee</option></datalist></td><td></td></tr>
+<tr><td>assertLocation</td><td>https://www.pactcoffee.com/coffees/house-coffee<datalist><option>https://www.pactcoffee.com/coffees/house-coffee</option></datalist></td><td></td></tr>
+</tbody></table>
+</body>
+</html>

@@ -22,49 +22,49 @@
 
 ## Prehľad testovacích prípadov
 
-| ID | Názov | Technika | Typ | Prio | Riziko | A/M | Nástroj | Stav |
-|---|---|---|---|---|---|---|---|---|
-| TC-01 | Cookie lišta sa zobrazí novému návštevníkovi | SP | poz. | P1 | R3 | M | – | NOT RUN |
-| TC-02 | „Accept all" skryje cookie lištu | RT, SP | poz. | P1 | R3 | A | Katalon `PC-NAV-1-1` | PASS |
-| TC-03 | Súhlas pretrvá pri prechode na inú stránku | SP | poz. | P2 | R3 | M | – | NOT RUN |
-| TC-04 | Vlastný výber cookies – všetko zapnuté | RT | poz. | P2 | R3 | M | – | NOT RUN |
-| TC-05 | Vlastný výber cookies – len nevyhnutné | RT | neg. | P1 | R3 | M | – | NOT RUN |
-| TC-06 | Vlastný výber cookies – len reklamné | RT | neg. | P2 | R3 | M | – | NOT RUN |
-| TC-07 | Obnovenie stránky bez voľby – lišta sa zobrazí znova | RT, SP | neg. | P2 | R3 | M | – | NOT RUN |
-| TC-08 | Vymazanie cookies – lišta sa zobrazí znova | SP | neg. | P3 | R3 | M | – | NOT RUN |
-| TC-09 | Browse Coffees → Espresso Coffees | EC | poz. | P1 | R2 | A | Katalon `PC-NAV-1-2` | PASS |
-| TC-10 | Equipment → Coffee Grinders | EC | poz. | P2 | R2 | A | Katalon `PC-NAV-1-4` | PASS |
-| TC-11 | Logo Pact vracia na domovskú stránku | SP | poz. | P2 | R2 | A | Katalon `PC-NAV-1-3` | PASS |
-| TC-12 | Shop Christmas → Advent Calendar | EC | poz. | P3 | R6 | A | Katalon `PC-NAV-1-5` | PASS |
-| TC-13 | About us → Contact us | EC | poz. | P2 | R2 | A | Katalon `PC-NAV-1-6` | PASS |
+| ID | Názov | Technika | Typ | Prio | Riziko | A/M | Nástroj | Stav     |
+|---|---|---|---|---|---|---|---|----------|
+| TC-01 | Cookie lišta sa zobrazí novému návštevníkovi | SP | poz. | P1 | R3 | M | – | **FAIL** |
+| TC-02 | „Accept all" skryje cookie lištu | RT, SP | poz. | P1 | R3 | A | Katalon `PC-NAV-1-1` | PASS     |
+| TC-03 | Súhlas pretrvá pri prechode na inú stránku | SP | poz. | P2 | R3 | M | – | PASS     |
+| TC-04 | Vlastný výber cookies – všetko zapnuté | RT | poz. | P2 | R3 | M | – | PASS     |
+| TC-05 | Vlastný výber cookies – len nevyhnutné | RT | neg. | P1 | R3 | M | – | **FAIL** |
+| TC-06 | Vlastný výber cookies – len reklamné | RT | neg. | P2 | R3 | M | – | **FAIL** |
+| TC-07 | Obnovenie stránky bez voľby – lišta sa zobrazí znova | RT, SP | neg. | P2 | R3 | M | – | **FAIL** |
+| TC-08 | Vymazanie cookies – lišta sa zobrazí znova | SP | neg. | P3 | R3 | M | – | PASS     |
+| TC-09 | Browse Coffees → Espresso Coffees | EC | poz. | P1 | R2 | A | Katalon `PC-NAV-1-2` | PASS     |
+| TC-10 | Equipment → Coffee Grinders | EC | poz. | P2 | R2 | A | Katalon `PC-NAV-1-4` | PASS     |
+| TC-11 | Logo Pact vracia na domovskú stránku | SP | poz. | P2 | R2 | A | Katalon `PC-NAV-1-3` | PASS     |
+| TC-12 | Shop Christmas → Advent Calendar | EC | poz. | P3 | R6 | A | Katalon `PC-NAV-1-5` | PASS     |
+| TC-13 | About us → Contact us | EC | poz. | P2 | R2 | A | Katalon `PC-NAV-1-6` | PASS     |
 | TC-14 | Všetky položky menu vedú na dostupnú stránku | EC | poz. | P1 | R2 | A | Playwright `http.spec.js` | **FAIL** |
-| TC-15 | Subscribe & Save spustí sprievodcu | SP | poz. | P1 | R1 | A | Katalon `PC-NAV-1-7` | PASS |
-| TC-16 | Všetky odkazy v pätičke sú dostupné (HTTP 200) | EC | poz. | P2 | R5 | A | Playwright `http.spec.js` | PASS |
-| TC-17 | Odkaz „Blog" v pätičke (`/Blog`) – veľkosť písmen v URL | EC, OCH | neg. | P3 | R5 | A | Playwright `http.spec.js` | PASS |
-| TC-18 | Relatívny odkaz „FIND YOUR COFFEE" z vnorenej stránky | OCH | neg. | P2 | R2 | M | – | NOT RUN |
-| TC-19 | Presmerovanie HTTP → HTTPS | EC | poz. | P2 | R8 | A | Playwright `http.spec.js` | PASS |
-| TC-20 | Sprievodca: krok 1 → ďalší krok po voľbe typu kávy | SP | poz. | P1 | R1 | M | – | NOT RUN |
-| TC-21 | Sprievodca: tlačidlo späť v prehliadači | SP | neg. | P1 | R1 | M | – | NOT RUN |
-| TC-22 | Sprievodca: priame otvorenie kroku 3 bez krokov 1–2 | SP, OCH | neg. | P2 | R1 | M | – | NOT RUN |
-| TC-23 | Zľavový kód `subscribe25` (platný) | EC | poz. | P1 | R4 | M | – | NOT RUN |
-| TC-24 | Zľavový kód `neexistujuci123` (neplatný) | EC | neg. | P2 | R4 | M | – | NOT RUN |
-| TC-25 | Zľavový kód – prázdna hodnota | EC, BVA | neg. | P3 | R4 | M | – | NOT RUN |
-| TC-26 | Zľavový kód so špeciálnymi znakmi `abc!#%` | EC | neg. | P2 | R4 | M | – | NOT RUN |
-| TC-27 | Zľavový kód dlhý 255 znakov | BVA | neg. | P3 | R4 | M | – | NOT RUN |
-| TC-28 | Neexistujúca URL vracia HTTP 404 | EC | neg. | P2 | R8 | A | Playwright `http.spec.js` | PASS |
-| TC-29 | 404 stránka ponúka navigáciu späť na web | OCH | neg. | P3 | R8 | M | – | NOT RUN |
-| TC-30 | Sprievodca: najnižšia ponúkaná hodnota (dolná hranica) | BVA | poz. | P2 | R1 | M | – | NOT RUN |
-| TC-31 | Sprievodca: najvyššia ponúkaná hodnota (horná hranica) | BVA | poz. | P2 | R1 | M | – | NOT RUN |
-| TC-32 | Stránka FAQ je dostupná v prehliadači | OCH | neg. | P2 | R2 | M | – | NOT RUN |
-| TC-33 | Titulky kľúčových stránok | EC | poz. | P2 | R2, R1 | A | Playwright `http.spec.js` | PASS |
-| TC-34 | Filter Decaf zobrazí len bezkofeínové kávy | EC | poz. | P2 | R7 | A | Katalon `PC-FIL-2-1` | PASS |
-| TC-35 | Filter Espresso zobrazí len espresso kávy | EC | poz. | P2 | R7 | A | Katalon `PC-FIL-2-2` | PASS |
-| TC-36 | Filter Coffee Pods zobrazí len kapsule | EC | poz. | P2 | R7 | A | Katalon `PC-FIL-2-3` | PASS |
-| TC-37 | Filter pôvodu Honduras zobrazí len Honduras | EC | poz. | P2 | R7 | A | Katalon `PC-FIL-2-4` | PASS |
-| TC-38 | Kombinácia filtrov Decaf + Dark | RT, EC | poz. | P1 | R7 | A | Katalon `PC-FIL-2-5` | PASS |
-| TC-39 | Dlaždica kategórie Best Sellers | EC | poz. | P3 | R2 | A | Katalon `PC-FIL-2-6` | PASS |
+| TC-15 | Subscribe & Save spustí sprievodcu | SP | poz. | P1 | R1 | A | Katalon `PC-NAV-1-7` | PASS     |
+| TC-16 | Všetky odkazy v pätičke sú dostupné (HTTP 200) | EC | poz. | P2 | R5 | A | Playwright `http.spec.js` | PASS     |
+| TC-17 | Odkaz „Blog" v pätičke (`/Blog`) – veľkosť písmen v URL | EC, OCH | neg. | P3 | R5 | A | Playwright `http.spec.js` | PASS     |
+| TC-18 | Relatívny odkaz „FIND YOUR COFFEE" z vnorenej stránky | OCH | neg. | P2 | R2 | M | – | NOT RUN  |
+| TC-19 | Presmerovanie HTTP → HTTPS | EC | poz. | P2 | R8 | A | Playwright `http.spec.js` | PASS     |
+| TC-20 | Sprievodca: krok 1 → ďalší krok po voľbe typu kávy | SP | poz. | P1 | R1 | M | – | NOT RUN  |
+| TC-21 | Sprievodca: tlačidlo späť v prehliadači | SP | neg. | P1 | R1 | M | – | NOT RUN  |
+| TC-22 | Sprievodca: priame otvorenie kroku 3 bez krokov 1–2 | SP, OCH | neg. | P2 | R1 | M | – | NOT RUN  |
+| TC-23 | Zľavový kód `subscribe25` (platný) | EC | poz. | P1 | R4 | M | – | NOT RUN  |
+| TC-24 | Zľavový kód `neexistujuci123` (neplatný) | EC | neg. | P2 | R4 | M | – | NOT RUN  |
+| TC-25 | Zľavový kód – prázdna hodnota | EC, BVA | neg. | P3 | R4 | M | – | NOT RUN  |
+| TC-26 | Zľavový kód so špeciálnymi znakmi `abc!#%` | EC | neg. | P2 | R4 | M | – | NOT RUN  |
+| TC-27 | Zľavový kód dlhý 255 znakov | BVA | neg. | P3 | R4 | M | – | NOT RUN  |
+| TC-28 | Neexistujúca URL vracia HTTP 404 | EC | neg. | P2 | R8 | A | Playwright `http.spec.js` | PASS     |
+| TC-29 | 404 stránka ponúka navigáciu späť na web | OCH | neg. | P3 | R8 | M | – | PASS     |
+| TC-30 | Sprievodca: najnižšia ponúkaná hodnota (dolná hranica) | BVA | poz. | P2 | R1 | M | – | NOT RUN  |
+| TC-31 | Sprievodca: najvyššia ponúkaná hodnota (horná hranica) | BVA | poz. | P2 | R1 | M | – | NOT RUN  |
+| TC-32 | Stránka FAQ je dostupná v prehliadači | OCH | neg. | P2 | R2 | M | – | PASS     |
+| TC-33 | Titulky kľúčových stránok | EC | poz. | P2 | R2, R1 | A | Playwright `http.spec.js` | PASS     |
+| TC-34 | Filter Decaf zobrazí len bezkofeínové kávy | EC | poz. | P2 | R7 | A | Katalon `PC-FIL-2-1` | PASS     |
+| TC-35 | Filter Espresso zobrazí len espresso kávy | EC | poz. | P2 | R7 | A | Katalon `PC-FIL-2-2` | PASS     |
+| TC-36 | Filter Coffee Pods zobrazí len kapsule | EC | poz. | P2 | R7 | A | Katalon `PC-FIL-2-3` | PASS     |
+| TC-37 | Filter pôvodu Honduras zobrazí len Honduras | EC | poz. | P2 | R7 | A | Katalon `PC-FIL-2-4` | PASS     |
+| TC-38 | Kombinácia filtrov Decaf + Dark | RT, EC | poz. | P1 | R7 | A | Katalon `PC-FIL-2-5` | PASS     |
+| TC-39 | Dlaždica kategórie Best Sellers | EC | poz. | P3 | R2 | A | Katalon `PC-FIL-2-6` | PASS     |
 | TC-40 | Dlaždica Decaf – zhoda počtu produktov s výpisom | OCH | neg. | P2 | R7 | A | Katalon `PC-FIL-2-7` | **FAIL** |
-| TC-41 | Otvorenie detailu produktu zo zoznamu | SP | poz. | P2 | R7 | A | Katalon `PC-FIL-2-8` | PASS |
+| TC-41 | Otvorenie detailu produktu zo zoznamu | SP | poz. | P2 | R7 | A | Katalon `PC-FIL-2-8` | PASS     |
 
 **Súhrn:** 41 testovacích prípadov · 21 automatizovaných / 20 manuálnych ·
 25 pozitívnych / 16 negatívnych · 5 techník návrhu (EC, BVA, RT, SP, OCH).
@@ -93,7 +93,13 @@ Návrh vychádza z [rozhodovacej tabuľky](design/decision-table.md) a
 - **Očakávaný výsledok:** Zobrazí sa cookie lišta s nadpisom „This website uses cookies"
   a tlačidlami *Accept all* a *Manage Cookies*. V DevTools nie sú nastavené analytické
   ani reklamné cookies.
-- **Stav:** NOT RUN
+- **Výsledok behu 13. 12. 2026 (Varvara, Chrome, súkromné okno):** 
+  Banner „This website uses cookies“ sa zobrazil. Bez akéhokoľvek kliknutia boli v DevTools už nastavené analytické cookies
+  `_vwo_uuid`, `_vis_opt_s` a reklamné `_tt_enable_cookie` (`_pinterest_ct_ua` sa nenastavila –
+  doména Pinterestu bola nedostupná, ERR_NAME_NOT_RESOLVED), ďalej `_fbp`, `_ttp`, `_twpid`,
+  cookies LinkedIn a Twitter. `CookieScriptConsent` obsahuje len `"bannershown":1`, bez voľby
+  používateľa. Zopakované 3× s rovnakým výsledkom. 
+- **Stav:** FAIL → [BUG-03](test-report.md#2-nájdené-problémy)
 
 #### TC-02 – „Accept all" skryje cookie lištu *(automatizovaný)*
 - **Cieľ:** overiť prechod C0 → C1.
@@ -107,12 +113,26 @@ Návrh vychádza z [rozhodovacej tabuľky](design/decision-table.md) a
 - **Cieľ:** overiť prechod C1 → C1 (P4).
 - **Kroky:** 1. Prijať cookies na domovskej stránke. 2. Prejsť na `/coffees`. 3. Prejsť na `/contact`.
 - **Očakávaný výsledok:** Cookie lišta sa na ďalších stránkach už nezobrazí.
-- **Stav:** NOT RUN
+- **Výsledok behu 20. 12. 2026 (Varvara, Chrome, súkromné okno):** Po kliknutí na ACCEPT ALL sa v cookie
+  `CookieScriptConsent` zapísala voľba používateľa (`"action":"accept"`). Na stránkach `/contact`
+  a `/coffees` sa cookie lišta nezobrazila.
+  Dôkazy: evidence/manual-runs/tc-03/TC-03_2026-12-20_consent-cookie.png, TC-03_2026-12-20_contact.png,
+  TC-03_2026-12-20_coffees.png
+- **Stav:** PASS
 
 #### TC-04 – Vlastný výber cookies – všetko zapnuté (pravidlo R2)
 - **Kroky:** 1. Otvoriť web. 2. *Manage Cookies*. 3. Zapnúť Performance, Targeting aj Functionality. 4. *Save & Close*.
 - **Očakávaný výsledok:** Lišta zmizne, v DevTools sú nastavené analytické aj reklamné cookies.
-- **Stav:** NOT RUN
+- **Výsledok behu 20. 12. 2026 (Varvara, Chrome, súkromné okno):**
+  Beh 1: cookies vymazané (Clear all cookies) bez obnovenia stránky → Manage Cookies → všetky kategórie zapnuté → Save & Close. Lišta zmizla,
+  `CookieScriptConsent` obsahuje `"action":"accept"`; nastavené sú analytické (`_ga`, `_ga_XJW2V5450D`, `FPID`)
+  aj reklamné cookies (`_gcl_au`, `_fbp`, `ttcsid`, `_uetsid`, `MUID`, `bcookie`, `__attentive_*`).
+  Beh 2: cookies vymazané → stránka obnovená → Manage Cookies → všetky kategórie zapnuté → Save & Close.
+  Lišta zmizla; prítomné sú aj `_vwo_uuid`, `_vis_opt_s`, `_tt_enable_cookie`.
+  Pozn.: v behu 2 sa cookies nastavili už pri obnovení stránky pred voľbou (BUG-03), preto
+  tento beh neodlišuje „pred“ a „po“ voľbe; rozhodujúci je beh 1.
+  Dôkazy: evidence/manual-runs/tc-04/TC-04_2026-12-20_beh1-save-and_close.png, TC-04_2026-12-20_beh2-1-save-and-close.png, TC-04_2026-12-20_beh2-2-save-and-close.png
+- **Stav:** PASS
 
 #### TC-05 – Vlastný výber cookies – len nevyhnutné (pravidlo R3)
 - **Cieľ:** kľúčový GDPR test – odmietnutie nepovinných cookies musí byť rešpektované.
@@ -120,22 +140,54 @@ Návrh vychádza z [rozhodovacej tabuľky](design/decision-table.md) a
 - **Očakávaný výsledok:** Nastavené sú **len** nevyhnutné cookies. Analytické (`_vwo_uuid`,
   `_vis_opt_s`) ani reklamné (`_tt_enable_cookie`, `_pinterest_ct_ua`) cookies sa nenastavia
   ani po obnovení stránky.
-- **Stav:** NOT RUN
+- **Výsledok behu 20. 12. 2026 (Varvara, Chrome, súkromné okno):**
+  uvedené sú 3 reprezentatívne behy.
+  Beh 1 (nové okno → Clear all cookies bez obnovenia stránky → Manage Cookies → len Strictly Necessary → Save & Close):
+  `CookieScriptConsent` = `{"action":"reject",…,"categories":[]}`; zostali nepovinné cookies, napr. `_fbp`, `_rdt_pn`,
+  `_twpid`, `_twsid`, `guest_id*`, `personalization_id`, `muc_ads`, `bcookie`, `li_gc`, `lidc`, `ttcsid*`.
+  Beh 2 (Clear all cookies → obnovenie stránky → len Strictly Necessary → Save & Close): po zápise odmietnutia sú v DevTools
+  sledované cookies `_vwo_uuid`, `_vis_opt_s`, `_tt_enable_cookie` a ďalej `_vwo_*`, `_fbp`, `_ttp`, `ttcsid*`, `_twpid`, `_rdt_pn`,
+  cookies LinkedIn a X/Twitter. Keďže sa stránka obnovila pred voľbou, cookies vznikli pred súhlasom (BUG-03)
+  a odmietnutie ich neodstránilo.  
+  Beh 3 (po uložení voľby „len nevyhnutné“ obnovenie stránky F5 bez čistenia): prítomná je `_tt_enable_cookie`
+  a ďalšie analytické a reklamné cookies.
+  Podmienka „len nevyhnutné cookies“ nie je splnená v žiadnom behu; odmietnutie sa nerešpektuje.
+  Dôkazy: evidence/manual-runs/tc-05/TC-05_2026-12-20_beh1.png, TC-05_2026-12-20_beh2.png, TC-05_2026-12-20_beh3-po-obnoveni.png
+- **Stav:** FAIL → [BUG-04](test-report.md#2-nájdené-problémy)
 
 #### TC-06 – Vlastný výber cookies – len reklamné (pravidlo R4)
 - **Kroky:** 1. *Manage Cookies*. 2. Zapnúť len Targeting. 3. *Save & Close*. 4. Skontrolovať cookies.
 - **Očakávaný výsledok:** Nastavia sa nevyhnutné a reklamné cookies, analytické nie.
-- **Stav:** NOT RUN
+- **Výsledok behu 22. 12. 2026 (Varvara, Chrome, súkromné okno):** Nové okno → Clear all cookies bez obnovenia stránky →
+  Manage Cookies → zapnuté len Targeting → Save & Close. `CookieScriptConsent` =
+  `{"action":"accept",…,"categories":"[\"targeting\"]"}`. Po uložení sú nastavené reklamné cookies (`_fbp`, `_gcl_au`,
+  `_rdt_pn`, `_uetsid`, `MUID`, `bcookie`, `guest_id*`, `ttcsid*`, …), analytické nie. Po obnovení stránky sa
+  nastavila analytická cookie VWO `_vwo_uuid_v2` (rovnaký identifikátor ako `_vwo_uuid`) a `_vwo_consent`, hoci
+  súhlas platí len pre Targeting.
+  Dôkazy: evidence/manual-runs/tc-06/TC-06_2026-12-22_beh1.png, TC-06_2026-12-22_po-obnoveni.png
+- **Stav:** FAIL → [BUG-04](test-report.md#2-nájdené-problémy)
 
 #### TC-07 – Obnovenie stránky bez voľby (pravidlo R5)
 - **Kroky:** 1. Otvoriť web. 2. Nekliknúť na nič v lište. 3. Obnoviť stránku (F5).
 - **Očakávaný výsledok:** Lišta sa zobrazí znova, nepovinné cookies nie sú nastavené.
-- **Stav:** NOT RUN
+- **Výsledok behu 22. 12. 2026 (Varvara, Chrome, súkromné okno):** 
+  Nové okno → otvorenie webu → bez interakcie s lištou vykonaný refresh (F5).
+  Lišta sa po obnovení zobrazila znova (splnené). `CookieScriptConsent` obsahuje len `"bannershown":1` (bez voľby), no v DevTools
+  sú už nastavené nepovinné cookies: analytické `_vwo_uuid`, `_vwo_uuid_v2`, `_vwo_ds`, `_vwo_sn`, `_vis_opt_s` a reklamné
+  `_tt_enable_cookie`, `_ttp`, `_twpid`, `ttcsid*`, `bcookie`, `lidc`, `personalization_id` (nesplnená podmienka
+  „nepovinné cookies nie sú nastavené“) (BUG-03).
+  Dôkaz: evidence/manual-runs/tc-07/TC-07_2026-12-22_po-obnoveni.png
+- **Stav:** FAIL → [BUG-03](test-report.md#2-nájdené-problémy)
 
 #### TC-08 – Vymazanie cookies vráti stav na začiatok (prechod P6)
 - **Kroky:** 1. Prijať cookies. 2. Vymazať cookies domény v DevTools. 3. Otvoriť web znova.
 - **Očakávaný výsledok:** Cookie lišta sa zobrazí znova (stav C0).
-- **Stav:** NOT RUN
+- **Výsledok behu 22. 12. 2026 (Varvara, Chrome, súkromné okno):** Po ACCEPT ALL `CookieScriptConsent` obsahoval
+  `"action":"accept"`. Po Clear all cookies a opätovnom otvorení `https://www.pactcoffee.com/` sa lišta
+  zobrazila znova. `CookieScriptConsent` po opätovnom otvorení obsahuje len `"bannershown":1` (bez `"action":"accept""`).
+  Dôkazy: evidence/manual-runs/tc-08/TC-08_2026-12-22_po-suhlase.png, TC-08_2026-12-22_po-vymazani.png,
+  TC-08_2026-12-22_lista.png
+- **Stav:** PASS
 
 ### Navigácia (TC-09 – TC-15)
 
@@ -300,7 +352,12 @@ Testuje sa výhradne zobrazenie ceny v sprievodcovi – **žiadna objednávka sa
 - **Kroky:** Otvoriť neexistujúcu URL v prehliadači.
 - **Očakávaný výsledok:** Zobrazí sa chybová stránka v dizajne webu s funkčnou navigáciou
   alebo odkazom na domovskú stránku – zákazník neskončí v slepej uličke.
-- **Stav:** NOT RUN
+- **Výsledok behu 22.12.2026 (Varvara, Chrome, súkromné okno):** Otvorená neexistujúca adresa `/este-nieco`. HTTP stav 404.
+  Zobrazila sa chybová stránka v dizajne webu (hlavička s logom, menu a košíkom, text „404 page not found“)
+  s tlačidlami VISIT HOMEPAGE a BROWSE COFFEES. Po kliknutí na VISIT HOMEPAGE sa otvorila domovská stránka.
+  Dôkazy: evidence/manual-runs/tc-29/TC-29_2026-12-22_404-network.png, TC-29_2026-12-22_404-stranka.png,
+  TC-29_<dátum>_home-stranka-vratenie.png
+- **Stav:** PASS
 
 #### TC-32 – Stránka FAQ je dostupná v bežnom prehliadači
 - **Cieľ:** rozlíšiť, či HTTP 403 na `/faq` (zlyhanie TC-14) je chyba webu, alebo len
@@ -313,7 +370,11 @@ Testuje sa výhradne zobrazenie ceny v sprievodcovi – **žiadna objednávka sa
   **Ak sa stránka zobrazí normálne:** 403 dostávame len ako automatizovaný nástroj a BUG-01
   sa preklasifikuje na obmedzenie testovateľnosti (závažnosť nízka, ale dôležité zistenie
   pre stratégiu automatizácie).
-- **Stav:** NOT RUN
+- **Výsledok behu 13. 12. 2026 (Varvara, Chrome, súkromné okno):** Adresa `/faq` vrátila HTTP 303 (presmerovanie) s
+  `Location: https://support.pactcoffee.com/hc/en-us`. V bežnom aj súkromnom okne sa zobrazila stránka
+  „Frequently Asked Questions“ (vyhľadávanie, sekcie Account & Billing, Delivery & Returns).
+   Dôkazy: evidence/manual-runs/tc-32/TC-32_2026-12-13_faq-page.png, TC-32_2026-12-13_faq-location.png, TC-32_2026-12-13_faq-HTTP-303.png
+- **Stav:** PASS
 
 #### TC-33 – Titulky kľúčových stránok *(automatizovaný, Playwright)*
 - **Cieľ:** overiť, že sedem kľúčových stránok vracia správny `<title>`. Titulok je

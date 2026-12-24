@@ -13,12 +13,12 @@
 
 ### 1.1 Manuálne testy
 
-| Stav | Počet |
-|---|---|
-| PASS | 0 |
-| FAIL | 0 |
-| BLOCKED | 0 |
-| NOT RUN | 20 |
+| Stav | Počet  |
+|---|--------|
+| PASS | 5      |
+| FAIL | 4      |
+| BLOCKED | 0      |
+| NOT RUN | 11     |
 | **Spolu** | **20** |
 
 ### 1.2 Automatizované testy
@@ -53,11 +53,12 @@ Dôkazy: [beh 1](../evidence/automation-runs/2026-12-08_playwright-http-run.md),
 
 ## 2 Nájdené problémy
 
-| ID | Popis | Testovací prípad | Závažnosť | Priorita | Dôkaz |
-|---|---|---|---|---|---|
-| BUG-01 | Adresa `/faq` (menu ABOUT US → FAQs) vracia HTTP 403 namiesto 200 | TC-14 | _predbežne stredná_ | P2 | [log behu](../evidence/automation-runs/2026-12-08_playwright-http-run.md) |
-| BUG-02 | Počet produktov v kategórii Decaf sa nezhoduje s počtom decaf káv vo výpise všetkých káv | TC-40 | _neurčená_ | P2 | hárok `PC-FIL-2-7` v [test-cases.xlsm](test-cases.xlsm) |
-
+| ID | Popis                                                                                                                                                                               | Testovací prípad | Závažnosť | Priorita | Dôkaz                                                                                                                    |
+|---|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|---|---|--------------------------------------------------------------------------------------------------------------------------|
+| BUG-01 | Adresa `/faq` (menu ABOUT US → FAQs) vracia pre automatizovaný nástroj HTTP 403; v prehliadači sa FAQ zobrazí (presmerovanie 303)                                                   | TC-14, TC-32     | *nízka (obmedzenie testovateľnosti)* | P3 | [log behu](…), [tc-32](../evidence/manual-runs/tc-32/TC-32_2026-12-13_faq-page.png)                                      |
+| BUG-02 | Počet produktov v kategórii Decaf sa nezhoduje s počtom decaf káv vo výpise všetkých káv                                                                                            | TC-40            | _neurčená_ | P2 | hárok `PC-FIL-2-7` v [test-cases.xlsm](test-cases.xlsm)                                                                  |
+| BUG-03 | Pred udelením súhlasu sa nastavia analytické a reklamné cookies (`_vwo_uuid`, `_vis_opt_s`, `_tt_enable_cookie`, `_fbp`, `_ttp`, cookies LinkedIn a Twitter)                        | TC-01, TC-07     | *predbežne vysoká* | P1 | [tc-01](../evidence/manual-runs/tc-01/TC-01_2026-12-13_application_cookies.png), [tc-07](../evidence/manual-runs/tc-07/) |
+| BUG-04 | 1. Po odmietnutí nepovinných cookies (len Strictly Necessary) zostávajú nastavené analytické a reklamné cookies (VWO, Meta, TikTok, LinkedIn, X, Reddit) aj po obnovení stránky 2. Po odmietnutí / obmedzenom výbere kategórií sa nastavujú aj cookies nepovolených kategórií | TC-05, TC-06     | *predbežne vysoká* | P1 | [tc-05](../evidence/manual-runs/tc-05/), [tc-06](../evidence/manual-runs/tc-06/)                                         |
 ## 3 Analýza zlyhaní
 
 ### 3.1 BUG-01 – /faq vracia HTTP 403
@@ -87,8 +88,16 @@ To je mimo mandátu, ktorý na tento web máme (pozri
 Namiesto toho sme pridali manuálny test **TC-32**, ktorý overí stránku priamo
 v prehliadači – tak, ako ju vidí zákazník.
 
-**Ďalší krok.** Vykonať [TC-32](test-cases.md#tc-32--stránka-faq-je-dostupná-v-bežnom-prehliadači)
-a podľa výsledku upraviť závažnosť BUG-01.
+**Ďalší krok.** Vykonať [TC-32](test-cases.md#tc-32--stránka-faq-je-dostupná-v-bežnom-prehliadači):
+**Výsledok overenia (TC-32, 13. 12. 2026; hlavička Location overená 23. 12. 2026).** V bežnom aj súkromnom okne
+Chrome adresa `/faq` vráti HTTP 303 s `Location: https://support.pactcoffee.com/hc/en-us` a zobrazí sa stránka
+„Frequently Asked Questions“ (pomocné centrum na poddoméne `support`). Pre zákazníka teda FAQ funguje. HTTP 403
+dostáva len automatizovaný nástroj, ide teda o **obmedzenie testovateľnosti** (možnosť č. 2), nie o chybu webu.
+Závažnosť: **nízka**.
+
+**Dôsledok pre stratégiu.** FAQ sa overuje manuálne (TC-32), HTTP vrstva `/faq` nepokryje.
+
+**Návrh na úpravu TC-14.** V očakávanom výsledku povoliť ľubovoľné presmerovanie 3xx (vrátane 303), nielen 301/302.
 
 ### 3.2 BUG-02 – nezhoda počtu decaf produktov
 
@@ -114,6 +123,50 @@ Možnosti, ktoré treba rozlíšiť ručne:
 **Ďalší krok.** Adam otvorí obe stránky, spočíta produkty ručne a zapíše obe čísla.
 Až potom sa dá určiť závažnosť a rozhodnúť, či ide o chybu systému alebo testu.
 Dovtedy je závažnosť **neurčená** – a tak je to aj zapísané.
+
+
+### 3.3 BUG-03 – cookies sa nastavia pred súhlasom
+
+**Čo sa stalo.** Pri prvej návšteve (nové súkromné okno Chrome, bez kliknutia na cookie lištu)
+boli v DevTools → Application → Cookies už nastavené analytické cookies `_vwo_uuid`, `_vis_opt_s`
+a reklamné `_tt_enable_cookie`, ďalej `_fbp` (Meta), `_ttp` (TikTok), `_twpid` (X/Twitter) a cookies
+tretích strán LinkedIn (`bcookie`, `lidc`, `li_gc`) a X/Twitter (`personalization_id`, `muc_ads`).
+Štvrtá sledovaná cookie `_pinterest_ct_ua` sa nenastavila – požiadavka na `a6.pinterest.com`
+zlyhala s `ERR_NAME_NOT_RESOLVED`.
+Cookie `CookieScriptConsent` mala len `"bannershown":1`, bez záznamu o voľbe používateľa.
+
+**Reprodukovateľnosť.** Zopakované 3× v čistom súkromnom okne (rôzne hodnoty `_vwo_uuid`),
+výsledok rovnaký.
+
+**Prečo je to problém.** Očakávaný výsledok TC-01 aj pravidlá rozhodovacej tabuľky
+vyžadujú, aby pred súhlasom neboli analytické ani reklamné cookies. Ide o riziko R3
+(súkromie / GDPR).
+
+**Obmedzenia nálezu.** Zaradenie cookies do kategórií vychádza z kategórií, ktoré web
+uvádza v okne *Manage Cookies* (snímka v evidence). Z cookie lišty samotnej nevieme
+posúdiť právne hodnotenie – ide o testerský nález, nie právny záver.
+Konzola navyše hlási 404 pre `/dist/CookieBanner/index.css` a `index.js` – súvisí to
+s lištou, príčinu sme neoverovali.
+
+**Dôkazy.** `evidence/manual-runs/TC-01_2026-12-13_*.png`
+
+
+### 3.4 BUG-04 – odmietnutie cookies sa nerešpektuje
+
+**Čo sa stalo.** Po voľbe „len Strictly Necessary“ (Save & Close) sa v `CookieScriptConsent` zapísalo
+`"action":"reject"`, `"categories":[]`, no v DevTools zostali nepovinné cookies, napr. `_vwo_uuid`, `_vis_opt_s`,
+`_tt_enable_cookie`, `_vwo_*`, `_fbp`, `_ttp`, `ttcsid*`, `_twpid`, `_rdt_pn` a cookies LinkedIn a X/Twitter.
+Po obnovení stránky ostali nastavené naďalej.
+
+**Reprodukovateľnosť.** Zopakované 6×, súbor cookies sa mierne líši, záver rovnaký.
+
+**Súvislosť s BUG-03.** Cookies sa nastavujú už pred voľbou (BUG-03) a po odmietnutí sa neodstránia ani neblokujú.
+
+**Dopad.** Odmietnutie používateľa nemá vplyv na sledovanie (riziko R3, súkromie / GDPR). Ide o testerský nález,
+nie o právny záver.
+
+
+
 
 ## 4 Čo nebolo testované a prečo
 

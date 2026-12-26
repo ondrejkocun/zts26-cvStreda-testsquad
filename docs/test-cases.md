@@ -41,20 +41,20 @@
 | TC-15 | Subscribe & Save spustí sprievodcu | SP | poz. | P1 | R1 | A | Katalon `PC-NAV-1-7` | PASS     |
 | TC-16 | Všetky odkazy v pätičke sú dostupné (HTTP 200) | EC | poz. | P2 | R5 | A | Playwright `http.spec.js` | PASS     |
 | TC-17 | Odkaz „Blog" v pätičke (`/Blog`) – veľkosť písmen v URL | EC, OCH | neg. | P3 | R5 | A | Playwright `http.spec.js` | PASS     |
-| TC-18 | Relatívny odkaz „FIND YOUR COFFEE" z vnorenej stránky | OCH | neg. | P2 | R2 | M | – | NOT RUN  |
+| TC-18 | Relatívny odkaz „FIND YOUR COFFEE" z vnorenej stránky | OCH | neg. | P2 | R2 | M | – | PASS     |
 | TC-19 | Presmerovanie HTTP → HTTPS | EC | poz. | P2 | R8 | A | Playwright `http.spec.js` | PASS     |
-| TC-20 | Sprievodca: krok 1 → ďalší krok po voľbe typu kávy | SP | poz. | P1 | R1 | M | – | NOT RUN  |
-| TC-21 | Sprievodca: tlačidlo späť v prehliadači | SP | neg. | P1 | R1 | M | – | NOT RUN  |
-| TC-22 | Sprievodca: priame otvorenie kroku 3 bez krokov 1–2 | SP, OCH | neg. | P2 | R1 | M | – | NOT RUN  |
-| TC-23 | Zľavový kód `subscribe25` (platný) | EC | poz. | P1 | R4 | M | – | NOT RUN  |
-| TC-24 | Zľavový kód `neexistujuci123` (neplatný) | EC | neg. | P2 | R4 | M | – | NOT RUN  |
-| TC-25 | Zľavový kód – prázdna hodnota | EC, BVA | neg. | P3 | R4 | M | – | NOT RUN  |
-| TC-26 | Zľavový kód so špeciálnymi znakmi `abc!#%` | EC | neg. | P2 | R4 | M | – | NOT RUN  |
-| TC-27 | Zľavový kód dlhý 255 znakov | BVA | neg. | P3 | R4 | M | – | NOT RUN  |
+| TC-20 | Sprievodca: krok 1 → ďalší krok po voľbe typu kávy | SP | poz. | P1 | R1 | M | – | PASS     |
+| TC-21 | Sprievodca: tlačidlo späť v prehliadači | SP | neg. | P1 | R1 | M | – | PASS     |
+| TC-22 | Sprievodca: priame otvorenie kroku 3 bez krokov 1–2 | SP, OCH | neg. | P2 | R1 | M | – | PASS     |
+| TC-23 | Zľavový kód `subscribe25` (platný) | EC | poz. | P1 | R4 | M | – | PASS     |
+| TC-24 | Zľavový kód `neexistujuci123` (neplatný) | EC | neg. | P2 | R4 | M | – | PASS     |
+| TC-25 | Zľavový kód – prázdna hodnota | EC, BVA | neg. | P3 | R4 | M | – | PASS     |
+| TC-26 | Zľavový kód so špeciálnymi znakmi `abc!#%` | EC | neg. | P2 | R4 | M | – | **FAIL** |
+| TC-27 | Zľavový kód dlhý 255 znakov | BVA | neg. | P3 | R4 | M | – | PASS     |
 | TC-28 | Neexistujúca URL vracia HTTP 404 | EC | neg. | P2 | R8 | A | Playwright `http.spec.js` | PASS     |
 | TC-29 | 404 stránka ponúka navigáciu späť na web | OCH | neg. | P3 | R8 | M | – | PASS     |
-| TC-30 | Sprievodca: najnižšia ponúkaná hodnota (dolná hranica) | BVA | poz. | P2 | R1 | M | – | NOT RUN  |
-| TC-31 | Sprievodca: najvyššia ponúkaná hodnota (horná hranica) | BVA | poz. | P2 | R1 | M | – | NOT RUN  |
+| TC-30 | Sprievodca: najnižšia ponúkaná hodnota (dolná hranica) | BVA | poz. | P2 | R1 | M | – | PASS     |
+| TC-31 | Sprievodca: najvyššia ponúkaná hodnota (horná hranica) | BVA | poz. | P2 | R1 | M | – | PASS     |
 | TC-32 | Stránka FAQ je dostupná v prehliadači | OCH | neg. | P2 | R2 | M | – | PASS     |
 | TC-33 | Titulky kľúčových stránok | EC | poz. | P2 | R2, R1 | A | Playwright `http.spec.js` | PASS     |
 | TC-34 | Filter Decaf zobrazí len bezkofeínové kávy | EC | poz. | P2 | R7 | A | Katalon `PC-FIL-2-1` | PASS     |
@@ -69,8 +69,8 @@
 **Súhrn:** 41 testovacích prípadov · 21 automatizovaných / 20 manuálnych ·
 25 pozitívnych / 16 negatívnych · 5 techník návrhu (EC, BVA, RT, SP, OCH).
 
-**Stav vykonania k 9. 12. 2026:** vykonané sú obe automatizované vrstvy – 21 testovacích
-prípadov, z toho 19 PASS a 2 FAIL (TC-14, TC-40). Manuálnych 20 je zatiaľ NOT RUN.
+**Stav vykonania k 26. 12. 2026:** vykonaných je všetkých 41 testovacích prípadov, z toho
+34 PASS a 7 FAIL (automatizované: 19 PASS, 2 FAIL; manuálne: 15 PASS, 5 FAIL).
 Dôkazy: [beh 1](../evidence/automation-runs/2026-12-08_playwright-http-run.md), [beh 2](../evidence/automation-runs/2026-12-08_playwright-http-run-2.md).
 
 ---
@@ -273,7 +273,9 @@ krokové detaily v [test-cases.xlsm](test-cases.xlsm).
   nie 404 ani URL typu `/coffees/quiz/flavour/get-started`.
 - **Predbežná kontrola 8. 12. 2026:** URL `/coffees/quiz/flavour/get-started` vracia HTTP 200, nie 404.
   Overiť treba **obsah** – či ide o kvíz, alebo server len vráti náhradnú stránku.
-- **Stav:** NOT RUN
+- **Výsledok behu 26. 12. 2026 (Karolína, Chrome):** Odkaz z `/coffees` otvoril `https://www.pactcoffee.com/quiz/flavour/get-started`, bez predpony `/coffees/`.
+  Dôkazy: evidence/manual-runs/tc-18/TC-18_2026-12-26_kviz.png
+- **Stav:** PASS
 
 #### TC-19 – Presmerovanie HTTP → HTTPS *(automatizovaný, Playwright)*
 - **Kroky:** HTTP GET na `http://www.pactcoffee.com/`.
@@ -287,30 +289,37 @@ krokové detaily v [test-cases.xlsm](test-cases.xlsm).
 - **Kroky:** 1. Otvoriť `/coffee-plans/signup`. 2. Zvoliť „I want ground coffee". 3. Sledovať ďalší krok.
 - **Očakávaný výsledok:** Sprievodca prejde na ďalší krok, voľba zostáva zapamätaná
   (po návrate je stále označená).
-- **Stav:** NOT RUN
+- **Výsledok behu 26. 12. 2026 (Karolína, Chrome):** Po voľbe „I want ground coffee“ sprievodca prešiel na ďalší krok a voľba zostala zapamätaná. Ponúkané voľby: forma (whole beans / ground), typ (regular / decaf), príprava, káva, balenie (250 g / 1 kg).
+  Dôkazy: evidence/manual-runs/tc-20/TC-20_2026-12-26_krok-2.png
+- **Stav:** PASS
 
 #### TC-21 – Tlačidlo späť v prehliadači (prechod P9)
 - **Kroky:** 1. Prejsť z kroku 1 na krok 2. 2. Stlačiť tlačidlo *späť* v prehliadači.
 - **Očakávaný výsledok:** Zobrazí sa predchádzajúci krok sprievodcu s pôvodnou voľbou;
   nie prázdna stránka, chyba ani návrat na domovskú stránku.
-- **Stav:** NOT RUN
+- **Výsledok behu 26. 12. 2026 (Karolína, Chrome):** Po návrate tlačidlom späť sa zobrazil predchádzajúci krok s pôvodnou voľbou.
+  Dôkazy: evidence/manual-runs/tc-21/TC-21_2026-12-26_spat.png
+- **Stav:** PASS
 
 #### TC-22 – Priame otvorenie kroku 3 bez krokov 1–2 (prechod P10)
 - **Kroky:** Otvoriť `https://www.pactcoffee.com/coffee-plans/signup/step-3` v novom okne bez histórie.
 - **Očakávaný výsledok:** Sprievodca používateľa presmeruje na prvý krok alebo zobrazí
   použiteľný krok; nesmie sa zobraziť prázdna stránka ani technická chyba.
-- **Stav:** NOT RUN
+- **Výsledok behu 26. 12. 2026 (Karolína, Chrome):** Po krátkom načítaní presmerovalo na krok 1; predtým zvolená mletá káva zostala označená.
+  Dôkazy: evidence/manual-runs/tc-22/TC-22_2026-12-26_presmerovanie.png
+- **Stav:** PASS
 
 #### TC-30 – Najnižšia ponúkaná hodnota v sprievodcovi (dolná hranica)
-- **Pred vykonaním doplniť:** zistiť, aké hodnoty (počet balení / frekvencia dodania)
-  sprievodca reálne ponúka, a hranicu zapísať do tohto testu.
+- **Hranica:** frekvencia dodania 2–60 dní (predvolene 28).
 - **Očakávaný výsledok:** Najnižšiu ponúkanú hodnotu je možné vybrať a prenesie sa do ďalšieho kroku.
-- **Stav:** NOT RUN
+- **Výsledok behu 26. 12. 2026 (Karolína, Chrome):** Frekvencia dodania: hodnota 2 dni prijatá, hodnota 1 odmietnutá s hláškou „Please enter a number between 2 and 60“. Dôkazy: evidence/manual-runs/tc-30/TC-30_2026-12-26_1-den.png, TC-30_2026-12-26_2-dni.png
+- **Stav:** PASS
 
 #### TC-31 – Najvyššia ponúkaná hodnota v sprievodcovi (horná hranica)
-- **Pred vykonaním doplniť** rovnako ako TC-30.
+- **Hranica:** horná hodnota 60 dní.
 - **Očakávaný výsledok:** Najvyššiu ponúkanú hodnotu je možné vybrať a prenesie sa do ďalšieho kroku.
-- **Stav:** NOT RUN
+- **Výsledok behu 26. 12. 2026 (Karolína, Chrome):** Frekvencia dodania: hodnota 60 dní prijatá, hodnota 61 odmietnutá s hláškou „Please enter a number between 2 and 60“. Dôkazy: evidence/manual-runs/tc-31/TC-31_2026-12-26_60-dni.png, TC-31_2026-12-26_61-dni.png
+- **Stav:** PASS
 
 ### Zľavový kód v URL (TC-23 – TC-27)
 
@@ -321,24 +330,38 @@ Testuje sa výhradne zobrazenie ceny v sprievodcovi – **žiadna objednávka sa
 - **Kroky:** Otvoriť `/coffee-plans/signup/step-1?voucher=subscribe25`.
 - **Očakávaný výsledok:** Sprievodca sa načíta a zobrazí zľavu 25 % (web ju takto inzeruje
   na domovskej stránke tlačidlom „Get 25% off").
-- **Stav:** NOT RUN
+- **Výsledok behu 26. 12. 2026 (Karolína, Chrome):** Zobrazila sa zľava „25% off 2 orders“. 
+  Dôkazy: evidence/manual-runs/tc-23/TC-23_2026-12-26_banner.png, TC-23_2026-12-26_pokladna.png
+- **Stav:** PASS
 
 #### TC-24 – Neexistujúci kód `neexistujuci123`
+- **Kroky:** Otvoriť `/coffee-plans/signup/step-1?voucher=neexistujuci123`.
 - **Očakávaný výsledok:** Sprievodca sa načíta v štandardnej cene, zľava sa neuplatní;
   prípadná hláška je zrozumiteľná. Nesmie nastať technická chyba.
-- **Stav:** NOT RUN
+- **Výsledok behu 26. 12. 2026 (Karolína, Chrome):** Zľava sa neuplatnila; po prejdení sprievodcu sa v pokladni zobrazila hláška „Sorry, this voucher does not exist and has been removed“.  
+  Dôkazy: evidence/manual-runs/tc-24/TC-24_2026-12-26_hlaska.png
+- **Stav:** PASS
 
 #### TC-25 – Prázdna hodnota `?voucher=`
+- **Kroky:** Otvoriť `/coffee-plans/signup/step-1?voucher=` (bez hodnoty).
 - **Očakávaný výsledok:** Sprievodca sa správa ako bez parametra (porovnanie s EC5), bez chybovej hlášky.
-- **Stav:** NOT RUN
+- **Výsledok behu 26. 12. 2026 (Karolína, Chrome):** Pri zadaní v adresnom riadku sa sprievodca načítal ako bez parametra, bez chyby.
+  Dôkazy: evidence/manual-runs/tc-25/TC-25_2026-12-26_prazdny-kod.png
+- **Stav:** PASS
 
 #### TC-26 – Kód so špeciálnymi znakmi `abc!#%`
+- **Kroky:** Otvoriť `/coffee-plans/signup/step-1?voucher=abc!#%`
 - **Očakávaný výsledok:** Zľava sa neuplatní, stránka sa načíta normálne (žiadna chyba 5xx).
-- **Stav:** NOT RUN
+- **Výsledok behu 26. 12. 2026 (Karolína, Chrome):** Po zadaní v adresnom riadku sa stránka nenačítala: zobrazila sa len hlavička s logom a prázdna biela plocha. Samostatné zistenie mimo tohto testu: po zadaní `abc!#%` do poľa pre zľavový kód v pokladni sa zobrazí technická chyba „No route matches: vouchers/…“.
+  Dôkazy: evidence/manual-runs/tc-26/TC-26_2026-12-26_prazdna-stranka.png, TC-26_2026-12-26_chyba-v-poli.png
+- **Stav:** FAIL
 
 #### TC-27 – Kód dĺžky 255 znakov (horná praktická hranica)
+- **Kroky:** Otvoriť `/coffee-plans/signup/step-1?voucher=` a za `=` doplniť reťazec dlhý 255 znakov.
 - **Očakávaný výsledok:** Zľava sa neuplatní, stránka zostáva funkčná.
-- **Stav:** NOT RUN
+- **Výsledok behu 26. 12. 2026 (Karolína, Chrome):** Pri zadaní v adresnom riadku stránka fungovala, zľava sa neuplatnila.
+  Dôkazy: evidence/manual-runs/tc-27/TC-27_2026-12-26_url.png
+- **Stav:** PASS
 
 ### Chybové stavy (TC-28 – TC-29)
 

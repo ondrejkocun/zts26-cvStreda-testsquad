@@ -32,17 +32,24 @@ zľavu uplatniť a nesmie skončiť chybovou stránkou.
 
 ## 2 Vstup: voľby v sprievodcovi predplatným
 
-> **Pred vykonaním overiť v kroku 1 sprievodcu**, aké hodnoty sú reálne ponúkané
-> (počet balení na dodávku, frekvencia dodania). Nižšie uvedené triedy sú návrh,
-> ktorý tím pred behom doplní podľa skutočnej ponuky systému – očakávaný výsledok
-> nesmie vychádzať z odhadu, ale z toho, čo sprievodca ponúka.
+Overené 26. 12. 2026 (Karolína, Chrome). Počet balení sa v zobrazených krokoch nedal zvoliť,
+ponúka sa veľkosť balenia (250 g / 1 kg). Frekvencia dodania sa mení v pokladni: 2–60 dní, predvolene 28.
 
-| ID | Trieda / hranica | Očakávané správanie |
-|---|---|---|
-| EC6 | Minimálny ponúkaný počet balení | voľba sa dá vybrať, cena sa prepočíta |
-| EC7 | Maximálny ponúkaný počet balení | voľba sa dá vybrať, cena sa prepočíta |
-| EC8 | Najkratšia ponúkaná frekvencia dodania | voľba sa dá vybrať a prenesie sa do ďalšieho kroku |
-| EC9 | Najdlhšia ponúkaná frekvencia dodania | voľba sa dá vybrať a prenesie sa do ďalšieho kroku |
+| ID | Trieda / hranica | Očakávané správanie | Výsledok |
+|---|---|---|---|
+| EC6 | Najmenšie balenie (250 g) | voľba sa dá vybrať, cena sa prepočíta | vybrané, sprievodca pokračoval |
+| EC7 | Najväčšie balenie (1 kg) | voľba sa dá vybrať, cena sa prepočíta | vybrané, cena sa zobrazila v pokladni |
+| EC8 | Najkratšia frekvencia (2 dni) | hodnota sa prijme | prijaté |
+| EC9 | Najdlhšia frekvencia (60 dní) | hodnota sa prijme a zobrazí v súhrne | prijaté |
+
+### Hraničné hodnoty – frekvencia dodania
+
+| ID | Hodnota | Hranica | Očakávané správanie | Výsledok |
+|---|---|---|---|---|
+| BVA4 | 1 deň | tesne pod dolnou hranicou | odmietnuté | odmietnuté |
+| BVA5 | 2 dni | dolná hranica | prijaté | prijaté |
+| BVA6 | 60 dní | horná hranica | prijaté | prijaté |
+| BVA7 | 61 dní | tesne nad hornou hranicou | odmietnuté | odmietnuté s hláškou |
 
 ## 3 Vstup: cesta v URL (trieda platných a neplatných stránok)
 
@@ -52,3 +59,4 @@ zľavu uplatniť a nesmie skončiť chybovou stránkou.
 | EC11 | Existujúca stránka inou veľkosťou písmen | `/Blog` | HTTP 200 alebo presmerovanie na `/blog`, nie 404 |
 | EC12 | Neexistujúca cesta | `/neexistujuca-stranka-zts` | HTTP 404 s použiteľnou stránkou a navigáciou |
 | EC13 | Nezabezpečený protokol | `http://www.pactcoffee.com/` | presmerovanie na `https://` |
+ 

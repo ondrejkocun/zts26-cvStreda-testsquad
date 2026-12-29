@@ -56,7 +56,7 @@ Dôkazy: [beh 1](../evidence/automation-runs/2026-12-08_playwright-http-run.md),
 | ID | Popis                                                                                                                                                                               | Testovací prípad | Závažnosť | Priorita | Dôkaz                                                                                                                    |
 |---|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|---|---|--------------------------------------------------------------------------------------------------------------------------|
 | BUG-01 | Adresa `/faq` (menu ABOUT US → FAQs) vracia pre automatizovaný nástroj HTTP 403; v prehliadači sa FAQ zobrazí (presmerovanie 303)                                                   | TC-14, TC-32     | *nízka (obmedzenie testovateľnosti)* | P3 | [log behu](…), [tc-32](../evidence/manual-runs/tc-32/TC-32_2026-12-13_faq-page.png)                                      |
-| BUG-02 | Počet produktov v kategórii Decaf sa nezhoduje s počtom decaf káv vo výpise všetkých káv                                                                                            | TC-40            | _neurčená_ | P2 | hárok `PC-FIL-2-7` v [test-cases.xlsm](test-cases.xlsm)                                                                  |
+| BUG-02 | Počet produktov v kategórii Decaf sa nezhoduje s počtom decaf káv vo výpise všetkých káv                                                                                            | TC-40            | *nízka* | P3 | hárok `PC-FIL-2-7` v [test-cases.xlsm](test-cases.xlsm)                                                                  |
 | BUG-03 | Pred udelením súhlasu sa nastavia analytické a reklamné cookies (`_vwo_uuid`, `_vis_opt_s`, `_tt_enable_cookie`, `_fbp`, `_ttp`, cookies LinkedIn a Twitter)                        | TC-01, TC-07     | *predbežne vysoká* | P1 | [tc-01](../evidence/manual-runs/tc-01/TC-01_2026-12-13_application_cookies.png), [tc-07](../evidence/manual-runs/tc-07/) |
 | BUG-04 | 1. Po odmietnutí nepovinných cookies (len Strictly Necessary) zostávajú nastavené analytické a reklamné cookies (VWO, Meta, TikTok, LinkedIn, X, Reddit) aj po obnovení stránky 2. Po odmietnutí / obmedzenom výbere kategórií sa nastavujú aj cookies nepovolených kategórií | TC-05, TC-06     | *predbežne vysoká* | P1 | [tc-05](../evidence/manual-runs/tc-05/), [tc-06](../evidence/manual-runs/tc-06/)                                         |
 ## 3 Analýza zlyhaní
@@ -120,10 +120,22 @@ Možnosti, ktoré treba rozlíšiť ručne:
    ale o chybu testu a bolo by ho treba doplniť o skrolovanie alebo čakanie.
 3. **Rozdielne označovanie produktov** v dlaždici kategórie a vo výpise.
 
-**Ďalší krok.** Adam otvorí obe stránky, spočíta produkty ručne a zapíše obe čísla.
-Až potom sa dá určiť závažnosť a rozhodnúť, či ide o chybu systému alebo testu.
-Dovtedy je závažnosť **neurčená** – a tak je to aj zapísané.
+**Výsledok ručného overenia (29. 12. 2026, Adam Beňačka).** Na `/coffees/all` je
+6 káv označených ako decaf, v kategórii `/coffees/decaf` len 4. Chýbajú
+**dve sezónne vianočné decaf kávy** – na výpise všetkých káv sú označené ako decaf,
+ale do kategórie Decaf nie sú zaradené. Kategória teda neobsahuje kávu s kofeínom
+(možnosť 1 vylúčená) a rozdiel nespôsobuje donačítavanie (možnosť 2 vylúčená);
+príčinou je neúplné zaradenie produktov do kategórie – variant možnosti 3.
 
+**Záver.** Ide o chybu webu, nie testu – test nekonzistenciu správne odhalil.
+Zlyhanie je opakovateľné (8. 12. a dvakrát 29. 12. 2026).
+
+- **Závažnosť:** nízka – zákazník, ktorý hľadá bezkofeínovú kávu cez kategóriu Decaf,
+  neuvidí 2 zo 6 decaf káv (strata predaja); funkčnosť webu nie je narušená.
+- **Priorita:** P3.
+- **Poznámka:** chyba je naviazaná na sezónnu ponuku. Po stiahnutí vianočných
+  produktov sa výpisy môžu zosúladiť a TC-40 začne prechádzať – vtedy treba
+  overiť, či bola chyba opravená, alebo len zmizli sezónne produkty.
 
 ### 3.3 BUG-03 – cookies sa nastavia pred súhlasom
 
@@ -194,8 +206,8 @@ neexistujúcej adresy. To je solídny základ.
 Proti čistému GO stoja tri veci:
 
 1. **BUG-01** – `/faq` vracia 403 a nevieme, či to vidí aj zákazník (čaká sa na TC-32).
-2. **BUG-02** – počty decaf produktov si neodpovedajú a nevieme, či ide o chybu webu
-   alebo testu (čaká sa na ručné prepočítanie).
+2. **BUG-02** – v kategórii Decaf chýbajú 2 zo 6 decaf káv (sezónne vianočné produkty).
+   Ide o chybu webu s nízkou závažnosťou, overené ručne 29. 12. 2026.
 3. **20 manuálnych testov je nevykonaných**, vrátane celej oblasti cookies a GDPR.
 
 **Najdôležitejšie zostávajúce riziko: R3 – cookie lišta a súhlas s cookies.**

@@ -131,15 +131,51 @@ testami. Zapracovať to do stavu projektu.
 
 ### Čo zostáva na tíme
 
-- Ručne spočítať decaf produkty v oboch výpisoch a uzavrieť BUG-02.
-- Vyexportovať výsledky oboch Katalon sád do `evidence/automation-runs/`.
+- Ručne spočítať decaf produkty v oboch výpisoch a uzavrieť BUG-02. – hotové 29. 12. 2026
+  (6 vs. 4, chýbajú 2 vianočné decaf kávy, pozri BUG-02 v test-report.md).
+- Vyexportovať výsledky oboch Katalon sád do `evidence/automation-runs/`. – hotové 29. 12. 2026.
 
-## Záznam 4 – _(ďalšie použitie AI doplniť sem)_
+## Záznam 4 – Oprava sady PC-NAV
 
+**Dátum:** 29. 12. 2026 · **Nástroj:** Claude · **Člen tímu:** Adam Beňačka
 
-- **Úloha:**
-- **Poskytnutý kontext:**
-- **Čo AI navrhla:**
-- **Čo tím prijal:**
-- **Čo tím upravil / odmietol:**
-- **Ako bol výsledok overený:**
+### Úloha
+
+Dokončiť úpravy sady `PC-NAV.krecorder`, ktoré zostali otvorené zo záznamu 2.
+
+### Poskytnutý kontext
+
+Súbor `PC-NAV.krecorder`, zadanie úlohy a verejný web `pactcoffee.com`.
+**Žiadne heslá, tokeny ani osobné údaje.**
+
+### Čo AI navrhla
+
+- nahradiť kroky `open <URL>` v `PC-NAV-1-2`, `1-6` a `1-7` reálnym kliknutím v menu,
+- nahradiť krehké lokátory `div/div/div[2]/...` lokátormi podľa `id`, `href` a textu
+  (menu podľa `@href`, lebo `id` položiek `dp-d1-N` sa sezónne posúvajú),
+- `PC-NAV-1-5` presmerovať z Advent Calendar (na webe už nebol) na Christmas Coffees.
+
+### Čo tím prijal
+
+Reálne kliknutia v menu, lokátory podľa `href` a textu, presmerovanie `PC-NAV-1-5`.
+
+### Čo tím upravil alebo odmietol
+
+- **`PC-NAV-1-1`:** test zlyhával, kým neboli pred behom vymazané cookies (lišta sa
+  po prvom prijatí už nezobrazí). Doplnená prerekvizita „pred každým behom vymazať cookies“.
+- **`PC-NAV-1-7`:** `verifyText` na voľbách „I want whole beans / ground coffee“
+  zlyhával, lebo text obsahuje skryté zalomenie `<br class="mobile-sm">`. Nahradené
+  `verifyElementPresent` s textom v XPath (`normalize-space`).
+
+### Ako bol výsledok overený
+
+- **Sada bola reálne spustená** v Katalon Recorder 7.1.0 (Chrome 159, Windows)
+  29. 12. 2026 pred každým behom s vymazanými cookies:
+  `PC-NAV` 7/7 PASS, `PC-FILTER` 7 PASS / 1 FAIL (`PC-FIL-2-7`, známa chyba BUG-02).
+  Snímky a logy sú v [evidence/automation-runs/](evidence/automation-runs/).
+- Chyby z bodov vyššie odhalil až beh v Katalone – AI lokátory overovala iba
+  v prehliadači, nie v nástroji.
+
+### Obmedzenia, ktoré si tím uvedomuje
+
+- `PC-NAV-1-5` overuje sezónny vianočný obsah; po sezóne sa označí `BLOCKED`.

@@ -249,7 +249,8 @@ krokové detaily v [test-cases.xlsm](test-cases.xlsm).
 - **Očakávaný výsledok:** Každá URL vráti HTTP 200 (prípadne 301/302 na stránku s 200).
 - **Výsledok behu 8. 12. 2026:** 19 z 20 URL vrátilo HTTP 200. Adresa `/faq`
   (menu ABOUT US → FAQs) vrátila **HTTP 403**. Zopakované 4× (2 behy × 2 pokusy) s rovnakým výsledkom.
-- **Stav:** **FAIL** → [BUG-01](test-report.md#2-nájdené-problémy)
+- **Kontrolný beh 30. 12. 2026 (macOS):** 20 z 20 URL vrátilo HTTP 200 (vrátane `/faq`; zlyhanie HTTP 403 sa nezopakovalo).
+- **Stav:** **FAIL** (8. 12. 2026) / **PASS** (30. 12. 2026 na macOS) → [BUG-01](test-report.md#2-nájdené-problémy)
 
 #### TC-15 – Subscribe & Save spustí sprievodcu *(automatizovaný, `PC-NAV-1-7`)*
 - **Cieľ:** vstup do hlavného konverzného toku (prechod P7, riziko R1).

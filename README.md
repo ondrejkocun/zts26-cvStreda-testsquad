@@ -50,7 +50,7 @@ Predpoklady: Google Chrome a doplnok
 Pred prvým behom vymažte cookies pre doménu `pactcoffee.com`, inak zlyhá `PC-NAV-1-1`
 (cookie lišta sa už nezobrazí).
 
-### 2 HTTP testy – Playwright (~45 kontrol)
+### 2 HTTP testy – Playwright (~52 kontrol)
 
 Predpoklady: Node.js 18 alebo novší.
 
@@ -65,6 +65,7 @@ HTTP vrstva pracuje priamo s odpoveďami servera, takže **netreba sťahovať pr
 
 Výstup: zoznam `PASS` / `FAIL` v konzole a HTML report v `automation/http/playwright-report/`.
 Očakávaný stav k 8. 12. 2026: 52 kontrol, 51 PASS, 1 FAIL (`/faq`, pozri BUG-01).
+Kontrolný beh 30. 12. 2026 na macOS: 52 kontrol, 52 PASS, 0 FAIL.
 Report zobrazíte príkazom `npm run report`.
 
 Testy sú zámerne konfigurované na **jeden worker bez paralelizmu** – testujeme cudzí

@@ -38,6 +38,10 @@ Sada bola spustená trikrát s **identickým výsledkom**, zlyhanie sa reproduko
 aj pri automatickom opakovaní (celkovo 6× rovnaký výsledok) – testy sú stabilné.
 Dôkazy: [beh 1](../evidence/automation-runs/2026-12-08_playwright-http-run.md), [beh 2 vrátane TC-33](../evidence/automation-runs/2026-12-08_playwright-http-run-2.md)
 
+**Kontrolný beh HTTP vrstvy 30. 12. 2026 (macOS):** 52 kontrol, 52 PASS, 0 FAIL
+(vrátane `/faq`, predchádzajúce HTTP 403 sa nezopakovalo).
+Dôkaz: [beh 30. 12. 2026](../evidence/automation-runs/2026-12-30_playwright-http-run.md)
+
 ### 1.3 Pokrytie rizík
 
 | Riziko | Testy | Stav pokrytia |
